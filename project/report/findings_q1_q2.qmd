@@ -1,0 +1,246 @@
+<!--
+DATA 220 Lab 10, Part B: findings 3.1 and 3.2 (Q1 and Q2 of PROPOSAL.md).
+This is a fragment, not a stand-alone report: it has no YAML header and no setup chunk.
+It uses what the setup chunk of report.qmd creates: the packages dplyr, ggplot2, plotly
+and DBI, the database connection `con`, and the caption text `SOURCE`.
+
+To use it, put the include shortcode in report.qmd under "## 3. Findings", in place of the
+template's 3.1 and 3.2 placeholders. It is written below with /* and */ inside the braces,
+because Quarto would run it even here in a comment; delete the /* and */ in report.qmd:
+
+{{</* include findings_q1_q2.qmd */>}}
+
+Every chunk label here starts with q1- / q2- / fig-q1- / fig-q2- plus a word, so the labels
+do not clash with the template's q1, q2, fig-q1 and fig-q2 or with the findings 3.3 and 3.4.
+-->
+
+```{r}
+#| label: q12-helpers
+
+# Thousands separator for numbers written in the text, e.g. 28480 -> "28,480".
+fmt_q12 <- function(x) format(x, big.mark = ",", scientific = FALSE)
+# The cleaned location names are in title case ("Nw"); write the city quadrant as "NW".
+tidy_place_q12 <- function(x) gsub("\\b(Nw|Ne|Sw|Se)\\b", "\\U\\1", x, perl = TRUE)
+```
+
+### 3.1 Collision hotspots: which locations rank highest each year, and how does that change? (2019–2023)
+
+Each year the City publishes two ranked lists: one for intersections and one for midblock
+locations (road segments between intersections). In 2022 the midblock type was split into
+Mid Avenue, Mid Street and South Of Intersection (`reports/M2_location_types.md`), but the
+data still have one combined midblock ranking per year: each year has exactly one midblock
+location at rank 1, and the ranks follow the collision counts across the new types.
+The first query lists the location ranked first in each list, every year.
+
+```{r}
+#| label: q1-leaders-query
+#| echo: true
+
+q1_leaders <- dbGetQuery(con, "
+  SELECT year,
+         CASE WHEN location_type = 'Intersection' THEN 'Intersection'
+              ELSE 'Midblock' END AS location_group,
+         location_type,
+         location_description,
+         collision_count
+  FROM locations
+  WHERE rank = 1
+  ORDER BY year, location_group")
+```
+
+The second query follows every intersection that ranked first in at least one year through
+all five years: its rank, its collision count, and how many intersections the City listed
+that year. Only intersections are followed over time, because the midblock types changed
+in 2022.
+
+```{r}
+#| label: q1-hotspots-query
+#| echo: true
+
+q1 <- dbGetQuery(con, "
+  SELECT l.year,
+         l.rank,
+         l.location_description,
+         l.collision_count,
+         (SELECT COUNT(*) FROM locations AS a
+           WHERE a.location_type = 'Intersection'
+             AND a.year = l.year) AS listed_that_year
+  FROM locations AS l
+  WHERE l.location_type = 'Intersection'
+    AND l.location_description IN (
+          SELECT location_description
+          FROM locations
+          WHERE location_type = 'Intersection' AND rank = 1)
+  ORDER BY l.location_description, l.year")
+```
+
+```{r}
+#| label: q1-hotspots-numbers
+
+q1_leaders$location <- tidy_place_q12(q1_leaders$location_description)
+q1 <- q1 |>
+  mutate(location = tidy_place_q12(location_description)) |>
+  arrange(location, year) |>
+  group_by(location) |>
+  mutate(change = collision_count - lag(collision_count),
+         prev_year = lag(year)) |>
+  ungroup()
+
+q1_int <- filter(q1_leaders, location_group == "Intersection")   # 2020 has a tie for first
+q1_mid <- filter(q1_leaders, location_group == "Midblock")
+q1_n_years   <- n_distinct(q1_leaders$year)
+q1_n_int     <- n_distinct(q1_int$location)
+q1_n_mid     <- n_distinct(q1_mid$location)
+q1_max_first <- max(table(q1_leaders$location))             # most years any location was first
+
+# For each year: the top intersection count divided by the top midblock count
+q1_gap <- inner_join(
+  summarise(group_by(q1_int, year), int = max(collision_count)),
+  summarise(group_by(q1_mid, year), mid = max(collision_count)), by = "year")
+q1_min_gap <- floor(10 * min(q1_gap$int / q1_gap$mid) + 1e-9) / 10   # rounded down: "at least"
+
+q1_last     <- max(q1_leaders$year)
+q1_top_last <- filter(q1_int, year == q1_last)
+q1_top_prev <- filter(q1, location == q1_top_last$location, year == q1_last - 1)
+```
+
+**Answer.** The top-ranked location changed almost every year: between
+`r min(q1_leaders$year)` and `r q1_last`, `r q1_n_int` different intersections and
+`r q1_n_mid` different midblock locations ranked first, and no location ranked first in
+more than `r q1_max_first` of the `r q1_n_years` years.
+In every year the top intersection had at least `r q1_min_gap` times as many reported
+collisions as the top midblock location, and in `r q1_last` the top intersection,
+`r q1_top_last$location`, had `r q1_top_last$collision_count`, which is
+`r round(q1_top_last$collision_count / q1_top_prev$collision_count, 1)` times its
+`r q1_top_prev$collision_count` in `r q1_last - 1`.
+
+```{r}
+#| label: tbl-q1-leaders
+#| tbl-cap: "The location ranked first each year, in the intersection list and in the midblock list. A year with a tie shows every location ranked first."
+
+knitr::kable(
+  select(q1_leaders, Year = year, List = location_group, `City location type` = location_type,
+         Location = location, `Reported collisions` = collision_count),
+  align = "lllll")
+```
+
+Each line in the chart is one of the `r q1_n_int` intersections that ranked first at least
+once. Move the mouse over a point to see that intersection's rank in that year, how many
+intersections the City listed, and the change from the year before. Click a name in the
+legend to hide or show its line. A year with no point means the intersection was not on
+that year's list.
+
+```{r}
+#| label: fig-q1-hotspots
+#| fig-cap: !expr paste0("Reported collisions per year at the ", q1_n_int, " intersections that ranked first in Edmonton in at least one year, ", min(q1$year), "–", max(q1$year), " (interactive).")
+
+q1_plot <- q1 |>
+  mutate(tip = paste0(
+    location, " (", year, ")",
+    "<br>Rank ", rank, " of ", listed_that_year, " intersections listed",
+    "<br>Reported collisions: ", collision_count,
+    case_when(
+      year == min(q1$year) ~ "<br>First year of the data",
+      is.na(change) | prev_year != year - 1 ~ paste0("<br>Not listed in ", year - 1),
+      TRUE ~ paste0("<br>Change from ", year - 1, ": ",
+                    ifelse(change > 0, "+", ""), change))))
+
+p_q1 <- ggplot(q1_plot, aes(x = year, y = collision_count, colour = location)) +
+  geom_line(aes(group = location)) +
+  geom_point(aes(text = tip), size = 2.5) +
+  scale_x_continuous(breaks = 2019:2023) +
+  expand_limits(y = 0) +
+  labs(x = "Year", y = "Reported collisions at the intersection", colour = NULL)
+
+ggplotly(p_q1, tooltip = "text") |>
+  layout(legend = list(orientation = "h", x = 0, y = -0.2))
+```
+
+*Source: City of Edmonton Open Data Portal, Annual Collision Report: Top Collision Locations
+(data.edmonton.ca, dataset mf6n-s5ts), retrieved 20 November 2026.*
+
+*Caveat.* The ranking counts reported collisions without taking traffic volume into
+account, so a high rank shows where many collisions were reported, not which intersection
+is most dangerous per vehicle, and the `r q1_last` jump comes after the September 2022
+change in how collisions are reported, so part of it may come from the new reporting process.
+
+### 3.2 Annual trends and severity: how have collisions changed by year? (2010–2023)
+
+```{r}
+#| label: q2-severity-query
+#| echo: true
+
+q2 <- dbGetQuery(con, "
+  SELECT year,
+         total_collisions,
+         property_damage_only_pdo      AS pdo_collisions,
+         total_fatal_injury_collisions AS fatal_injury_collisions
+  FROM severity
+  ORDER BY year")
+```
+
+```{r}
+#| label: q2-severity-numbers
+
+q2_first <- q2[q2$year == min(q2$year), ]
+q2_last  <- q2[q2$year == max(q2$year), ]
+q2_low   <- q2[which.min(q2$total_collisions), ]          # year with the fewest collisions
+q2_2021  <- q2[q2$year == 2021, ]                         # last full year before the CRCs
+q2_pdo_low <- q2[which.min(q2$pdo_collisions), ]
+
+q2_drop_pct  <- round(100 * (1 - q2_last$total_collisions / q2_first$total_collisions))
+q2_fi_ratio  <- round(q2_last$fatal_injury_collisions / q2_2021$fatal_injury_collisions, 1)
+q2_fi_share_2021 <- round(100 * q2_2021$fatal_injury_collisions / q2_2021$total_collisions)
+q2_fi_share_last <- round(100 * q2_last$fatal_injury_collisions / q2_last$total_collisions)
+```
+
+**Answer.** Between `r q2_first$year` and `r q2_low$year`, the year with the fewest
+collisions, all three counts fell: total collisions from `r fmt_q12(q2_first$total_collisions)`
+to `r fmt_q12(q2_low$total_collisions)`, property-damage-only collisions from
+`r fmt_q12(q2_first$pdo_collisions)` to `r fmt_q12(q2_low$pdo_collisions)`, and fatal or
+injury collisions from `r fmt_q12(q2_first$fatal_injury_collisions)` to
+`r fmt_q12(q2_low$fatal_injury_collisions)`; by `r q2_last$year` the total was back at
+`r fmt_q12(q2_last$total_collisions)`, still `r q2_drop_pct`% below `r q2_first$year`.
+After the September 2022 reporting change the mix shifted: fatal and injury collisions rose
+from `r fmt_q12(q2_2021$fatal_injury_collisions)` in 2021 (`r q2_fi_share_2021`% of all
+collisions) to `r fmt_q12(q2_last$fatal_injury_collisions)` in `r q2_last$year`
+(`r q2_fi_share_last`%, `r q2_fi_ratio` times as many), while property-damage-only
+collisions fell to `r fmt_q12(q2_pdo_low$pdo_collisions)` in `r q2_pdo_low$year`, the
+lowest of all `r nrow(q2)` years.
+
+```{r}
+#| label: fig-q2-severity
+#| fig-cap: "Reported collisions per year in Edmonton, 2010–2023: all collisions, property-damage-only collisions, and collisions with an injury or a death. The dashed line marks the opening of Collision Reporting Centres in September 2022."
+
+q2_long <- q2 |>
+  tidyr::pivot_longer(c(total_collisions, pdo_collisions, fatal_injury_collisions),
+                      names_to = "measure", values_to = "collisions") |>
+  mutate(measure = factor(measure,
+    levels = c("total_collisions", "pdo_collisions", "fatal_injury_collisions"),
+    labels = c("All collisions", "Property damage only", "Injury or fatal")))
+
+ggplot(q2_long, aes(x = year, y = collisions, colour = measure)) +
+  geom_vline(xintercept = 2022.7, linetype = "dashed", colour = "grey50") +
+  annotate("text", x = 2022.6, y = 29500, label = "CRCs open\nSept 2022",
+           hjust = 1, size = 3, colour = "grey30") +
+  geom_line(linewidth = 0.9) +
+  geom_point(size = 1.8) +
+  scale_colour_manual(values = c("All collisions" = "grey20",
+                                 "Property damage only" = "steelblue",
+                                 "Injury or fatal" = "firebrick")) +
+  scale_x_continuous(breaks = seq(2010, 2023, by = 2)) +
+  scale_y_continuous(labels = scales::label_comma(), limits = c(0, 30000)) +
+  labs(title = "Reported collisions were lowest in 2020; after the reporting change,\ninjury collisions rose while property-damage-only collisions fell",
+       x = "Year", y = "Reported collisions", colour = NULL, caption = SOURCE) +
+  theme(legend.position = "bottom")
+```
+
+*Source: City of Edmonton Open Data Portal, Annual Collision Report: Collision Severity
+(data.edmonton.ca, dataset 77sf-j5rj), retrieved 20 November 2026. The quotation in the
+caveat is from the dataset's description.*
+
+*Caveat.* These are reported collisions, and since September 2022 Collision Reporting
+Centres have changed how collisions are recorded (the City says CRC reports "differ in
+consistency and accuracy" from earlier police data), so the 2022–2023 rise in injury
+collisions and fall in property-damage-only collisions may reflect the new reporting process
+rather than a real change on the roads, and the counts are not adjusted for traffic volume.

@@ -1,0 +1,184 @@
+---
+title: "TODO: your project title"
+subtitle: "DATA 220 Final Project · Team TODO"
+author: "TODO: the names of the team members"
+date: today
+format:
+  html:
+    embed-resources: true
+    toc: true
+execute:
+  echo: false
+  warning: false
+  message: false
+---
+
+<!--
+DATA 220 Lab 10, Part B. This file belongs in project/report/ and must be called report.qmd.
+Open project/project.Rproj, then this file.
+
+STEP 1  Click Render before you change anything. You should get report.html with the list
+        of your own tables in section 1. If it stops, read the message: it tells you what is missing.
+STEP 2  Add one finding at a time (section 3). Render after each one.
+-->
+
+```{r}
+#| label: setup
+library(dplyr)
+library(ggplot2)
+library(plotly)
+library(DBI)
+
+# The report READS what the pipeline built. It does not rebuild it.
+# This file is in project/report/, so every path starts with ../
+db_file <- "../data/db/project.sqlite"
+if (!file.exists(db_file)) stop("Database not found: run run_all.R in the project folder first.")
+con <- dbConnect(RSQLite::SQLite(), db_file)
+
+# If a chart needs a cleaned CSV file instead of the database, read it like this:
+#   sales <- read.csv("../data/interim/sales_clean.csv")
+
+SOURCE <- "Source: TODO (the same text as in your 07_charts.R)"
+
+# given: the name and the number of rows of every table in the database
+tables <- dbListTables(con)
+rows <- c()
+for (t in tables) {
+  rows <- c(rows, dbGetQuery(con, paste0('SELECT COUNT(*) AS n FROM "', t, '"'))$n)
+}
+table_rows <- data.frame(table = tables, rows = rows)
+```
+
+## 1. Question and data
+
+TODO: what you asked, and where the data come from (each source, its licence, the date you
+retrieved it). Say what one row of each table is. Half a page.
+
+Number of tables in our database: `r nrow(table_rows)`.
+
+```{r}
+#| label: tbl-tables
+#| tbl-cap: "Tables in the project database."
+knitr::kable(table_rows)
+```
+
+## 2. How the data were prepared
+
+TODO: the pipeline in one paragraph. The main cleaning decisions (from quality_report.md),
+the tables and their keys, and how to run everything again (run_all.R). Not a code listing.
+
+## 3. Findings
+
+<!--
+One subsection for each question in your proposal. Every finding has the same five parts.
+Below is the pattern, with the example team's code as comments. For each finding:
+copy the pattern, remove the # signs, and replace the query, the columns and the words with yours.
+
+  1  the query             a chunk with  #| echo: true  so the reader sees the SQL
+  2  the answer            one or two plain sentences; every number is inline code
+  3  the chart             from your 07_charts.R; delete the ggsave() line
+  4  (one chart at least)  interactive: aes(text = ...) inside geom_point(), then ggplotly()
+  5  the caveat            one honest sentence: what this finding cannot tell you
+
+In your text, write a dollar sign as \$ . A plain $ starts a formula.
+-->
+
+### 3.1 TODO: your first question
+
+```{r}
+#| label: q1
+#| echo: true
+
+# q1 <- dbGetQuery(con, "
+#   SELECT date, SUM(revenue) AS revenue
+#   FROM sales
+#   GROUP BY date
+#   ORDER BY date")
+```
+
+```{r}
+#| label: q1-numbers
+
+# q1$date <- as.Date(q1$date)      # the database stores a date as text
+```
+
+**Answer.** TODO: the answer in one or two plain sentences. Write each number as inline code.
+
+<!-- The example team's answer. Copy the idea, not the numbers:
+
+Over [r nrow(q1)] selling days, the cart took between \$[r round(min(q1$revenue))] and
+\$[r round(max(q1$revenue))] a day.
+
+In your own sentence, type a backtick, the letter r and a space where the example shows [r
+and a backtick where it shows ] .
+-->
+
+TODO: one sentence that tells the reader what to do with the chart, for example:
+Move the mouse over a point to see the day and its revenue.
+
+```{r}
+#| label: fig-q1
+#| fig-cap: "TODO: what the chart shows."
+
+# p <- ggplot(q1, aes(x = date, y = revenue)) +
+#   geom_line(colour = "grey70") +
+#   geom_point(aes(text = paste0(format(date, "%A %d %B"),
+#                                "<br>Revenue: $", round(revenue))),
+#              colour = "steelblue") +
+#   labs(x = NULL, y = "Revenue per day (dollars)")
+#
+# ggplotly(p, tooltip = "text")
+```
+
+*Caveat.* TODO: one honest sentence.
+
+### 3.2 TODO: your second question
+
+```{r}
+#| label: q2
+#| echo: true
+
+# q2 <- dbGetQuery(con, "SELECT ...")
+```
+
+**Answer.** TODO
+
+```{r}
+#| label: fig-q2
+#| fig-cap: "TODO: what the chart shows."
+
+# A chart that stays a picture: paste the block from your 07_charts.R, without ggsave().
+# ggplot(q2, aes(x = ..., y = ...)) +
+#   geom_col(fill = "steelblue") +
+#   labs(x = "...", y = NULL, caption = SOURCE)
+```
+
+*Caveat.* TODO
+
+<!-- Add 3.3, 3.4, ... until every question in your proposal has its finding. -->
+
+## 4. Limitations and responsible use
+
+TODO: what the data cannot tell you (coverage, missing values, the rules of the API,
+association is not cause), what you did to use the data responsibly, and what you would do
+with more time.
+
+## 5. AI-use statement
+
+TODO: what generative-AI tools were used for, by whom, with which prompts, and how the
+output was checked. "None" is a valid statement.
+
+## 6. Contributions
+
+TODO: who did what. It must agree with SUBMISSION.md.
+
+| Member | Did |
+|--------|-----|
+| TODO | TODO |
+| TODO | TODO |
+| TODO | TODO |
+
+```{r}
+#| label: close
+dbDisconnect(con)
+```

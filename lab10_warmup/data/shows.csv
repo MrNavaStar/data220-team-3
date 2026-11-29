@@ -1,0 +1,1001 @@
+show_id,name,type,language,genres,main_genre,premiered_year,runtime_min,rating,status,platform
+1,Under the Dome,Scripted,English,"Drama, Science-Fiction, Thriller",Drama,2013,60,6.6,Ended,TV network
+2,Person of Interest,Scripted,English,"Action, Crime, Science-Fiction",Action,2011,60,8.8,Ended,TV network
+3,Bitten,Scripted,English,"Drama, Horror, Romance",Drama,2014,60,7.4,Ended,TV network
+4,Arrow,Scripted,English,"Drama, Action, Science-Fiction",Drama,2012,60,7.4,Ended,TV network
+5,True Detective,Scripted,English,"Drama, Crime, Thriller",Drama,2014,63,8.1,Running,TV network
+7,Homeland,Scripted,English,"Drama, Thriller, Espionage",Drama,2011,60,8.2,Ended,TV network
+9,Revenge,Scripted,English,"Drama, Thriller, Mystery",Drama,2011,60,7.8,Ended,TV network
+10,Grimm,Scripted,English,"Drama, Crime, Supernatural",Drama,2011,60,8.4,Ended,TV network
+12,Lost Girl,Scripted,English,"Drama, Fantasy, Horror",Drama,2010,60,7.9,Ended,TV network
+13,The Flash,Scripted,English,"Drama, Action, Science-Fiction",Drama,2014,60,7.5,Ended,TV network
+14,Continuum,Scripted,English,"Drama, Crime, Science-Fiction",Drama,2012,60,8.0,Ended,TV network
+16,Penny Dreadful,Scripted,English,"Horror, Thriller, Supernatural",Horror,2014,60,8.2,Ended,TV network
+18,The Amazing Race,Reality,English,"Action, Adventure, Family",Action,2001,65,6.8,Running,TV network
+19,Supernatural,Scripted,English,"Drama, Action, Supernatural",Drama,2005,60,8.4,Ended,TV network
+20,The Strain,Scripted,English,"Drama, Horror, Thriller",Drama,2014,61,7.4,Ended,TV network
+21,The Last Ship,Scripted,English,"Drama, Action, Thriller",Drama,2014,60,7.5,Ended,TV network
+22,True Blood,Scripted,English,"Drama, Romance, Supernatural",Drama,2008,60,7.9,Ended,TV network
+23,Once Upon a Time in Wonderland,Scripted,English,"Drama, Adventure, Fantasy",Drama,2013,60,6.9,Ended,TV network
+25,Hellsing,Animation,Japanese,"Anime, Horror, Supernatural",Anime,2001,30,7.3,Ended,TV network
+28,Californication,Scripted,English,"Drama, Comedy",Drama,2007,30,7.9,Ended,TV network
+29,Vikings,Scripted,English,"Drama, Action, History",Drama,2013,60,8.6,Ended,TV network
+30,American Horror Story,Scripted,English,"Drama, Horror, Thriller",Drama,2011,59,7.4,Running,TV network
+34,Helix,Scripted,English,"Horror, Science-Fiction, Thriller",Horror,2014,60,6.5,Ended,TV network
+35,The Killing,Scripted,English,"Drama, Crime, Thriller",Drama,2011,60,8.2,Ended,TV network
+37,Intruders,Scripted,English,"Drama, Fantasy, Thriller",Drama,2014,60,7.1,Ended,TV network
+38,Z Nation,Scripted,English,"Action, Horror, Science-Fiction",Action,2014,61,7.2,Ended,TV network
+39,Resurrection,Scripted,English,"Drama, Science-Fiction, Mystery",Drama,2014,60,7.1,Ended,TV network
+40,Death Note,Animation,Japanese,"Anime, Fantasy, Thriller",Anime,2006,30,8.8,Ended,TV network
+41,Last Man Standing,Scripted,English,"Comedy, Family",Comedy,2011,30,7.8,Ended,TV network
+43,Outlander,Scripted,English,"Adventure, Romance, Science-Fiction",Adventure,2014,61,7.9,Ended,TV network
+44,Scorpion,Scripted,English,"Drama, Action, Thriller",Drama,2014,60,7.3,Ended,TV network
+45,NCIS: New Orleans,Scripted,English,"Drama, Action, Crime",Drama,2014,60,7.5,Ended,TV network
+46,Forever,Scripted,English,"Drama, Crime, Supernatural",Drama,2014,60,8.1,Ended,TV network
+47,Witches of East End,Scripted,English,"Drama, Fantasy, Romance",Drama,2013,60,7.5,Ended,TV network
+50,The Lottery,Scripted,English,"Drama, Science-Fiction, Thriller",Drama,2014,60,6.5,Ended,TV network
+51,The Knick,Scripted,English,"Drama, Medical",Drama,2014,60,8.3,Ended,TV network
+52,How to Get Away with Murder,Scripted,English,"Drama, Thriller, Legal",Drama,2014,60,7.6,Ended,TV network
+53,Nashville,Scripted,English,"Drama, Music, Romance",Drama,2012,60,7.4,Ended,TV network
+54,Legends,Scripted,English,"Drama, Crime, Thriller",Drama,2014,60,7.5,Ended,TV network
+57,black-ish,Scripted,English,"Comedy, Family",Comedy,2014,30,6.2,Ended,TV network
+58,New Girl,Scripted,English,"Comedy, Romance",Comedy,2011,30,7.3,Ended,TV network
+61,Orphan Black,Scripted,English,"Drama, Science-Fiction, Thriller",Drama,2013,60,8.6,Ended,TV network
+62,The Originals,Scripted,English,"Drama, Romance, Supernatural",Drama,2013,60,8.2,Ended,TV network
+63,The Vampire Diaries,Scripted,English,"Drama, Romance, Supernatural",Drama,2009,60,7.9,Ended,TV network
+64,Utopia,Scripted,English,"Drama, Science-Fiction, Thriller",Drama,2013,60,8.4,Ended,TV network
+65,Bones,Scripted,English,"Drama, Crime, Medical",Drama,2005,60,8.1,Ended,TV network
+66,The Big Bang Theory,Scripted,English,Comedy,Comedy,2007,30,8.0,Ended,TV network
+67,Grey's Anatomy,Scripted,English,"Drama, Romance, Medical",Drama,2005,60,7.6,Running,TV network
+68,Castle,Scripted,English,"Drama, Crime, Mystery",Drama,2009,60,8.2,Ended,TV network
+71,Dancing with the Stars,Reality,English,Family,Family,2005,117,6.5,Running,TV network
+72,NCIS: Los Angeles,Scripted,English,"Drama, Action, Crime",Drama,2009,60,7.9,Ended,TV network
+73,The Walking Dead,Scripted,English,"Drama, Action, Horror",Drama,2010,62,7.9,Ended,Streaming
+75,The Mindy Project,Scripted,English,"Comedy, Romance, Medical",Comedy,2012,30,7.0,Ended,Streaming
+76,Sons of Anarchy,Scripted,English,"Drama, Action, Crime",Drama,2008,60,8.3,Ended,TV network
+77,The Middle,Scripted,English,"Comedy, Family",Comedy,2009,30,8.1,Ended,TV network
+78,The Mysteries of Laura,Scripted,English,"Comedy, Crime, Mystery",Comedy,2014,60,7.3,Ended,TV network
+79,The Goldbergs,Scripted,English,"Comedy, Family",Comedy,2013,30,7.5,Ended,TV network
+80,Modern Family,Scripted,English,"Comedy, Family",Comedy,2009,30,7.8,Ended,TV network
+81,Criminal Minds,Scripted,English,"Drama, Crime, Thriller",Drama,2005,59,8.1,Running,Streaming
+82,Game of Thrones,Scripted,English,"Drama, Adventure, Fantasy",Drama,2011,61,8.9,Ended,TV network
+83,The Simpsons,Animation,English,"Comedy, Family",Comedy,1989,30,8.1,Running,TV network
+86,Stalker,Scripted,English,"Crime, Thriller",Crime,2014,60,7.4,Ended,TV network
+90,Haven,Scripted,English,"Drama, Crime, Supernatural",Drama,2010,60,8.0,Ended,TV network
+91,Bad Judge,Scripted,English,"Comedy, Family",Comedy,2014,30,7.4,Ended,TV network
+93,Parenthood,Scripted,English,"Drama, Comedy, Family",Drama,2010,60,7.9,Ended,TV network
+96,Manhattan Love Story,Scripted,English,"Comedy, Romance",Comedy,2014,30,5.4,Ended,TV network
+97,The Biggest Loser,Reality,English,,,2004,66,6.0,Ended,TV network
+99,America's Next Top Model,Reality,English,,,2003,60,5.5,Ended,TV network
+100,Blue Bloods,Scripted,English,"Drama, Crime",Drama,2010,60,8.1,Ended,TV network
+102,Boardwalk Empire,Scripted,English,"Drama, Crime",Drama,2010,60,8.3,Ended,TV network
+105,From Dusk Till Dawn: The Series,Scripted,English,"Action, Crime, Horror",Action,2014,60,6.5,Ended,TV network
+106,Justified,Scripted,English,"Drama, Crime, Western",Drama,2010,60,8.7,Ended,TV network
+107,Bob's Burgers,Animation,English,"Comedy, Family",Comedy,2011,30,7.9,Running,TV network
+108,Mulaney,Scripted,English,"Comedy, Family",Comedy,2014,30,6.0,Ended,TV network
+110,Gracepoint,Scripted,English,"Drama, Crime, Mystery",Drama,2014,60,7.5,Ended,TV network
+111,Once Upon a Time,Scripted,English,"Drama, Fantasy, Romance",Drama,2011,60,7.5,Ended,TV network
+114,Survivor,Reality,English,Adventure,Adventure,2000,68,7.3,Running,TV network
+115,King of the Hill,Animation,English,Comedy,Comedy,1997,30,7.6,Running,Streaming
+116,The Mentalist,Scripted,English,"Drama, Crime, Mystery",Drama,2008,60,8.2,Ended,TV network
+122,Nikita,Scripted,English,"Drama, Action, Crime",Drama,2010,60,7.8,Ended,TV network
+123,Lost,Scripted,English,"Drama, Adventure, Supernatural",Drama,2004,60,8.2,Ended,TV network
+124,2 Broke Girls,Scripted,English,Comedy,Comedy,2011,30,7.3,Ended,TV network
+125,Selfie,Scripted,English,"Comedy, Romance",Comedy,2014,30,7.1,Ended,TV network
+126,Mom,Scripted,English,"Comedy, Family",Comedy,2013,30,7.6,Ended,TV network
+127,The Affair,Scripted,English,"Drama, Romance",Drama,2014,61,7.7,Ended,TV network
+130,Two and a Half Men,Scripted,English,"Comedy, Family",Comedy,2003,30,6.7,Ended,TV network
+132,The Millers,Scripted,English,Comedy,Comedy,2013,30,6.2,Ended,TV network
+133,Elementary,Scripted,English,"Drama, Crime, Mystery",Drama,2012,60,8.3,Ended,TV network
+137,Cristela,Scripted,English,"Comedy, Legal",Comedy,2014,30,7.0,Ended,TV network
+138,The Leftovers,Scripted,English,"Drama, Science-Fiction, Thriller",Drama,2014,61,8.0,Ended,TV network
+139,Girls,Scripted,English,"Drama, Romance",Drama,2012,30,6.4,Running,TV network
+140,Looking,Scripted,English,"Drama, Comedy, Romance",Drama,2014,32,7.3,Ended,TV network
+141,Getting On,Scripted,English,"Comedy, Medical",Comedy,2013,30,7.1,Ended,TV network
+142,Veep,Scripted,English,Comedy,Comedy,2012,30,7.8,Ended,TV network
+144,The Comeback,Scripted,English,Comedy,Comedy,2005,31,6.5,Ended,TV network
+145,House of Lies,Scripted,English,"Drama, Comedy",Drama,2012,30,7.9,Ended,TV network
+146,Episodes,Scripted,English,Comedy,Comedy,2011,30,7.9,Ended,TV network
+148,Web Therapy,Scripted,English,Comedy,Comedy,2011,30,7.1,Ended,TV network
+151,The Newsroom,Scripted,English,Drama,Drama,2012,60,8.4,Ended,TV network
+155,Beauty & the Beast,Scripted,English,"Action, Romance, Science-Fiction",Action,2012,60,7.2,Ended,TV network
+156,Twin Peaks,Scripted,English,"Crime, Mystery, Supernatural",Crime,1990,62,8.0,Ended,TV network
+157,The Americans,Scripted,English,"Drama, Espionage",Drama,2013,62,8.5,Ended,TV network
+158,Fringe,Scripted,English,"Drama, Action, Science-Fiction",Drama,2008,61,8.6,Ended,TV network
+159,State of Affairs,Scripted,English,"Drama, Thriller",Drama,2014,60,6.5,Ended,TV network
+160,Weeds,Scripted,English,"Drama, Comedy, Crime",Drama,2005,30,7.9,Ended,TV network
+161,Dexter,Scripted,English,"Drama, Crime, Mystery",Drama,2006,60,8.4,Ended,TV network
+162,Carnivàle,Scripted,English,"Drama, Fantasy, Horror",Drama,2003,60,8.0,Ended,TV network
+163,Human Target,Scripted,English,"Action, Adventure, Crime",Action,2010,60,8.0,Ended,TV network
+167,24,Scripted,English,"Drama, Action, Thriller",Drama,2001,60,8.2,Ended,TV network
+168,Chuck,Scripted,English,"Drama, Comedy, Action",Drama,2007,60,8.2,Ended,TV network
+169,Breaking Bad,Scripted,English,"Drama, Crime, Thriller",Drama,2008,60,9.2,Ended,TV network
+172,Suits,Scripted,English,"Drama, Legal",Drama,2011,60,8.1,Ended,TV network
+174,Parks and Recreation,Scripted,English,Comedy,Comedy,2009,30,8.1,Ended,TV network
+175,House of Cards,Scripted,English,"Drama, Thriller",Drama,2013,52,8.2,Ended,Streaming
+176,Teen Wolf,Scripted,English,"Drama, Romance, Supernatural",Drama,2011,60,8.1,Ended,TV network
+178,The Legend of Korra,Animation,English,"Action, Adventure, Fantasy",Action,2012,30,7.9,Ended,TV network
+179,The Wire,Scripted,English,"Drama, Crime",Drama,2002,60,8.9,Ended,TV network
+180,Firefly,Scripted,English,"Drama, Adventure, Science-Fiction",Drama,2002,64,9.0,Ended,TV network
+182,Black Sails,Scripted,English,"Drama, Action, Adventure",Drama,2014,60,8.4,Ended,TV network
+185,Salem,Scripted,English,"Drama, Thriller, Supernatural",Drama,2014,60,6.9,Ended,TV network
+187,Intelligence,Scripted,English,"Action, Science-Fiction",Action,2014,60,6.5,Ended,TV network
+189,Star-Crossed,Scripted,English,"Drama, Romance, Science-Fiction",Drama,2014,60,6.9,Ended,TV network
+190,Crisis,Scripted,English,"Drama, Action, Thriller",Drama,2014,60,7.1,Ended,TV network
+191,Halt and Catch Fire,Scripted,English,Drama,Drama,2014,60,8.2,Ended,TV network
+192,Hello Ladies,Scripted,English,Comedy,Comedy,2013,30,6.5,Ended,TV network
+195,Bates Motel,Scripted,English,"Drama, Horror, Thriller",Drama,2013,60,8.0,Ended,TV network
+196,The Following,Scripted,English,"Drama, Crime, Thriller",Drama,2013,60,7.0,Ended,TV network
+197,Da Vinci's Demons,Scripted,English,"Drama, Horror",Drama,2013,60,8.0,Ended,Streaming
+198,The Fosters,Scripted,English,"Drama, Family, Romance",Drama,2013,60,7.5,Ended,TV network
+199,Mistresses,Scripted,English,"Drama, Romance",Drama,2013,60,7.5,Ended,TV network
+200,The Tomorrow People,Scripted,English,"Action, Science-Fiction",Action,2013,60,7.3,Ended,TV network
+202,Almost Human,Scripted,English,"Drama, Crime, Science-Fiction",Drama,2013,60,7.7,Ended,TV network
+205,Graceland,Scripted,English,"Drama, Action, Crime",Drama,2013,60,7.4,Ended,TV network
+212,Alcatraz,Scripted,English,"Drama, Science-Fiction, Thriller",Drama,2012,60,7.0,Ended,TV network
+213,The Gates,Scripted,English,"Drama, Crime, Supernatural",Drama,2010,60,7.3,Ended,TV network
+214,Kingdom,Scripted,English,"Drama, Family, Sports",Drama,2014,60,7.9,Ended,TV network
+215,American Dad!,Animation,English,"Comedy, Family",Comedy,2005,30,7.5,Running,TV network
+216,Rick and Morty,Animation,English,"Comedy, Adventure, Science-Fiction",Comedy,2013,30,8.7,Running,TV network
+218,Being Human,Scripted,English,"Drama, Horror, Romance",Drama,2011,60,7.4,Ended,TV network
+219,Alphas,Scripted,English,"Drama, Science-Fiction, Supernatural",Drama,2011,60,7.5,Ended,TV network
+224,Twisted,Scripted,English,"Drama, Thriller, Mystery",Drama,2013,60,7.3,Ended,TV network
+226,The Crazy Ones,Scripted,English,Comedy,Comedy,2013,30,7.1,Ended,TV network
+231,Vegas,Scripted,English,Drama,Drama,2012,60,7.9,Ended,TV network
+232,The River,Scripted,English,"Drama, Horror, Supernatural",Drama,2012,60,6.9,Ended,TV network
+234,Missing,Scripted,English,"Drama, Action, Thriller",Drama,2012,60,7.0,Ended,TV network
+235,The New Normal,Scripted,English,Comedy,Comedy,2012,30,7.1,Ended,TV network
+239,Anger Management,Scripted,English,Comedy,Comedy,2012,30,6.3,Ended,TV network
+240,Cops,Reality,English,"Action, Crime",Action,1989,30,7.1,Running,Streaming
+242,The Great Fire,Scripted,English,Drama,Drama,2014,60,7.0,Ended,TV network
+244,Strange Empire,Scripted,English,"Drama, Western",Drama,2014,60,7.2,Ended,TV network
+248,Transporter: The Series,Scripted,English,"Action, Adventure, Crime",Action,2013,60,7.3,Ended,TV network
+249,The Daily Show with Jon Stewart,Talk Show,English,Comedy,Comedy,1999,30,8.0,Ended,TV network
+2000,I Dream of Jeannie,Scripted,English,"Comedy, Fantasy, Romance",Comedy,1965,30,7.8,Ended,TV network
+2001,Man Up!,Scripted,English,"Comedy, Family",Comedy,2011,30,6.7,Ended,TV network
+2002,Miss Fisher's Murder Mysteries,Scripted,English,"Drama, Crime",Drama,2012,60,8.0,Ended,TV network
+2004,Nightmares & Dreamscapes,Scripted,English,"Drama, Horror",Drama,2006,60,7.8,Ended,TV network
+2008,Skins,Scripted,English,"Drama, Romance",Drama,2011,60,5.6,Ended,TV network
+2013,Who Do You Think You Are?,Documentary,English,"Family, History",Family,2010,60,8.0,To Be Determined,TV network
+2016,Destination Truth,Reality,English,"Adventure, Mystery, Supernatural",Adventure,2007,60,7.7,Ended,TV network
+2017,Arvingerne,Scripted,Danish,Drama,Drama,2014,60,7.8,Ended,TV network
+2024,Touching Evil,Scripted,English,"Drama, Crime, Thriller",Drama,2004,60,7.1,Ended,TV network
+2025,Traveler,Scripted,English,"Action, Thriller",Action,2007,60,7.3,Ended,TV network
+2029,American Crime Story,Scripted,English,"Drama, Crime",Drama,2016,69,7.1,Ended,TV network
+2030,Sirens,Scripted,English,"Drama, Comedy",Drama,2011,60,7.9,Ended,TV network
+2034,Forever Knight,Scripted,English,"Drama, Crime, Horror",Drama,1992,60,7.0,Ended,TV network
+2037,Akame ga Kill!,Animation,Japanese,"Action, Anime, Fantasy",Action,2014,25,7.5,Ended,TV network
+2038,Paranormal Survivor,Reality,English,"Drama, Supernatural",Drama,2015,60,7.4,Ended,TV network
+2043,Last Exile,Animation,Japanese,"Action, Adventure, Anime, Science-Fiction",Action,2003,25,6.7,Ended,TV network
+2044,Martial Law,Scripted,English,"Action, Crime",Action,1998,60,7.6,Ended,TV network
+2047,Mickey Spillane's Mike Hammer,Scripted,English,"Drama, Crime, Mystery",Drama,1983,60,6.9,Ended,TV network
+2054,Love/Hate,Scripted,English,"Drama, Crime",Drama,2010,60,7.9,Ended,TV network
+2059,Sword Art Online,Animation,Japanese,"Action, Adventure, Anime, Fantasy",Action,2012,25,7.6,To Be Determined,TV network
+2060,Sidonia no Kishi,Animation,Japanese,"Adventure, Anime, Science-Fiction",Adventure,2014,25,7.3,Ended,TV network
+2062,Space Dandy,Animation,Japanese,"Comedy, Anime, Science-Fiction",Comedy,2014,25,7.6,Ended,TV network
+2063,Amnesia,Animation,Japanese,"Drama, Action, Anime, Mystery",Drama,2013,25,5.1,Ended,TV network
+2064,Atlantic Convoys: The War at Sea,Documentary,English,"War, History",War,2009,60,7.8,Ended,TV network
+2067,Oniichan Dakedo Ai Sae Areba Kankeinai Yo Ne!,Animation,Japanese,"Drama, Anime, Romance",Drama,2012,25,4.8,Ended,TV network
+2069,Fairy Tail,Animation,Japanese,"Action, Adventure, Anime, Fantasy",Action,2009,25,7.7,Ended,TV network
+2071,Fullmetal Alchemist: Brotherhood,Animation,Japanese,"Action, Adventure, Anime, Fantasy",Action,2009,25,7.8,Ended,TV network
+2073,Impastor,Scripted,English,"Comedy, Crime",Comedy,2015,30,7.5,Ended,TV network
+2076,Inside the Actors Studio,Talk Show,English,,,1994,60,8.2,Ended,TV network
+2080,Burning Love,Scripted,English,"Comedy, Romance",Comedy,2013,30,5.5,Ended,Streaming
+2082,Monday Mornings,Scripted,English,"Drama, Medical",Drama,2013,60,6.8,Ended,TV network
+2083,"Murder, She Wrote",Scripted,English,"Drama, Crime, Mystery",Drama,1984,60,7.6,Ended,TV network
+2086,Engrenages,Scripted,French,"Drama, Crime",Drama,2005,60,7.2,Ended,TV network
+2087,Surface,Scripted,English,"Action, Adventure, Science-Fiction",Action,2005,60,7.4,Ended,TV network
+2091,When Calls the Heart,Scripted,English,"Drama, Romance",Drama,2013,61,7.9,Running,TV network
+2097,King,Scripted,English,"Drama, Crime",Drama,2011,60,7.1,Ended,TV network
+2098,The Only Way is Essex,Reality,English,,,2010,59,4.3,Running,TV network
+2100,The Challenge,Reality,English,"Action, Adventure",Action,1998,66,8.1,To Be Determined,Streaming
+2102,Dragon Ball,Animation,Japanese,"Action, Adventure, Anime, Fantasy",Action,1986,30,7.6,Ended,TV network
+2103,Dragon Ball Z,Animation,Japanese,"Action, Adventure, Anime, Fantasy",Action,1989,30,8.0,Ended,TV network
+2104,Dragon Ball GT,Animation,Japanese,"Action, Adventure, Anime, Fantasy",Action,1996,30,7.5,Ended,TV network
+2108,Odd Mom Out,Scripted,English,Comedy,Comedy,2015,30,6.6,Ended,TV network
+2110,Young Hercules,Scripted,English,"Action, Adventure, Fantasy",Action,1998,30,5.2,Ended,TV network
+2118,Blood & Oil,Scripted,English,Drama,Drama,2015,60,6.8,Ended,TV network
+2119,Adam-12,Scripted,English,"Drama, Action, Crime",Drama,1968,30,7.4,Ended,TV network
+2121,Dennis the Menace,Scripted,English,"Comedy, Family",Comedy,1959,30,6.6,Ended,TV network
+2123,Family Feud,Game Show,English,Family,Family,1979,30,5.4,Running,TV network
+2124,Green Acres,Scripted,English,Comedy,Comedy,1965,30,6.9,Ended,TV network
+2129,Who Wants to Be a Millionaire,Game Show,English,,,2002,31,6.9,To Be Determined,TV network
+2131,Major Dad,Scripted,English,Comedy,Comedy,1989,30,6.4,Ended,TV network
+2136,Sky King,Scripted,English,"Action, Adventure, Western",Action,1952,30,7.8,Ended,TV network
+2144,The Invaders,Scripted,English,Science-Fiction,Science-Fiction,1967,60,7.2,Ended,TV network
+2145,The Jetsons,Animation,English,"Comedy, Children, Science-Fiction",Comedy,1962,30,7.4,Ended,TV network
+2146,The Lone Ranger,Scripted,English,"Action, Adventure, Western",Action,1949,30,7.7,Ended,TV network
+2149,The Roy Rogers Show,Scripted,English,"Adventure, Western",Adventure,1951,30,7.9,Ended,TV network
+2151,The Incredible Hulk,Scripted,English,"Action, Fantasy, Science-Fiction",Action,1977,62,7.4,Ended,TV network
+2158,Shadowhunters: The Mortal Instruments,Scripted,English,"Drama, Fantasy, Supernatural",Drama,2016,60,6.7,Ended,TV network
+2162,The Get Down,Scripted,English,"Drama, Music",Drama,2016,62,7.9,Ended,Streaming
+2173,Star Trek Continues,Scripted,English,"Adventure, Science-Fiction",Adventure,2013,45,7.9,Ended,Streaming
+2175,Marvel's Iron Fist,Scripted,English,"Drama, Crime, Science-Fiction",Drama,2017,54,7.0,Ended,Streaming
+2176,Marvel's The Defenders,Scripted,English,"Drama, Action, Crime",Drama,2017,50,7.4,Ended,Streaming
+2178,Hunters,Scripted,English,"Drama, Science-Fiction, Thriller",Drama,2016,60,6.4,Ended,TV network
+2194,Shake It Up,Scripted,English,"Comedy, Family",Comedy,2010,30,7.0,Ended,TV network
+2195,The Suite Life on Deck,Scripted,English,"Comedy, Children, Family",Comedy,2008,30,7.9,Ended,TV network
+2196,The Syndicate,Scripted,English,Drama,Drama,2012,60,6.6,Ended,TV network
+2200,Cory in the House,Scripted,English,"Comedy, Children, Family",Comedy,2007,30,5.5,Ended,TV network
+2203,BattleBots,Game Show,English,Action,Action,2015,103,7.8,To Be Determined,TV network
+2208,Lucky Louie,Scripted,English,Comedy,Comedy,2006,30,6.8,Ended,TV network
+2219,The Guardian,Scripted,English,"Drama, Crime, Legal",Drama,2001,60,7.3,Ended,TV network
+2220,Undeclared,Scripted,English,Comedy,Comedy,2001,30,6.6,Ended,TV network
+2228,Gomorra: La Serie,Scripted,Italian,"Drama, Action, Crime",Drama,2014,58,8.0,Ended,TV network
+2240,Another Period,Scripted,English,Comedy,Comedy,2015,30,7.3,Ended,TV network
+2249,Long Way Round,Documentary,English,"Adventure, Travel",Adventure,2004,60,7.8,Ended,TV network
+2993,Stranger Things,Scripted,English,"Drama, Horror, Science-Fiction",Drama,2016,65,8.4,Ended,Streaming
+4010,The Book of Negroes,Scripted,English,"Drama, War, History",Drama,2015,60,7.3,Ended,TV network
+4011,Kenny vs. Spenny,Reality,English,Comedy,Comedy,2003,30,8.0,Ended,TV network
+4020,Past Life,Scripted,English,"Drama, Crime, Mystery",Drama,2010,60,5.8,Ended,TV network
+4026,Most Haunted,Reality,English,Supernatural,Supernatural,2002,60,6.6,Ended,TV network
+4027,The Osbournes,Reality,English,"Drama, Comedy, Family",Drama,2002,30,6.8,Ended,TV network
+4029,Teachers,Scripted,English,"Drama, Comedy",Drama,2001,50,7.2,Ended,TV network
+4030,The Royle Family,Scripted,English,Comedy,Comedy,1998,31,7.9,Ended,TV network
+4031,Two Pints of Lager and a Packet of Crisps,Scripted,English,Comedy,Comedy,2001,30,7.9,Ended,TV network
+4034,Quick Draw,Scripted,English,"Comedy, Western",Comedy,2013,25,6.6,Ended,Streaming
+4040,Cheyenne,Scripted,English,"Action, Adventure, Western",Action,1955,60,8.0,Ended,TV network
+4041,Gilligan's Island,Scripted,English,Comedy,Comedy,1964,30,7.7,Ended,TV network
+4042,The Addams Family,Scripted,English,"Comedy, Family, Horror",Comedy,1964,30,8.2,Ended,TV network
+4043,Banacek,Scripted,English,"Drama, Crime, Mystery",Drama,1972,90,6.8,Ended,TV network
+4044,Jonny Quest,Animation,English,"Action, Adventure, Science-Fiction",Action,1964,30,7.8,Ended,TV network
+4047,The Monkees,Scripted,English,"Comedy, Music",Comedy,1966,30,7.6,Ended,TV network
+4048,Harlem Globe Trotters,Animation,English,"Adventure, Children, Sports",Adventure,1970,30,5.8,Ended,TV network
+4053,Jem,Animation,English,"Drama, Adventure",Drama,1985,30,5.9,Ended,TV network
+4057,Titus,Scripted,English,"Drama, Comedy, Family",Drama,2000,30,6.0,Ended,TV network
+4061,Educating Cardiff,Documentary,English,,,2015,60,7.3,Ended,TV network
+4062,Never Mind the Buzzcocks,Panel Show,English,"Comedy, Music",Comedy,1996,30,7.7,Ended,TV network
+4063,The Island with Bear Grylls,Reality,English,"Action, Adventure",Action,2014,60,7.7,Ended,TV network
+4064,The Zeta Project,Animation,English,"Action, Science-Fiction",Action,2001,30,7.4,Ended,TV network
+4084,Code Monkeys,Animation,English,Comedy,Comedy,2007,30,6.9,Ended,TV network
+4085,University Challenge,Game Show,English,,,1962,30,8.0,Running,TV network
+4093,Galactik Football,Animation,French,"Action, Science-Fiction, Sports",Action,2006,25,6.0,Ended,TV network
+4096,Medabots,Animation,Japanese,"Action, Adventure, Anime",Action,2001,30,7.0,Ended,TV network
+4097,Shaman King,Animation,Japanese,"Action, Adventure, Anime, Fantasy",Action,2001,25,5.6,Ended,TV network
+4099,Yu-Gi-Oh! Duel Monsters,Animation,Japanese,"Action, Anime, Fantasy",Action,2000,25,7.4,Ended,TV network
+4102,Monarch of the Glen,Scripted,English,"Drama, Comedy",Drama,2000,60,8.0,Ended,TV network
+4104,Chosen,Scripted,English,"Drama, Action, Thriller",Drama,2013,25,7.2,Ended,Streaming
+4108,Tripping the Rift,Animation,English,"Comedy, Fantasy, Science-Fiction",Comedy,2004,30,7.0,Ended,TV network
+4112,Forbidden History,Documentary,English,"Mystery, History, Supernatural",Mystery,2013,61,7.4,To Be Determined,TV network
+4128,Chappelle's Show,Variety,English,Comedy,Comedy,2003,30,7.9,Ended,TV network
+4129,George Lopez,Scripted,English,Comedy,Comedy,2002,30,6.4,Ended,TV network
+4133,Mister Ed,Scripted,English,Comedy,Comedy,1961,30,4.8,Ended,TV network
+4139,Coronation Street,Scripted,English,Drama,Drama,1960,28,7.5,Running,Streaming
+4150,Gintama,Animation,Japanese,"Comedy, Action, Anime",Comedy,2006,25,7.9,Ended,TV network
+4154,NewsRadio,Scripted,English,Comedy,Comedy,1995,30,7.9,Ended,TV network
+4156,24 Hours in Police Custody,Documentary,English,"Drama, Crime",Drama,2014,61,6.1,Running,TV network
+4162,The Tonight Show with Conan O'Brien,Talk Show,English,Comedy,Comedy,2009,60,7.8,Ended,TV network
+4164,Mind Games,Scripted,English,"Drama, Comedy",Drama,2014,60,7.2,Ended,TV network
+4170,TableTop,Game Show,English,,,2012,30,7.3,Ended,Streaming
+4171,The Guild,Scripted,English,"Comedy, Fantasy",Comedy,2007,7,8.0,Ended,Streaming
+4177,War of the Worlds,Scripted,English,"Drama, Science-Fiction, War",Drama,1988,53,7.3,Ended,TV network
+4178,Dr. K's Exotic Animal ER,Documentary,English,"Drama, Nature, Medical",Drama,2014,60,7.4,Ended,TV network
+4193,Halloween Baking Championship,Reality,English,Food,Food,2015,63,7.9,Running,TV network
+4196,America: Facts vs. Fiction,Documentary,English,History,History,2013,35,7.8,Ended,TV network
+4197,Beyond Belief: Fact or Fiction,Scripted,English,"Science-Fiction, Thriller, Mystery",Science-Fiction,1997,60,8.0,Ended,TV network
+4199,Shinmai Maou no Testament,Animation,Japanese,"Anime, Fantasy",Anime,2015,25,6.3,Ended,TV network
+4200,Hidan no Aria,Animation,Japanese,"Drama, Action, Anime, Romance",Drama,2011,25,6.3,Ended,TV network
+4202,Monogatari Series,Animation,Japanese,"Comedy, Anime, Supernatural",Comedy,2009,25,6.9,To Be Determined,TV network
+4205,Storage Wars: Texas,Reality,English,,,2011,30,6.3,Ended,TV network
+4208,Tremors,Scripted,English,"Action, Horror, Science-Fiction",Action,2003,60,7.8,Ended,TV network
+4209,Mummies Alive!,Animation,English,"Action, Adventure, Children",Action,1997,30,7.1,Ended,TV network
+4211,Collision,Scripted,English,"Drama, Crime",Drama,2009,60,7.8,Ended,TV network
+4220,Testees,Scripted,English,Comedy,Comedy,2008,30,7.0,Ended,TV network
+4222,"Glenn Martin, DDS",Animation,English,Comedy,Comedy,2009,30,3.8,Ended,TV network
+4223,Captain Tsubasa,Animation,Japanese,"Drama, Anime",Drama,1983,30,6.8,Ended,TV network
+4228,Beast Wars: Transformers,Animation,English,"Action, Adventure, Science-Fiction",Action,1996,30,7.4,Ended,TV network
+4230,He-Man and the Masters of the Universe,Animation,English,"Action, Fantasy, Science-Fiction",Action,1983,30,6.8,Ended,TV network
+4231,He-Man and the Masters of the Universe,Animation,English,"Action, Adventure, Fantasy",Action,2002,30,7.6,Ended,TV network
+4241,The Incredible Hulk,Animation,English,"Action, Adventure, Science-Fiction",Action,1996,30,5.9,Ended,TV network
+4243,Iron Man,Animation,English,"Action, Adventure, Science-Fiction",Action,1994,30,7.2,Ended,TV network
+4244,Silver Surfer,Animation,English,"Action, Adventure, Science-Fiction",Action,1998,30,6.2,Ended,TV network
+4247,InuYasha,Animation,Japanese,"Action, Adventure, Anime, Fantasy",Action,2000,30,6.9,Ended,TV network
+4249,Samurai 7,Animation,Japanese,"Drama, Action, Adventure, Anime",Drama,2004,30,6.9,Ended,TV network
+6001,Countdown,Game Show,English,,,1982,42,6.6,Running,TV network
+6003,Baywatch Nights,Scripted,English,"Drama, Crime, Science-Fiction",Drama,1995,60,6.5,Ended,TV network
+6006,Dr. Phil,Talk Show,English,Medical,Medical,2002,60,2.3,Ended,TV network
+6009,Challenge of the SuperFriends,Animation,English,"Children, Science-Fiction",Children,1978,30,7.2,Ended,TV network
+6010,Victoria's Secret Fashion Show,Variety,English,,,1999,60,6.8,Running,Streaming
+6011,Super Bowl,Sports,English,,,1967,211,3.8,Running,TV network
+6020,Rosemary & Thyme,Scripted,English,"Drama, Crime, Mystery",Drama,2003,60,7.0,Ended,TV network
+6022,To the Manor Born,Scripted,English,Comedy,Comedy,1979,30,7.9,Ended,TV network
+6044,Storm Chasers,Documentary,English,,,2007,60,7.5,Ended,TV network
+6046,Supernanny,Reality,English,,,2005,60,5.6,Ended,TV network
+6047,Comedy Central Roasts,Variety,English,Comedy,Comedy,2003,90,6.4,Ended,TV network
+6050,In Living Color,Variety,English,"Comedy, Music",Comedy,1990,30,7.5,Ended,TV network
+6057,The Carol Burnett Show,Variety,English,Comedy,Comedy,1967,60,7.3,Ended,TV network
+6062,Maury,Talk Show,English,,,1991,60,3.4,Ended,TV network
+6067,The Steve Wilkos Show,Talk Show,English,,,2007,60,6.8,Running,TV network
+6076,London's Burning,Scripted,English,Drama,Drama,1988,50,7.3,Ended,TV network
+6077,The Secret River,Scripted,English,"Drama, Adventure, History",Drama,2015,80,7.6,Ended,TV network
+6078,This is Not Happening,Variety,English,Comedy,Comedy,2015,30,7.2,Ended,TV network
+6083,The Hitchhiker's Guide to the Galaxy,Scripted,English,"Comedy, Adventure, Science-Fiction",Comedy,1981,33,8.0,Ended,TV network
+6085,Minder,Scripted,English,"Drama, Comedy",Drama,1979,60,7.8,Ended,TV network
+6090,Red vs. Blue,Animation,English,"Comedy, Action, Adventure",Comedy,2003,10,7.6,Ended,Streaming
+6099,30 for 30,Documentary,English,Sports,Sports,2009,75,4.3,Running,TV network
+6110,The Pioneer Woman,Reality,English,Food,Food,2011,30,6.8,Running,TV network
+6125,Dag,Scripted,Norwegian,"Drama, Comedy",Drama,2010,31,7.8,Ended,TV network
+6126,The Beautiful Lie,Scripted,English,"Drama, Romance",Drama,2015,60,7.7,Ended,TV network
+6127,Marseille,Scripted,French,"Drama, Thriller",Drama,2016,43,7.3,Ended,Streaming
+6131,Le Bureau des Légendes,Scripted,French,"Drama, Espionage",Drama,2015,53,7.9,Ended,TV network
+6133,The Persuaders,Scripted,English,"Drama, Action, Adventure",Drama,1971,60,7.6,Ended,TV network
+6134,The Brittas Empire,Scripted,English,Comedy,Comedy,1991,30,7.5,Ended,TV network
+6138,Big Train,Scripted,English,Comedy,Comedy,1998,30,7.9,Ended,TV network
+6141,Simon's Cat,Animation,English,Comedy,Comedy,2008,4,7.4,Running,Streaming
+6144,Güneşi Beklerken,Scripted,Turkish,"Drama, Family",Drama,2013,120,7.0,Ended,TV network
+6160,Super Sentai,Scripted,Japanese,"Action, Adventure",Action,1975,30,6.4,Ended,TV network
+6170,18 to Life,Scripted,English,Comedy,Comedy,2010,30,7.0,Ended,TV network
+6172,Barnwood Builders,Reality,English,DIY,DIY,2013,60,6.5,To Be Determined,TV network
+6178,Secret State,Scripted,English,"Drama, Action",Drama,2012,60,7.0,Ended,TV network
+6188,The Red Green Show,Scripted,English,Comedy,Comedy,1991,30,7.4,Ended,TV network
+6207,Dit Was Het Nieuws,Game Show,Dutch,Comedy,Comedy,1996,48,7.5,Running,TV network
+6209,F is for Family,Animation,English,Comedy,Comedy,2015,28,7.7,Ended,Streaming
+6234,The Brak Show,Animation,English,Comedy,Comedy,2000,15,7.0,Ended,TV network
+6238,The Magilla Gorilla Show,Animation,English,"Comedy, Children",Comedy,1964,30,6.5,Ended,TV network
+6243,Tom Goes to the Mayor,Animation,English,Comedy,Comedy,2004,15,5.8,Ended,TV network
+6245,Wonder Showzen,Animation,English,,,2005,30,7.3,Ended,TV network
+6246,Xavier: Renegade Angel,Animation,English,,,2007,15,4.8,Ended,TV network
+8026,The Magic School Bus Rides Again,Animation,English,"Comedy, Adventure, Children",Comedy,2017,25,5.5,Ended,Streaming
+8032,Fish,Scripted,English,Comedy,Comedy,1977,30,7.0,Ended,TV network
+8051,Some Mothers Do 'Ave 'Em,Scripted,English,Comedy,Comedy,1973,32,9.0,Ended,TV network
+8068,Blazing Team: Masters of Yo Kwon Do,Animation,English,"Action, Children, Fantasy",Action,2015,30,6.4,Ended,TV network
+8085,Thorne,Scripted,English,"Drama, Crime",Drama,2010,60,8.0,Ended,TV network
+8097,Son of Zorn,Scripted,English,Comedy,Comedy,2016,30,5.8,Ended,TV network
+8108,The Paul Daniels Magic Show,Variety,English,Family,Family,1979,60,7.8,Ended,TV network
+8111,Cyberchase,Animation,English,Children,Children,2002,30,6.9,Running,TV network
+8119,Archangel,Scripted,English,"Drama, Action, Adventure",Drama,2005,60,7.1,Ended,TV network
+8126,Sharpe,Scripted,English,"Drama, Action, Adventure",Drama,1993,113,7.7,Ended,TV network
+8132,The New Adventures of Huck Finn,Animation,English,"Action, Adventure, Children",Action,1968,30,7.5,Ended,TV network
+8139,Семнадцать мгновений весны,Scripted,Russian,"Drama, War, Espionage",Drama,1973,70,8.1,Ended,TV network
+8142,Lavalantula,Scripted,English,"Horror, Science-Fiction, Thriller",Horror,2015,120,4.8,Ended,TV network
+8161,The Terror,Scripted,English,"Drama, Horror, Thriller",Drama,2018,57,7.2,To Be Determined,Streaming
+8167,Designated Survivor,Scripted,English,"Drama, Thriller",Drama,2016,58,7.4,Ended,Streaming
+8175,Ellen,Scripted,English,Comedy,Comedy,1994,30,6.2,Ended,TV network
+8177,Barbapapa,Animation,French,Children,Children,1974,5,5.4,Ended,TV network
+8199,Date a Live,Animation,Japanese,"Comedy, Action, Anime, Romance",Comedy,2013,25,6.1,To Be Determined,TV network
+8201,Gungrave,Animation,Japanese,"Drama, Action, Anime, Crime",Drama,2003,25,7.2,Ended,TV network
+8205,The Wombles,Animation,English,"Children, Family",Children,1973,5,5.8,Ended,TV network
+8206,The Charlie Brown and Snoopy Show,Animation,English,"Comedy, Family",Comedy,1983,30,7.1,Ended,TV network
+8208,Bob the Builder,Animation,English,Children,Children,1999,10,6.8,Ended,TV network
+8219,Ben Fogle: New Lives in the Wild,Documentary,English,"Adventure, Nature, Travel",Adventure,2013,60,6.4,Running,TV network
+8244,Monster,Animation,Japanese,"Drama, Anime, Crime, Horror",Drama,2004,25,8.0,Ended,TV network
+8249,Terra Formars,Animation,Japanese,"Anime, Science-Fiction",Anime,2014,25,6.1,Ended,TV network
+10038,Just Add Magic,Scripted,English,"Adventure, Children, Fantasy",Adventure,2016,28,6.6,Ended,Streaming
+10040,The Real Housewives of Potomac,Reality,English,,,2016,60,4.3,Running,TV network
+10061,Dark Net,Documentary,English,Crime,Crime,2016,30,6.3,Ended,TV network
+10066,Barnaby Jones,Scripted,English,"Drama, Crime, Mystery",Drama,1973,60,7.3,Ended,TV network
+10079,Madoff,Scripted,English,Drama,Drama,2016,60,7.5,Ended,TV network
+10095,White House Christmas,Reality,English,,,1998,60,9.0,Running,TV network
+10123,Wakfu,Animation,French,"Children, Fantasy",Children,2008,20,8.0,Running,TV network
+10142,The Secret Agent,Scripted,English,"Drama, Thriller, Espionage",Drama,2016,60,6.4,Ended,TV network
+10172,Civil Wars,Scripted,English,"Drama, Comedy, Legal",Drama,1991,60,6.8,Ended,TV network
+10197,Hammer House of Horror,Scripted,English,"Drama, Horror, Supernatural",Drama,1980,60,6.8,Ended,TV network
+10230,Building Off the Grid,Reality,English,DIY,DIY,2014,60,6.9,To Be Determined,TV network
+12021,Paranormal Lockdown,Reality,English,Supernatural,Supernatural,2016,62,7.2,Ended,TV network
+12033,Time Traveling Bong,Scripted,English,"Comedy, Science-Fiction",Comedy,2016,30,7.0,Ended,TV network
+12036,Altered Carbon,Scripted,English,"Drama, Crime, Science-Fiction",Drama,2018,52,8.0,Ended,Streaming
+12039,Wolf Creek,Scripted,English,"Drama, Horror, Thriller",Drama,2016,60,7.3,Ended,Streaming
+12065,Die Biene Maja,Animation,German,,,2013,11,7.3,Running,TV network
+12078,Zou,Animation,French,Children,Children,2012,10,3.8,Ended,TV network
+12083,Caillou,Animation,English,Family,Family,1998,30,7.3,Ended,TV network
+12086,Zerby Derby,Animation,English,Children,Children,2013,8,3.8,Ended,TV network
+12111,"Midnight, Texas",Scripted,English,"Drama, Mystery, Supernatural",Drama,2017,60,7.4,Ended,TV network
+12112,Pure Genius,Scripted,English,"Drama, Medical",Drama,2016,60,7.2,Ended,TV network
+12114,Superior Donuts,Scripted,English,"Comedy, Food",Comedy,2017,30,6.8,Ended,TV network
+12117,Street Outlaws: New Orleans,Reality,English,,,2016,60,7.5,Ended,TV network
+12124,Nero Wolfe,Scripted,English,"Drama, Crime, Mystery",Drama,2000,62,7.8,Ended,TV network
+12173,"Алиса знает, что делать!",Animation,Russian,"Adventure, Science-Fiction",Adventure,2013,26,5.3,Ended,TV network
+12190,LoliRock,Animation,French,"Children, Family",Children,2014,20,7.3,Running,TV network
+12196,Sandra the Fairytale Detective,Animation,Irish,"Comedy, Adventure",Comedy,2009,15,4.3,Ended,TV network
+12212,Dragon Booster,Animation,English,"Action, Adventure",Action,2004,30,6.5,Ended,TV network
+12217,Dennis the Menace and Gnasher,Animation,English,"Comedy, Children",Comedy,2009,12,6.3,Ended,TV network
+12243,The Secret Life of the Zoo,Documentary,English,Nature,Nature,2016,60,7.6,Ended,TV network
+14004,NASA's Unexplained Files,Documentary,English,,,2014,60,7.2,Ended,TV network
+14013,Tyler Perry's House of Payne,Scripted,English,"Comedy, Family",Comedy,2007,30,1.8,Running,TV network
+14022,Jane Doe,Scripted,English,"Drama, Crime, Mystery",Drama,2005,120,7.2,Ended,TV network
+14023,Murder 101,Scripted,English,"Drama, Crime, Mystery",Drama,2006,90,7.8,Ended,TV network
+14024,Mystery Woman,Scripted,English,"Drama, Crime, Mystery",Drama,2003,85,7.9,Ended,TV network
+14027,McBride,Scripted,English,"Crime, Mystery, Legal",Crime,2005,120,8.0,Ended,TV network
+14028,Gourmet Detective,Scripted,English,"Food, Crime, Mystery",Food,2015,120,7.2,Ended,TV network
+14049,The Deep,Animation,English,"Adventure, Children",Adventure,2015,25,4.2,Ended,TV network
+14050,Sidekick,Animation,English,"Comedy, Action, Adventure",Comedy,2010,30,6.3,Ended,TV network
+14070,Sun Records,Scripted,English,"Drama, Music, History",Drama,2017,60,7.2,Ended,TV network
+14090,Тайный город,Scripted,Russian,Fantasy,Fantasy,2014,45,4.0,Ended,TV network
+14091,All Girls Garage,Reality,English,DIY,DIY,2012,30,5.8,Ended,TV network
+14111,Salem's Lot,Scripted,English,"Drama, Horror",Drama,1979,184,7.0,Ended,TV network
+14116,The Tick,Scripted,English,"Comedy, Action, Science-Fiction",Comedy,2016,28,7.1,Ended,Streaming
+14117,Trust,Scripted,English,"Drama, Crime",Drama,2018,60,6.2,Ended,TV network
+14120,Suzumiya Haruhi no Yuuutsu,Animation,Japanese,"Comedy, Anime, Science-Fiction, Mystery",Comedy,2006,25,7.9,Ended,TV network
+14152,Speed Racer,Animation,English,"Action, Adventure, Children",Action,1967,25,6.0,Ended,TV network
+14212,Handa-kun,Animation,Japanese,"Drama, Comedy, Anime",Drama,2016,25,6.6,Ended,TV network
+14239,The Real Housewives of Dallas,Reality,English,,,2016,60,4.9,To Be Determined,TV network
+16012,The NeverEnding Story,Animation,English,"Adventure, Children, Fantasy",Adventure,1995,30,6.6,Ended,TV network
+16020,Stan Against Evil,Scripted,English,"Comedy, Action, Horror",Comedy,2016,30,7.6,Ended,TV network
+16024,Electra Woman & Dyna Girl,Scripted,English,"Comedy, Action, Romance",Comedy,2016,11,5.5,Ended,Streaming
+16041,To Tell the Truth,Game Show,English,,,2016,60,5.9,Ended,TV network
+16056,Dramaworld,Scripted,Korean,"Drama, Comedy, Fantasy",Drama,2016,26,6.3,Ended,TV network
+16058,dinnerladies,Scripted,English,Comedy,Comedy,1998,30,8.0,Ended,TV network
+16065,Jamestown,Scripted,English,"Drama, History",Drama,2017,62,7.5,Ended,TV network
+16073,Ojakgyo Brothers,Scripted,Korean,"Drama, Family, Romance",Drama,2011,65,6.8,Ended,TV network
+16079,Guerrilla,Scripted,English,Drama,Drama,2017,60,7.4,Ended,Streaming
+16113,United Shades of America,Documentary,English,,,2016,60,7.5,Running,TV network
+16136,La Storia Della Arcana Famiglia,Animation,Japanese,"Action, Anime, Romance",Action,2012,25,6.4,Ended,TV network
+16143,Jealousy Incarnate,Scripted,Korean,"Drama, Comedy, Romance",Drama,2016,65,7.6,Ended,TV network
+16144,Hyouka,Animation,Japanese,"Drama, Anime, Mystery",Drama,2012,25,7.4,Ended,TV network
+16148,Delicious,Scripted,English,Drama,Drama,2016,60,7.5,Ended,TV network
+16150,Guardian: The Lonely and Great God,Scripted,Korean,"Drama, Fantasy, Romance",Drama,2016,76,8.1,Ended,TV network
+16151,Katei Kyoshi Hitman Reborn!,Animation,Japanese,"Comedy, Action, Adventure, Anime",Comedy,2006,30,7.4,Ended,TV network
+16172,Living with Yourself,Scripted,English,"Drama, Comedy, Science-Fiction",Drama,2019,28,6.8,Ended,Streaming
+16218,Snatch,Scripted,English,"Drama, Comedy, Crime",Drama,2017,52,6.7,Ended,Streaming
+16233,The Windsors,Scripted,English,"Drama, Comedy",Drama,2016,32,6.2,Ended,TV network
+18001,Tak and the Power of JuJu,Animation,English,"Action, Adventure, Children",Action,2007,27,7.0,Ended,TV network
+18006,Voltron: Defender of the Universe,Animation,English,Science-Fiction,Science-Fiction,1984,24,7.0,Ended,TV network
+18008,The Busy World of Richard Scarry,Animation,English,Children,Children,1994,30,5.5,Ended,TV network
+18066,I Am Homicide,Documentary,English,"Crime, Mystery",Crime,2016,60,5.0,Ended,TV network
+18078,Power Monkeys,Scripted,English,Comedy,Comedy,2016,34,4.8,Ended,TV network
+18100,Girlboss,Scripted,English,Comedy,Comedy,2017,27,6.4,Ended,Streaming
+18166,¡Mucha Lucha!,Animation,English,Children,Children,2002,30,6.5,Ended,TV network
+18195,White Famous,Scripted,English,Comedy,Comedy,2017,30,3.6,Ended,TV network
+18197,Sacred Games,Scripted,Hindi,"Drama, Action, Crime",Drama,2018,50,7.5,Ended,Streaming
+18206,The Good Fight,Scripted,English,"Drama, Legal",Drama,2017,57,7.7,Ended,Streaming
+18211,Pure,Scripted,English,Drama,Drama,2017,60,7.5,Ended,TV network
+18212,Workin' Moms,Scripted,English,"Comedy, Family",Comedy,2017,30,6.6,Ended,TV network
+18220,DOT.,Animation,English,,,2016,15,4.5,Ended,TV network
+18223,Lidia's Kitchen,Reality,English,Food,Food,2013,30,8.3,To Be Determined,TV network
+18226,Neo Magazin Royale,Talk Show,German,,,2013,40,7.0,Ended,TV network
+18237,Orange,Animation,Japanese,"Drama, Anime, Science-Fiction",Drama,2016,28,7.2,Ended,TV network
+20007,Drifters,Animation,Japanese,"Action, Adventure, Anime, History",Action,2016,26,7.1,Ended,Streaming
+20046,9JKL,Scripted,English,"Comedy, Family",Comedy,2017,30,4.1,Ended,TV network
+20054,SMILF,Scripted,English,"Drama, Comedy, Romance",Drama,2017,30,5.5,Ended,TV network
+20058,Rosehaven,Scripted,English,Comedy,Comedy,2016,30,6.6,Ended,TV network
+20059,Drop the Mic,Variety,English,Music,Music,2017,26,6.8,Ended,TV network
+20092,Panda and Hedgehog,Scripted,Korean,"Comedy, Romance",Comedy,2012,65,6.8,Ended,TV network
+20093,K-POP - The Ultimate Audition,Scripted,Korean,"Drama, Music, Romance",Drama,2012,65,7.3,Ended,TV network
+20172,Marvel's Runaways,Scripted,English,"Drama, Action, Science-Fiction",Drama,2017,53,7.0,Ended,Streaming
+20246,The Indian Doctor,Scripted,English,"Drama, Comedy, Medical",Drama,2010,45,7.9,Ended,TV network
+22028,My Goldfish is Evil!,Animation,English,"Action, Adventure",Action,2006,30,3.8,Ended,TV network
+22036,Planet Earth II,Documentary,English,Nature,Nature,2016,60,8.9,Ended,TV network
+22037,Jabberjaw,Animation,English,"Comedy, Music",Comedy,1976,30,5.6,Ended,TV network
+22084,Ben 10,Animation,English,"Action, Adventure, Science-Fiction",Action,2016,13,6.9,Ended,TV network
+22106,Dead Silent,Documentary,English,"Crime, Thriller, Mystery",Crime,2016,60,6.7,Running,TV network
+22128,Impulse,Scripted,English,"Drama, Action, Science-Fiction",Drama,2018,51,7.6,Ended,Streaming
+22129,Lifeline,Scripted,English,"Drama, Science-Fiction",Drama,2017,30,6.2,Ended,Streaming
+22133,Guomin Laogong Dai Huijia,Animation,Chinese,"Comedy, Anime, Romance",Comedy,2016,11,6.3,Ended,Streaming
+22137,Fear the Walking Dead: Passage,Scripted,English,"Drama, Horror, Science-Fiction",Drama,2016,1,6.3,Ended,Streaming
+22138,The Ropers,Scripted,English,Comedy,Comedy,1979,30,6.8,Ended,TV network
+22179,Seven Seconds,Scripted,English,"Drama, Crime, Thriller",Drama,2018,62,7.1,Ended,Streaming
+22188,Salvation,Scripted,English,"Drama, Science-Fiction, Thriller",Drama,2017,60,7.3,Ended,TV network
+22247,People Magazine Investigates,Documentary,English,"Drama, Crime, Mystery",Drama,2016,63,5.7,Running,TV network
+22249,Grave Secrets,Documentary,English,"Drama, Crime, Mystery",Drama,2016,60,6.5,Running,TV network
+24009,The Tommyknockers,Scripted,English,"Horror, Science-Fiction, Thriller",Horror,1993,90,7.2,Ended,TV network
+24010,KLEM,Scripted,Dutch,"Drama, Crime",Drama,2017,57,7.8,Ended,TV network
+24151,Miss Marple,Scripted,English,"Drama, Crime",Drama,1984,120,8.0,Ended,TV network
+24200,Glacé,Scripted,French,"Drama, Thriller",Drama,2017,50,7.3,Ended,TV network
+24234,Togainu no chi,Animation,Japanese,"Drama, Action, Adventure, Anime",Drama,2010,30,6.2,Ended,TV network
+26011,Pulse,Scripted,English,"Drama, Medical",Drama,2017,60,6.5,Ended,TV network
+26020,Young Sheldon,Scripted,English,"Comedy, Family",Comedy,2017,30,7.4,Ended,TV network
+26030,What Do You Do at the End of the World? Are You Busy? Will You Save Us?,Animation,Japanese,"Anime, Fantasy",Anime,2017,30,6.3,Ended,TV network
+26036,The Silver Guardian,Animation,Japanese,"Adventure, Anime, Fantasy",Adventure,2017,18,4.4,Ended,TV network
+26089,Ah! My Goddess,Animation,Japanese,"Comedy, Anime, Fantasy, Romance",Comedy,2005,30,7.2,Ended,TV network
+26106,Fi,Scripted,Turkish,"Drama, Romance, Thriller",Drama,2017,62,7.5,Ended,Streaming
+26150,Return of Bok Dan Ji,Scripted,Korean,"Drama, Family, Romance",Drama,2017,45,5.8,Ended,TV network
+26151,The Package,Scripted,Korean,"Drama, Travel",Drama,2017,60,7.6,Ended,TV network
+26152,Love Alarm,Scripted,Korean,"Drama, Romance",Drama,2019,52,7.4,Ended,Streaming
+26153,Kingdom,Scripted,Korean,"Fantasy, Horror, History",Fantasy,2019,48,7.9,Ended,Streaming
+26154,The Best Hit,Scripted,Korean,"Drama, Music, Romance",Drama,2017,30,6.7,Ended,TV network
+26156,Circle: Two Worlds Connected,Scripted,Korean,"Science-Fiction, Mystery",Science-Fiction,2017,63,8.0,Ended,TV network
+26158,Fight for My Way,Scripted,Korean,"Drama, Romance",Drama,2017,70,7.1,Ended,TV network
+26170,Joanna Lumley's India,Documentary,English,Travel,Travel,2017,60,7.0,To Be Determined,TV network
+26190,The Lowe Files,Reality,English,Mystery,Mystery,2017,43,4.5,Ended,TV network
+28033,Year Million,Documentary,English,"Drama, Science-Fiction",Drama,2017,60,7.8,Ended,TV network
+28039,A.P. Bio,Scripted,English,Comedy,Comedy,2018,28,6.4,Ended,Streaming
+28040,The Dangerous Book for Boys,Scripted,English,"Comedy, Family, Fantasy",Comedy,2018,30,4.4,Ended,Streaming
+28069,Spliced,Animation,English,"Comedy, Family",Comedy,2010,25,4.3,Ended,TV network
+28093,2Moons The Series,Scripted,Thai,"Drama, Comedy, Romance",Drama,2017,53,7.5,Ended,Streaming
+28120,Carnival Row,Scripted,English,"Drama, Fantasy, Horror",Drama,2019,55,7.9,Ended,Streaming
+28123,Doodlez,Animation,English,"Comedy, Children",Comedy,2002,2,7.2,Ended,TV network
+28133,The Mayor,Scripted,English,"Comedy, Music",Comedy,2017,30,6.0,Ended,TV network
+28134,The Purge,Scripted,English,"Action, Horror, Thriller",Action,2018,60,5.6,Ended,TV network
+28135,Nightflyers,Scripted,English,"Drama, Science-Fiction, Thriller",Drama,2018,60,6.4,Ended,TV network
+28144,At Home with Amy Sedaris,Talk Show,English,Comedy,Comedy,2017,30,5.4,Ended,TV network
+28148,Bobcat Goldthwait's Misfits & Monsters,Scripted,English,"Comedy, Science-Fiction, Thriller",Comedy,2018,30,5.5,Ended,TV network
+28149,Laff Mobb's Laff Tracks,Reality,English,Comedy,Comedy,2018,30,4.5,Running,TV network
+28152,9-1-1,Scripted,English,"Drama, Action, Crime",Drama,2018,60,7.6,Running,TV network
+28154,For the People,Scripted,English,"Drama, Legal",Drama,2018,60,6.8,Ended,TV network
+28178,Mysteries & Scandals,Documentary,English,"Drama, Crime, Mystery",Drama,2018,60,5.6,Ended,TV network
+28183,Dateline: Secrets Uncovered,Documentary,English,"Drama, Crime, Mystery",Drama,2017,60,5.8,Running,TV network
+28199,Seven Day Queen,Scripted,Korean,"Drama, Romance, History",Drama,2017,60,6.0,Ended,TV network
+28206,Love Island: Aftersun,Reality,English,Romance,Romance,2017,65,4.5,Running,TV network
+30063,Hero: 108,Animation,English,Children,Children,2010,30,7.6,Ended,TV network
+30091,A Bunch of Munsch,Animation,English,"Children, Family",Children,1992,15,4.3,Ended,TV network
+30096,Three Delivery,Animation,English,"Action, Adventure",Action,2008,30,7.4,Ended,TV network
+30122,Dolunay,Scripted,Turkish,"Drama, Comedy, Romance",Drama,2017,130,7.1,Ended,TV network
+30148,Ordeal by Innocence,Scripted,English,"Drama, Crime, Mystery",Drama,2018,60,7.4,Ended,TV network
+30161,Take Two with Phineas and Ferb,Animation,English,"Comedy, Family",Comedy,2010,5,7.4,Ended,TV network
+30167,The Mash Report,Talk Show,English,Comedy,Comedy,2017,30,4.4,Ended,TV network
+30190,I Am Frankie,Scripted,English,"Drama, Comedy, Family",Drama,2017,31,5.6,Ended,TV network
+30191,Darkstalkers,Animation,English,"Action, Fantasy",Action,1995,30,5.5,Ended,TV network
+32001,Love Is Like a Cocktail,Animation,Japanese,"Drama, Comedy, Anime",Drama,2017,5,7.4,Ended,TV network
+32002,Revolutionary Love,Scripted,Korean,"Comedy, Romance",Comedy,2017,30,7.3,Ended,TV network
+32009,Acceptable Risk,Scripted,English,"Drama, Crime",Drama,2017,50,7.4,Ended,TV network
+32016,Butterfly,Scripted,English,"Drama, Family",Drama,2018,60,6.2,Ended,TV network
+32074,Mad Dog,Scripted,Korean,"Drama, Crime, Mystery",Drama,2017,60,7.3,Ended,TV network
+32087,Chicken Girls,Scripted,English,"Drama, Music, Romance",Drama,2017,13,5.0,Ended,Streaming
+32158,FBI,Scripted,English,"Drama, Crime",Drama,2018,60,7.1,Running,TV network
+32164,Sick of It,Scripted,English,Comedy,Comedy,2018,30,6.2,Ended,TV network
+32231,My Dead Ex,Scripted,English,Comedy,Comedy,2018,25,5.5,Ended,Streaming
+32234,Gordon Ramsay's 24 Hours to Hell and Back,Reality,English,Food,Food,2018,60,5.8,Ended,TV network
+34005,Our Cartoon President,Animation,English,Comedy,Comedy,2018,30,4.2,Ended,TV network
+34006,Boku Dake ga Inai Machi,Scripted,Japanese,"Fantasy, Thriller, Mystery",Fantasy,2017,29,7.5,Ended,Streaming
+34007,Record of Grancrest War,Animation,Japanese,"Action, Anime, Fantasy",Action,2018,30,5.7,Ended,TV network
+34010,Азбуки Смешариков,Animation,Russian,"Children, Family",Children,2006,3,7.8,Running,TV network
+34018,Step Up,Scripted,English,"Drama, Music, Romance",Drama,2018,57,7.9,Ended,TV network
+34020,The Seven Heavenly Virtues,Animation,Japanese,"Anime, Fantasy",Anime,2018,5,6.0,Ended,TV network
+34063,This Close,Scripted,English,"Drama, Comedy, Romance",Drama,2018,30,6.5,Ended,Streaming
+34064,In Contempt,Scripted,English,"Drama, Legal",Drama,2018,60,6.8,Ended,TV network
+34069,Drug Lords,Documentary,English,Crime,Crime,2018,44,6.5,Ended,Streaming
+34083,Dope,Documentary,English,Crime,Crime,2017,44,6.1,Ended,Streaming
+34084,Kang's Kitchen,Variety,Korean,,,2017,90,8.0,Ended,TV network
+34097,Re:Mind,Scripted,Japanese,"Drama, Thriller, Mystery",Drama,2017,23,5.8,Ended,Streaming
+34116,Бюро находок,Animation,Russian,,,1982,8,8.0,Ended,TV network
+34151,Surgeons: At the Edge of Life,Documentary,English,Medical,Medical,2018,60,8.0,Running,TV network
+34200,Tesla's Death Ray: A Murder Declassified,Documentary,English,,,2018,60,5.0,Ended,TV network
+34212,Love After Lockup,Reality,English,Romance,Romance,2018,75,5.3,Running,TV network
+34216,True Conviction,Documentary,English,Crime,Crime,2018,60,7.3,Running,TV network
+34218,James Patterson's Murder is Forever,Documentary,English,"Drama, Crime, Mystery",Drama,2018,60,5.3,Ended,TV network
+34221,Truth Be Told,Scripted,English,"Drama, Crime, Thriller",Drama,2019,45,6.6,Ended,Streaming
+34223,All Dogs Go to Heaven,Animation,English,"Comedy, Adventure, Family",Comedy,1989,25,5.3,Ended,TV network
+36005,Baptiste,Scripted,English,"Drama, Crime, Thriller",Drama,2019,60,7.7,Ended,Streaming
+36040,Engineering Catastrophes,Documentary,English,,,2018,61,7.6,To Be Determined,TV network
+36043,RUN,Scripted,English,"Comedy, Romance, Thriller",Comedy,2020,30,5.3,Ended,TV network
+36119,Carter,Scripted,English,"Drama, Crime",Drama,2018,60,7.1,Ended,TV network
+36181,Rich Man,Scripted,Korean,"Comedy, Romance",Comedy,2018,60,7.5,Ended,TV network
+36182,Handsome Guy and Jung Eum,Scripted,Korean,"Drama, Comedy, Romance",Drama,2018,35,6.5,Ended,TV network
+36184,Terius Behind Me,Scripted,Korean,"Comedy, Romance, Mystery",Comedy,2018,35,6.7,Ended,TV network
+36185,Lawless Lawyer,Scripted,Korean,"Action, Romance, Legal",Action,2018,65,7.3,Ended,TV network
+36186,Sketch,Scripted,Korean,"Drama, Action, Mystery",Drama,2018,75,5.5,Ended,TV network
+36198,Hymn of Death,Scripted,Korean,"Music, Romance, History",Music,2018,35,7.2,Ended,TV network
+36218,The Order,Scripted,English,"Drama, Fantasy, Supernatural",Drama,2019,48,7.0,Ended,Streaming
+36223,Aftershock: Earthquake in New York,Scripted,English,"Drama, Action, Thriller",Drama,1999,85,6.8,Ended,TV network
+36227,Turn Up Charlie,Scripted,English,"Drama, Comedy, Family",Drama,2019,27,5.8,Ended,Streaming
+36230,Robotboy,Animation,English,"Comedy, Action",Comedy,2005,30,4.4,Ended,TV network
+38023,White Lines,Scripted,English,Drama,Drama,2020,54,6.4,Ended,Streaming
+38024,Salt Fat Acid Heat,Documentary,English,"Food, Travel",Food,2018,60,6.8,Ended,Streaming
+38025,The Curious Creations of Christine McConnell,Scripted,English,"Comedy, Food, Horror",Comedy,2018,30,4.0,Ended,Streaming
+38026,Self Made: Inspired by the Life of Madam C.J. Walker,Scripted,English,Drama,Drama,2020,48,7.7,Ended,Streaming
+38051,The Time Traveler's Wife,Scripted,English,"Drama, Romance, Science-Fiction",Drama,2022,54,7.3,Ended,TV network
+38060,All About the Washingtons,Scripted,English,"Comedy, Family",Comedy,2018,25,4.1,Ended,Streaming
+38064,When Hope Calls,Scripted,English,"Drama, Family, Romance",Drama,2019,60,6.3,Running,TV network
+38065,Secrets of the Zoo,Documentary,English,Nature,Nature,2018,60,8.0,Running,TV network
+38086,Shrill,Scripted,English,Comedy,Comedy,2019,28,5.4,Ended,Streaming
+38090,Forever,Scripted,English,"Drama, Comedy",Drama,2018,29,5.3,Ended,Streaming
+38093,Баба Яга против!,Animation,Russian,,,1979,9,7.5,Ended,TV network
+38100,Random Acts of Flyness,Scripted,English,Comedy,Comedy,2018,31,2.7,Ended,TV network
+38101,The Guest,Scripted,Korean,"Drama, Mystery, Supernatural",Drama,2018,60,7.7,Ended,TV network
+38104,The Masked Singer,Reality,English,Music,Music,2019,63,4.4,Running,TV network
+38107,Mental Samurai,Game Show,English,,,2019,60,5.4,Ended,TV network
+38114,Super Drags,Animation,Portuguese,Comedy,Comedy,2018,25,6.8,Ended,Streaming
+38141,"Enemies: The President, Justice, & The FBI",Documentary,English,History,History,2018,60,6.7,Ended,TV network
+38143,Mad Dog Made,Documentary,English,,,2018,60,6.8,Ended,TV network
+38149,Million Dollar Mile,Reality,English,,,2019,67,4.2,Ended,TV network
+38180,Rascal Does Not Dream of Bunny Girl Senpai,Animation,Japanese,"Comedy, Anime, Romance",Comedy,2018,30,7.5,Ended,TV network
+38181,Search for Second Earth,Documentary,English,,,2018,60,6.5,Ended,TV network
+38240,There She Goes,Scripted,English,"Drama, Comedy, Family",Drama,2018,30,7.1,Ended,Streaming
+38241,Ghosts,Scripted,English,"Comedy, Supernatural",Comedy,2019,29,7.5,Ended,Streaming
+38242,Sally4Ever,Scripted,English,"Drama, Comedy, Romance",Drama,2018,40,5.5,Ended,TV network
+38249,Magic for Humans,Reality,English,,,2018,23,7.0,To Be Determined,Streaming
+40002,Цыган,Scripted,Russian,,,1980,83,6.8,Ended,TV network
+40003,Приключения капитана Врунгеля,Animation,Russian,,,1979,10,7.0,Ended,TV network
+40010,Around the World in Eighty Days,Animation,English,Comedy,Comedy,1972,30,7.6,Ended,TV network
+40019,Selena: The Series,Scripted,English,"Drama, Family, Music",Drama,2020,37,6.6,Ended,Streaming
+40026,Earth's Great Rivers,Documentary,English,Nature,Nature,2019,60,8.0,Ended,TV network
+40032,The Night That Didn't End,Documentary,English,Crime,Crime,2018,60,7.2,Running,TV network
+40037,WOW - Women of Wrestling,Sports,English,,,2019,60,3.0,Running,TV network
+40042,Возвращение блудного попугая,Animation,Russian,,,1984,14,6.9,Ended,TV network
+40047,Love Comes Softly,Scripted,English,"Drama, Romance, Western",Drama,2003,90,7.6,Ended,TV network
+40051,Приключения Незнайки и его друзей,Animation,Russian,,,1971,18,5.3,Ended,TV network
+40064,Lindsay Lohan's Beach Club,Reality,English,,,2019,60,5.3,Ended,TV network
+40065,Визит к Минотавру,Scripted,Russian,,,1987,74,8.0,Ended,TV network
+40077,"Гардемарины, вперед!",Scripted,Russian,"Drama, Adventure, Romance",Drama,1988,75,7.5,Ended,TV network
+40079,Капитан Немо,Scripted,Russian,,,1975,90,7.5,Ended,TV network
+40083,"Осторожно, обезьянки",Animation,Russian,,,1983,10,8.0,Ended,TV network
+40111,Les Rivières pourpres,Scripted,French,"Drama, Action, Crime",Drama,2018,55,7.1,Ended,TV network
+40131,The School Nurse Files,Scripted,Korean,"Drama, Comedy, Fantasy",Drama,2020,51,7.2,Ended,Streaming
+40140,The Rising of the Shield Hero,Animation,Japanese,"Action, Adventure, Anime, Fantasy",Action,2019,30,7.2,To Be Determined,TV network
+40147,The Promised Neverland,Animation,Japanese,"Anime, Horror, Science-Fiction, Mystery",Anime,2019,25,7.5,Ended,TV network
+40150,ThunderCats Roar,Animation,English,"Comedy, Action, Children",Comedy,2020,15,6.7,Ended,TV network
+40171,Malibu Rescue: The Series,Scripted,English,"Comedy, Action, Family",Comedy,2019,24,5.7,Ended,Streaming
+40177,American Style,Documentary,English,History,History,2019,60,7.0,Ended,TV network
+40179,Driven,Scripted,English,"Drama, Romance",Drama,2018,37,7.2,Ended,Streaming
+40244,Windy City Rehab,Reality,English,DIY,DIY,2019,63,6.7,Running,TV network
+40248,Bad Chad Customs,Documentary,English,,,2019,60,6.4,Ended,TV network
+42012,Helstrom,Scripted,English,"Drama, Science-Fiction, Supernatural",Drama,2020,50,6.8,Ended,Streaming
+42018,68 Whiskey,Scripted,English,"Drama, Comedy",Drama,2020,60,6.9,Ended,TV network
+42021,Space Goofs,Animation,English,"Comedy, Children",Comedy,1997,13,6.8,Ended,TV network
+42022,RoboRoach,Animation,English,"Comedy, Adventure",Comedy,2002,25,6.6,Ended,TV network
+42024,Walter Melon,Animation,French,"Comedy, Adventure, Children",Comedy,1997,11,3.8,Ended,TV network
+42062,Outer Banks,Scripted,English,"Adventure, Crime, Mystery",Adventure,2020,51,6.9,Ended,Streaming
+42067,This Way Up,Scripted,English,"Drama, Comedy",Drama,2019,25,6.5,Ended,Streaming
+42068,Search: WWW,Scripted,Korean,"Drama, Romance",Drama,2019,90,6.8,Ended,TV network
+42077,Zombies,Scripted,English,"Fantasy, Music",Fantasy,2018,114,4.8,Running,TV network
+42088,15 Days,Scripted,English,"Drama, Crime, Mystery",Drama,2019,60,5.7,Ended,TV network
+42089,The 410,Scripted,English,"Drama, Crime, Thriller",Drama,2019,26,6.2,Ended,Streaming
+42092,Mysteries Decoded,Documentary,English,"Crime, Mystery",Crime,2019,60,5.6,To Be Determined,TV network
+42096,The Aquarium,Documentary,English,Nature,Nature,2019,60,7.6,Ended,TV network
+42120,Doctor John,Scripted,Korean,"Drama, Medical",Drama,2019,35,6.4,Ended,TV network
+42130,Birdgirl,Animation,English,Comedy,Comedy,2021,30,7.0,Ended,TV network
+42133,OutMatched,Scripted,English,"Comedy, Family",Comedy,2020,30,5.8,Ended,TV network
+42140,Utopia Falls,Scripted,English,"Drama, Music, Science-Fiction",Drama,2020,60,5.5,Ended,Streaming
+42148,Chief of Staff,Scripted,Korean,"Drama, Thriller",Drama,2019,80,7.3,Ended,TV network
+42149,Perfect Harmony,Scripted,English,Comedy,Comedy,2019,30,6.4,Ended,TV network
+42152,The Baker and the Beauty,Scripted,English,"Drama, Comedy, Romance",Drama,2020,60,7.3,Ended,TV network
+42155,Vinland Saga,Animation,Japanese,"Action, Adventure, Anime",Action,2019,30,8.0,Running,TV network
+42158,Sunnyside,Scripted,English,Comedy,Comedy,2019,30,5.0,Ended,Streaming
+42164,9-1-1: Lone Star,Scripted,English,"Drama, Action, Crime",Drama,2020,61,6.9,Ended,TV network
+42165,United We Fall,Scripted,English,Comedy,Comedy,2020,30,7.3,Ended,TV network
+42166,The Unicorn,Scripted,English,"Comedy, Family, Romance",Comedy,2019,30,6.4,Ended,TV network
+42167,Bob ♥ Abishola,Scripted,English,"Comedy, Romance",Comedy,2019,30,6.5,Ended,TV network
+42168,Broke,Scripted,English,Comedy,Comedy,2020,30,6.1,Ended,TV network
+42175,90 Day Fiancé: The Other Way,Reality,English,"Romance, Travel",Romance,2019,85,5.7,Running,TV network
+42177,The Hills: New Beginnings,Reality,English,,,2019,60,5.5,Ended,TV network
+42180,Kids Say the Darndest Things,Variety,English,"Comedy, Children",Comedy,2019,43,5.7,Ended,TV network
+42181,All Rise,Scripted,English,"Drama, Legal",Drama,2019,60,6.7,Ended,TV network
+42183,LEGO City Adventures,Animation,English,"Comedy, Children",Comedy,2019,13,6.8,Ended,Streaming
+42189,All Elite Wrestling: Dynamite,Sports,English,,,2019,124,6.7,Running,TV network
+42193,Star Trek: Picard,Scripted,English,"Drama, Action, Science-Fiction",Drama,2020,50,7.8,Ended,Streaming
+42209,Mystery 101,Scripted,English,"Drama, Crime, Mystery",Drama,2019,120,7.3,Ended,TV network
+42212,sMothered,Reality,English,,,2019,60,6.8,To Be Determined,TV network
+42213,Chad,Scripted,English,Comedy,Comedy,2021,25,2.1,Ended,Streaming
+42222,Leila,Scripted,Hindi,"Drama, Science-Fiction, Thriller",Drama,2019,46,6.7,Ended,Streaming
+42224,The Naked Director,Scripted,Japanese,"Drama, Comedy, Adult",Drama,2019,50,6.1,Ended,Streaming
+44007,Call Me Kat,Scripted,English,"Comedy, Romance",Comedy,2021,30,4.8,Ended,TV network
+44008,Until We Meet Again,Scripted,Thai,"Drama, Fantasy, Romance",Drama,2019,60,7.6,Ended,Streaming
+44030,The Good Place: The Selection,Scripted,English,"Comedy, Fantasy, Supernatural",Comedy,2019,3,6.0,Ended,Streaming
+44036,Cruel Summer,Scripted,English,"Drama, Thriller, Mystery",Drama,2021,60,7.4,Ended,TV network
+44058,Make It Live: On the Beach,Scripted,Thai,"Drama, Romance",Drama,2019,20,5.3,Ended,Streaming
+44059,Oprah's Book Club,Talk Show,English,,,2019,32,2.8,Running,Streaming
+44076,Dorothy and the Wizard of Oz,Animation,English,"Adventure, Children, Fantasy",Adventure,2017,15,5.8,Ended,TV network
+44079,Ghost Adventures: Serial Killer Spirits,Reality,English,Supernatural,Supernatural,2019,60,7.8,Ended,TV network
+44080,How To with John Wilson,Documentary,English,Comedy,Comedy,2020,29,5.8,Ended,TV network
+44084,Ren: The Girl with the Mark,Scripted,English,"Drama, Adventure, Fantasy",Drama,2016,14,6.0,Running,Streaming
+44113,Christmas in Evergreen,Scripted,English,"Drama, Family, Romance",Drama,2017,120,6.7,Ended,TV network
+44129,Killer Siblings,Documentary,English,Crime,Crime,2019,60,7.7,Running,TV network
+44156,Lost Cities with Albert Lin,Documentary,English,History,History,2019,60,7.4,Running,TV network
+44168,Alex Rider,Scripted,English,"Action, Adventure, Espionage",Action,2020,45,7.1,Ended,Streaming
+44209,Tough As Nails,Reality,English,,,2020,61,6.5,Ended,TV network
+44219,Human Resources,Animation,English,"Comedy, Fantasy",Comedy,2022,27,6.6,Ended,Streaming
+44220,Blacklist,Scripted,Thai,"Drama, Romance",Drama,2019,60,6.8,Ended,TV network
+44235,The Commons,Scripted,English,"Drama, Thriller",Drama,2019,45,6.6,Ended,Streaming
+44236,Deathstroke: Knights & Dragons,Animation,English,"Drama, Action",Drama,2020,38,7.5,Ended,Streaming
+44249,The Ready Room,Talk Show,English,,,2019,28,7.9,Running,Streaming
+46012,The Princess Switch,Scripted,English,"Drama, Family, Romance",Drama,2018,102,7.3,Ended,Streaming
+46018,La Valla,Scripted,Spanish,"Drama, Science-Fiction",Drama,2020,50,7.0,Ended,Streaming
+46062,Big Sky,Scripted,English,"Drama, Crime, Thriller",Drama,2020,60,6.7,Ended,TV network
+46064,Physical,Scripted,English,"Drama, Comedy",Drama,2021,29,6.0,Ended,Streaming
+46065,One Piece,Scripted,English,"Action, Adventure, Fantasy",Action,2023,58,7.7,Running,Streaming
+46068,Children Ruin Everything,Scripted,English,Comedy,Comedy,2022,30,6.7,Ended,TV network
+46073,Sex/Life,Scripted,English,"Drama, Comedy, Adult",Drama,2021,50,5.7,Ended,Streaming
+46075,Glitch Techs,Animation,English,"Action, Children, Science-Fiction",Action,2020,26,7.8,Ended,Streaming
+46083,On the Verge,Scripted,English,"Drama, Comedy",Drama,2021,32,5.4,Ended,TV network
+46094,A League of Their Own,Scripted,English,"Drama, Comedy, Sports",Drama,2022,54,6.9,Ended,Streaming
+46106,Love Fraud,Documentary,English,Crime,Crime,2020,60,6.2,Ended,TV network
+46144,Legendary,Reality,English,Music,Music,2020,48,5.8,Ended,Streaming
+46151,Royal History's Biggest Fibs with Lucy Worsley,Documentary,English,History,History,2020,60,7.8,Running,TV network
+46165,Very Scary People,Documentary,English,Crime,Crime,2019,67,6.3,Running,TV network
+46167,Love Is Blind,Reality,English,Romance,Romance,2020,61,5.3,Running,Streaming
+46171,I Can See Your Voice,Game Show,English,Music,Music,2020,60,4.1,Ended,TV network
+46174,Turner & Hooch,Scripted,English,"Drama, Family",Drama,2021,47,6.6,Ended,Streaming
+46183,Триггер,Scripted,Russian,"Drama, Thriller, Mystery",Drama,2020,51,7.4,Running,Streaming
+46198,Meet the Richardsons,Scripted,English,Comedy,Comedy,2020,40,5.7,Ended,Streaming
+46214,The Alaska Triangle,Documentary,English,Mystery,Mystery,2020,60,4.3,Ended,TV network
+46234,The Windsors: Inside the Royal Dynasty,Documentary,English,,,2020,60,6.4,Running,TV network
+46236,Moonshiners: Master Distiller,Reality,English,,,2020,61,6.2,Running,TV network
+46238,The Tourist,Scripted,English,"Drama, Thriller, Mystery",Drama,2022,57,7.0,Ended,Streaming
+46240,The Daily Life of the Immortal King,Animation,Chinese,"Adventure, Anime, Fantasy",Adventure,2020,18,6.8,To Be Determined,Streaming
+46241,Die Hart,Scripted,English,"Comedy, Action, Thriller",Comedy,2020,11,4.8,Ended,Streaming
+48000,American Horror Stories,Scripted,English,Horror,Horror,2021,43,6.4,Ended,Streaming
+48006,W głębi lasu,Scripted,Polish,"Drama, Crime, Thriller",Drama,2020,51,6.9,Ended,Streaming
+48007,Scott's Vacation House Rules,Reality,English,DIY,DIY,2020,60,7.8,Running,TV network
+48016,JU-ON: Origins,Scripted,Japanese,"Horror, Supernatural",Horror,2020,29,6.1,Ended,Streaming
+48022,Sløborn,Scripted,German,"Drama, Thriller",Drama,2020,51,6.7,Ended,Streaming
+48104,It's Okay to Not Be Okay,Scripted,Korean,"Drama, Fantasy, Romance",Drama,2020,90,7.8,Ended,TV network
+48108,Percy Jackson and the Olympians,Scripted,English,"Adventure, Fantasy, Supernatural",Adventure,2023,40,6.7,Running,Streaming
+48133,Side Hustle,Scripted,English,"Comedy, Children, Family",Comedy,2020,30,4.3,Ended,TV network
+48185,Harlan Coben's Stay Close,Scripted,English,"Drama, Thriller, Mystery",Drama,2021,47,6.4,Ended,Streaming
+48186,The Killer Truth,Documentary,English,Crime,Crime,2020,60,5.3,Ended,TV network
+48233,Staged,Scripted,English,"Drama, Comedy",Drama,2020,17,8.0,Ended,Streaming
+48241,Anatomy of a Scandal,Scripted,English,"Drama, Thriller",Drama,2022,45,6.9,Ended,Streaming
+50002,Women of the Movement,Scripted,English,Drama,Drama,2022,65,4.7,Ended,TV network
+50014,The Expecting,Scripted,English,"Horror, Thriller",Horror,2020,8,6.7,Ended,Streaming
+50050,Quaranthings The Series,Scripted,Tagalog,"Drama, Romance",Drama,2020,22,6.8,Ended,Streaming
+50051,Friend Forever The Series,Scripted,Thai,"Drama, Romance",Drama,2020,60,6.2,Ended,TV network
+50053,Dad Stop Embarrassing Me!,Scripted,English,Comedy,Comedy,2021,26,2.7,Ended,Streaming
+50057,Five Days at Memorial,Scripted,English,Drama,Drama,2022,47,6.3,Ended,Streaming
+50087,Chip 'n' Dale Park Life,Animation,English,"Comedy, Adventure, Children",Comedy,2021,7,7.0,Ended,Streaming
+50088,Welcome to the Blumhouse,Scripted,English,Horror,Horror,2020,89,6.3,Ended,Streaming
+50132,Emergency Call,Documentary,English,,,2020,61,6.7,To Be Determined,TV network
+50138,Ancient Civilizations,Documentary,English,History,History,2017,29,7.0,To Be Determined,Streaming
+50150,Wilmore,Talk Show,English,Comedy,Comedy,2020,25,6.8,Ended,Streaming
+50176,Awaken,Scripted,Korean,"Romance, Thriller, Mystery",Romance,2020,70,6.6,Ended,TV network
+50189,Agents of Chaos,Documentary,English,History,History,2020,119,4.8,Ended,TV network
+50194,D.P.,Scripted,Korean,"Drama, Crime, Thriller",Drama,2021,51,8.0,Ended,Streaming
+50214,Furia,Scripted,Norwegian,"Drama, Crime, Thriller",Drama,2021,52,6.0,To Be Determined,Streaming
+50242,The Silent Sea,Scripted,Korean,"Science-Fiction, Thriller, Mystery",Science-Fiction,2021,45,6.7,Ended,Streaming
+52026,The Hidden Dungeon Only I Can Enter,Animation,Japanese,"Adventure, Anime, Fantasy, Romance",Adventure,2021,30,6.3,To Be Determined,TV network
+52033,Fraggle Rock: The Animated Series,Animation,English,,,1987,15,7.2,Ended,TV network
+52048,Родком,Scripted,Russian,"Comedy, Romance",Comedy,2020,30,7.3,Ended,TV network
+52058,Celebrity Wheel of Fortune,Game Show,English,,,2021,58,6.4,Running,TV network
+52071,Heaven's Gate: The Cult of Cults,Documentary,English,History,History,2020,51,7.4,Ended,Streaming
+52081,Conspiracies Decoded,Documentary,English,,,2020,60,3.9,Ended,TV network
+52083,Un asunto privado,Scripted,Spanish,"Comedy, Action, Mystery",Comedy,2022,45,5.8,Ended,Streaming
+52091,Bottom-Tier Character Tomozaki,Animation,Japanese,Anime,Anime,2021,27,6.8,To Be Determined,TV network
+52096,She Would Never Know,Scripted,Korean,"Drama, Comedy, Romance",Drama,2021,80,8.0,Ended,TV network
+52119,3 Caminos,Scripted,Spanish,"Drama, Comedy, Adventure",Drama,2021,49,5.8,Ended,Streaming
+52127,Zebrarummet,Scripted,Swedish,"Drama, Crime",Drama,2021,42,6.0,Ended,Streaming
+52141,After the Night,Documentary,English,Crime,Crime,2020,50,7.8,Ended,Streaming
+52146,Empires of New York,Documentary,English,,,2020,60,5.2,Running,TV network
+52190,God's Favorite Idiot,Scripted,English,"Comedy, Fantasy, Romance",Comedy,2022,27,6.7,Ended,Streaming
+52193,Acapulco,Scripted,Spanish,Comedy,Comedy,2021,32,6.2,Ended,Streaming
+52201,The Big Leap,Scripted,English,"Drama, Comedy",Drama,2021,60,6.9,Ended,TV network
+52202,Candy,Scripted,English,"Drama, Crime",Drama,2022,51,7.4,Ended,Streaming
+52223,Mama Gogo,Scripted,Thai,"Comedy, Romance",Comedy,2022,60,7.8,Ended,TV network
+52230,Bump,Scripted,English,Drama,Drama,2021,30,7.0,Ended,Streaming
+52234,Baker Boys,Scripted,Thai,"Drama, Romance, Mystery",Drama,2021,60,6.6,Ended,TV network
+52237,Bad Buddy,Scripted,Thai,"Comedy, Romance",Comedy,2021,60,7.9,Ended,TV network
+52240,Not Me,Scripted,Thai,"Action, Crime, Romance",Action,2021,60,7.8,Ended,TV network
+52243,Naomi,Scripted,English,"Drama, Action, Adventure",Drama,2022,60,5.5,Ended,TV network
+52246,Elliott from Earth,Animation,English,"Comedy, Science-Fiction",Comedy,2021,15,7.5,Ended,TV network
+52247,Otherside Picnic,Animation,Japanese,"Adventure, Anime, Fantasy",Adventure,2021,25,6.5,Ended,TV network
+53647,Wednesday,Scripted,English,"Comedy, Mystery, Supernatural",Comedy,2022,54,7.9,Running,Streaming
+54033,Wu Shen Zhu Zai,Animation,Chinese,"Action, Adventure, Anime, Fantasy",Action,2020,7,7.1,Running,Streaming
+54051,Y Destiny,Scripted,Thai,"Drama, Comedy, Romance",Drama,2021,59,7.8,Ended,Streaming
+54052,Nitiman The Series,Scripted,Thai,"Drama, Romance, Sports",Drama,2021,60,7.7,Ended,TV network
+54061,Fleishman is in Trouble,Scripted,English,Drama,Drama,2022,52,6.0,Ended,Streaming
+54098,Baby Shark's Big Show!,Animation,English,,,2020,15,5.8,Ended,TV network
+54127,Let the Right One In,Scripted,English,"Drama, Supernatural",Drama,2022,53,7.6,Ended,TV network
+54128,Poker Face,Scripted,English,"Drama, Crime, Mystery",Drama,2023,51,7.1,Ended,Streaming
+54149,Imitation,Scripted,Korean,"Comedy, Music, Romance",Comedy,2021,60,6.6,Ended,TV network
+54158,KinnPorsche,Scripted,Thai,"Drama, Action, Romance",Drama,2022,60,7.7,Ended,TV network
+54159,Holmes Family Effect,Reality,English,,,2021,60,7.8,Running,TV network
+54161,Confronting a Serial Killer,Documentary,English,Crime,Crime,2021,60,5.8,Ended,TV network
+54182,"Don't Toy with Me, Miss Nagatoro",Animation,Japanese,"Anime, Romance",Anime,2021,25,6.3,Running,TV network
+54193,Jonah Hex: Motion Comics,Animation,English,,,2010,13,5.8,Ended,TV network
+54197,Bad Roommate,Scripted,Thai,"Drama, Comedy, Romance",Drama,2021,2,6.5,Ended,Streaming
+54198,The Bear,Scripted,English,"Drama, Comedy, Food",Drama,2022,35,7.3,Ended,Streaming
+54200,Better Call Saul Presents: Slippin' Jimmy,Animation,English,Comedy,Comedy,2022,9,3.2,Ended,Streaming
+54206,Joe Pickett,Scripted,English,"Drama, Western",Drama,2021,50,7.6,Ended,Streaming
+56039,Class of '09,Scripted,English,"Crime, Science-Fiction, Thriller",Crime,2023,43,5.1,Ended,Streaming
+56069,A Tale Dark & Grimm,Animation,English,"Comedy, Adventure, Fantasy",Comedy,2021,30,5.0,Ended,Streaming
+56071,Super Giant Robot Brothers,Animation,English,"Comedy, Action, Adventure",Comedy,2022,24,5.3,Ended,Streaming
+56075,Strange Planet,Animation,English,Family,Family,2023,22,5.9,Ended,Streaming
+56084,Ranking of Kings,Animation,Japanese,"Adventure, Anime, Fantasy",Adventure,2021,30,6.6,Ended,TV network
+56089,The Veil,Scripted,Korean,"Action, Crime, Espionage",Action,2021,80,6.3,Ended,TV network
+56099,Under the Banner of Heaven,Scripted,English,"Drama, Crime, Mystery",Drama,2022,68,7.1,Ended,Streaming
+56101,Blue Birthday,Scripted,Korean,"Drama, Fantasy, Romance",Drama,2021,30,7.2,Ended,Streaming
+56160,The Moth Effect,Variety,English,Comedy,Comedy,2021,18,4.0,Ended,Streaming
+56163,Relentless,Documentary,English,Crime,Crime,2021,50,6.5,To Be Determined,Streaming
+56178,Souls,Scripted,German,"Drama, Thriller",Drama,2022,43,7.0,To Be Determined,Streaming
+56181,Hard Cell,Scripted,English,Comedy,Comedy,2022,26,6.4,Ended,Streaming
+56187,City on Fire,Scripted,English,"Drama, Crime, Thriller",Drama,2023,51,5.7,Ended,Streaming
+56189,Lie With Me,Scripted,English,"Drama, Thriller",Drama,2021,60,6.6,Ended,TV network
+56197,Sebastian Fitzeks Die Therapie,Scripted,German,"Crime, Thriller",Crime,2023,48,6.5,Ended,Streaming
+56198,Kleo,Scripted,German,"Action, Thriller, Espionage",Action,2022,50,6.1,Ended,Streaming
+56220,The Simpsons Specials,Animation,English,,,2021,15,7.3,To Be Determined,Streaming
+56221,Gold Rush: Winter's Fortune,Reality,English,,,2021,65,6.4,Ended,TV network
+56236,Les Frères Apocalypse,Animation,French,,,2020,30,5.4,Ended,TV network
+58000,Litvinenko,Scripted,English,Drama,Drama,2022,47,5.9,Ended,Streaming
+58017,Fahlanruk,Scripted,Thai,"Drama, Romance",Drama,2022,60,7.2,Ended,TV network
+58023,Fairfax,Animation,English,"Comedy, Adventure",Comedy,2021,26,5.8,Ended,Streaming
+58024,The Billion Dollar Code,Scripted,German,"Drama, Legal",Drama,2021,67,6.4,Ended,Streaming
+58027,Inspector Koo,Scripted,Korean,"Comedy, Action, Thriller",Comedy,2021,90,6.2,Ended,TV network
+58063,Bob Morane,Animation,English,,,1998,30,7.5,Ended,TV network
+58118,The Haunted Museum,Documentary,English,,,2021,38,7.3,To Be Determined,Streaming
+58167,With Love,Scripted,English,"Drama, Comedy, Romance",Drama,2021,50,5.5,Ended,Streaming
+58173,The Suspect,Scripted,English,"Drama, Thriller",Drama,2022,61,6.7,Ended,TV network
+58177,The Traitors,Game Show,English,"Action, Adventure, Thriller",Action,2023,60,7.4,Running,TV network
+58184,The Patient,Scripted,English,"Drama, Thriller, Mystery",Drama,2022,30,5.9,Ended,Streaming
+58201,My Ride,Scripted,Thai,"Drama, Romance, Medical",Drama,2022,60,7.0,Ended,TV network
+58204,Oh! My Sunshine Night,Scripted,Thai,"Drama, Romance",Drama,2022,50,7.7,Ended,Streaming
+58219,Strappare Lungo i Bordi,Animation,Italian,"Drama, Comedy",Drama,2021,20,8.1,Ended,Streaming
+58225,That '90s Show,Scripted,English,Comedy,Comedy,2023,23,5.5,Ended,Streaming
+60012,Avoidance,Scripted,English,Comedy,Comedy,2022,29,6.8,Ended,Streaming
+60023,What Zabb Man,Scripted,Thai,"Drama, Food, Romance",Drama,2022,60,7.2,Ended,TV network
+60025,Semantic Error,Scripted,Korean,"Drama, Romance",Drama,2022,24,7.8,Ended,Streaming
+60052,The Real Dirty Dancing,Reality,English,Music,Music,2022,60,1.6,Ended,TV network
+60061,Worst Roommate Ever,Documentary,English,"Drama, Crime",Drama,2022,49,7.1,Ended,Streaming
+60067,Doomlands,Animation,English,Comedy,Comedy,2022,11,7.0,Ended,Streaming
+60070,No Return,Scripted,English,"Drama, Crime, Thriller",Drama,2022,60,5.9,Ended,Streaming
+60077,"Newark, Newark",Scripted,English,Comedy,Comedy,2022,29,5.0,To Be Determined,Streaming
+60090,Monarch: Legacy of Monsters,Scripted,English,"Action, Adventure, Science-Fiction",Action,2023,47,7.4,To Be Determined,Streaming
+60121,In Your Heart,Scripted,Chinese,"Drama, Romance",Drama,2022,20,6.3,Ended,Streaming
+60122,Our Days,Scripted,Thai,"Drama, Romance, Sports",Drama,2022,60,7.4,Ended,TV network
+60123,Unforgotten Night,Scripted,Thai,"Drama, Romance",Drama,2022,60,7.8,Ended,TV network
+60126,Queen Charlotte: A Bridgerton Story,Scripted,English,"Drama, Romance",Drama,2023,65,7.1,Ended,Streaming
+60127,After the Verdict,Scripted,English,"Drama, Crime, Legal",Drama,2022,60,6.8,Ended,TV network
+60152,I Annoyed Millions of Cultivators,Animation,Chinese,"Comedy, Action, Fantasy",Comedy,2021,7,7.6,Running,Streaming
+60171,Tomorrow,Scripted,Korean,"Drama, Action, Fantasy",Drama,2022,60,7.4,Ended,TV network
+60172,Somebody,Scripted,Korean,"Drama, Thriller, Mystery",Drama,2022,55,6.0,Ended,Streaming
+60173,Why Her?,Scripted,Korean,"Drama, Romance, Mystery",Drama,2022,70,6.8,Ended,TV network
+60174,The Golden Spoon,Scripted,Korean,"Fantasy, Romance, Thriller",Fantasy,2022,73,5.0,Ended,TV network
+60176,Cheer Up,Scripted,Korean,"Drama, Romance, Mystery",Drama,2022,61,7.2,Ended,TV network
+60196,Welcome to Chippendales,Scripted,English,"Drama, Comedy, Crime",Drama,2022,41,6.6,Ended,Streaming
+60213,The Diplomat,Scripted,English,"Drama, Thriller",Drama,2023,50,7.9,Running,Streaming
+60245,Adam Eats the 80s,Reality,English,"Food, Travel, History",Food,2022,30,6.8,Ended,TV network
+60248,Big Boys,Scripted,English,Comedy,Comedy,2022,24,6.6,Ended,Streaming
+62002,Lucy Worsley Investigates,Documentary,English,History,History,2022,59,8.1,Running,TV network
+62012,Juice,Scripted,English,Comedy,Comedy,2023,24,6.8,Ended,Streaming
+62023,Lopez vs Lopez,Scripted,English,"Comedy, Family",Comedy,2022,30,4.0,Ended,TV network
+62029,So Help Me Todd,Scripted,English,"Drama, Comedy, Family",Drama,2022,60,6.8,Ended,TV network
+62030,Light & Magic,Documentary,English,,,2022,60,7.6,Running,Streaming
+62033,Love Class,Scripted,Korean,"Drama, Romance",Drama,2022,20,7.0,Running,Streaming
+62046,Real Girlfriends in Paris,Reality,English,Romance,Romance,2022,60,5.0,To Be Determined,TV network
+62057,Alaska Daily,Scripted,English,Drama,Drama,2022,59,7.7,Ended,TV network
+62105,Spooked Scotland,Reality,English,"History, Supernatural",History,2022,60,5.3,Running,TV network
+62106,Kuş Uçuşu,Scripted,Turkish,Drama,Drama,2022,47,7.5,Ended,Streaming
+62116,Gordon Ramsay's Food Stars,Reality,English,Food,Food,2023,60,4.6,Ended,TV network
+62124,Romantic Getaway,Scripted,English,"Drama, Comedy",Drama,2022,22,7.1,To Be Determined,Streaming
+62143,Against the Sky Supreme,Animation,Chinese,"Action, Adventure, Anime, Fantasy",Action,2021,7,6.7,Running,Streaming
+62163,Amanda & Alan's Italian Job,Reality,English,"Travel, DIY",Travel,2023,29,7.3,Ended,Streaming
+62171,Ghost Adventures: House Calls,Reality,English,Supernatural,Supernatural,2022,54,8.0,Running,TV network
+62174,The Tattooist of Auschwitz,Scripted,English,"Drama, History",Drama,2024,54,7.5,Ended,Streaming
+62214,Old Fashion Cupcake,Scripted,Japanese,"Drama, Romance",Drama,2022,30,7.3,Ended,TV network
+62220,Rick and Morty: The Anime,Animation,Japanese,,,2024,30,3.4,Ended,TV network
+62221,Big Mouth,Scripted,Korean,"Drama, Thriller, Legal",Drama,2022,63,7.6,Ended,TV network
+62228,Sins of the Amish,Documentary,English,Crime,Crime,2022,55,6.0,Ended,Streaming
+62238,Las Azules,Scripted,Spanish,"Drama, Crime",Drama,2024,55,5.8,Running,Streaming
+62248,Alchemy of Souls,Scripted,Korean,"Action, Fantasy, Romance",Action,2022,80,8.1,Ended,TV network
+64010,Beast Tamer,Animation,Japanese,"Action, Adventure, Anime, Fantasy",Action,2022,24,5.4,Ended,Streaming
+64015,House of Ninjas,Scripted,Japanese,"Drama, Action",Drama,2024,53,7.0,To Be Determined,Streaming
+64021,Farmer Wants a Wife,Reality,English,Romance,Romance,2023,60,7.5,Running,TV network
+64028,Dope Thief,Scripted,English,"Drama, Crime",Drama,2025,48,7.2,To Be Determined,Streaming
+64033,Weak Hero: Class 1,Scripted,Korean,"Action, Crime",Action,2022,42,7.8,Running,Streaming
+64034,Momgap,Scripted,Korean,"Drama, Thriller",Drama,2022,40,7.7,Ended,Streaming
+64044,Marvel Television Special Presentation,Scripted,English,"Drama, Action, Fantasy",Drama,2022,48,7.9,To Be Determined,Streaming
+64056,Big Dragon,Scripted,Thai,"Drama, Romance",Drama,2022,60,7.6,Ended,TV network
+64071,Yalı Çapkını,Scripted,Turkish,Drama,Drama,2022,150,5.9,Ended,TV network
+64086,My Lady Jane,Scripted,English,"Comedy, Fantasy, Romance",Comedy,2024,50,7.1,Ended,Streaming
+64089,Khun Chai,Scripted,Thai,"Drama, Romance, History",Drama,2022,90,6.3,Ended,TV network
+64111,Moving,Scripted,Korean,"Drama, Action, Fantasy",Drama,2023,47,7.4,To Be Determined,Streaming
+64153,Our Blooming Youth,Scripted,Korean,"Romance, Supernatural",Romance,2023,63,7.8,Ended,TV network
+64154,Timeless Tales from Hallmark,Animation,English,"Children, Fantasy, Music",Children,1990,30,5.8,Ended,TV network
+64208,Конец света,Scripted,Russian,"Comedy, Fantasy",Comedy,2022,49,7.8,Ended,Streaming
+64211,Si lo hubiera sabido,Scripted,Spanish,"Drama, Comedy, Romance",Drama,2022,35,6.8,Ended,Streaming
+64216,Hit Bite Love,Scripted,Thai,"Comedy, Romance",Comedy,2023,60,6.6,Ended,TV network
+64227,Love to Hate You,Scripted,Korean,"Drama, Comedy, Romance",Drama,2023,53,7.6,Ended,Streaming
+64229,A Time Called You,Scripted,Korean,"Crime, Fantasy, Romance",Crime,2023,61,7.9,Ended,Streaming
+66008,Хэдшот,Scripted,Russian,"Drama, Comedy, Science-Fiction",Drama,2023,46,7.0,Ended,Streaming
+66009,Revenant,Scripted,Korean,"Thriller, Mystery, Supernatural",Thriller,2023,67,6.0,Ended,TV network
+66012,Deadman's Curse,Documentary,English,,,2022,71,7.6,Running,TV network
+66016,Farhat: The Black Scorpion,Animation,Italian,Adventure,Adventure,2009,25,5.3,Ended,TV network
+66080,Little Bill,Animation,English,"Children, Family",Children,1999,30,6.3,Ended,TV network
+66125,Crazy Fun Park,Scripted,English,"Adventure, Fantasy, Science-Fiction",Adventure,2023,27,5.8,To Be Determined,Streaming
+66129,Floribama Murders,Documentary,English,Crime,Crime,2023,60,7.0,Running,TV network
+66130,Undead Unluck,Animation,Japanese,"Action, Adventure, Anime",Action,2023,24,6.8,Running,TV network
+66140,After the Party,Scripted,English,"Drama, Crime",Drama,2023,61,6.7,Ended,TV network
+66182,Everyone Else Burns,Scripted,English,Comedy,Comedy,2023,23,6.5,Ended,Streaming
+66218,The Dangers in My Heart,Animation,Japanese,"Comedy, Anime, Romance",Comedy,2023,24,7.1,To Be Determined,TV network
+66227,The Playboy Murders,Documentary,English,Crime,Crime,2023,60,5.4,To Be Determined,TV network
+68019,This Is Mark Rober,Reality,English,,,2023,60,7.6,To Be Determined,TV network
+68040,Clang Invasion,Animation,English,,,2013,,4.3,Ended,TV network
+68049,The Claremont Murders,Scripted,English,"Drama, Crime, Mystery",Drama,2023,115,6.6,Ended,TV network
+68060,Terzi,Scripted,Turkish,Drama,Drama,2023,39,7.0,To Be Determined,Streaming
+68064,Cat & Keet,Animation,English,,,2015,6,7.3,Ended,Streaming
+68083,Mystery Lane,Animation,English,,,2023,30,5.5,Ended,TV network
+68096,Stars on Mars,Reality,English,,,2023,60,3.8,Ended,TV network
+68156,Boiling Point,Scripted,English,Drama,Drama,2023,58,6.9,To Be Determined,Streaming
+68176,Yatterman,Animation,Japanese,Anime,Anime,1977,30,5.5,Ended,TV network
+68193,The Shards,Scripted,English,"Drama, Crime, Thriller",Drama,2026,45,5.5,To Be Determined,Streaming
+68198,El cuerpo en llamas,Scripted,Spanish,"Drama, Crime, Mystery",Drama,2023,49,6.7,Ended,Streaming
+68223,Spy/Master,Scripted,English,"Drama, Thriller, Espionage",Drama,2023,47,6.5,Ended,Streaming
+68237,The Boroughs,Scripted,English,"Horror, Science-Fiction, Supernatural",Horror,2026,46,7.1,Ended,Streaming
+68242,Lord of the Flies,Scripted,English,Drama,Drama,2026,58,6.1,Ended,Streaming
+70000,Danger Rangers,Animation,English,"Comedy, Action, Adventure",Comedy,2005,30,3.8,Ended,TV network
+70005,Lazarus,Animation,English,"Action, Anime",Action,2025,30,6.8,Ended,TV network
+70012,Pikkuli,Animation,Finnish,Children,Children,2015,,4.8,Ended,TV network
+70024,Зебра в клеточку,Animation,,,,2020,,5.3,Running,Streaming
+70033,Killer Coaster,Scripted,French,"Comedy, Action, Crime",Comedy,2023,31,5.0,To Be Determined,Streaming
+70067,Nyani ga nyandâ Nyandâ Kamen,Animation,Japanese,"Comedy, Anime, Children",Comedy,2000,25,6.9,Ended,TV network
+70068,Sosei seiki devu adashi,Animation,Japanese,"Action, Anime, Science-Fiction",Action,2000,75,3.8,Ended,TV network
+70074,The Demon Sword Master of Excalibur Academy,Animation,Japanese,"Action, Anime, Fantasy",Action,2023,25,6.3,Ended,TV network
+70119,Telemarketers,Documentary,English,,,2023,62,7.4,Ended,TV network
+70132,The Tofus,Animation,English,"Comedy, Family",Comedy,2004,15,6.7,Ended,TV network
+70136,Breathtaking,Scripted,English,"Drama, Medical",Drama,2024,47,7.9,Ended,Streaming
+70141,Le ricette di Arturo e Kiwi,Animation,Italian,"Comedy, Children, Food",Comedy,2007,4,5.5,Ended,TV network
+70147,My Dearest,Scripted,Korean,"Drama, Romance, History",Drama,2023,69,7.8,Ended,TV network
+70181,Han River Police,Scripted,Korean,"Comedy, Action, Crime",Comedy,2023,45,5.5,Ended,Streaming
+70184,Alone,Reality,English,"Adventure, Nature",Adventure,2023,60,6.6,Ended,TV network
+70201,Магазинчик БО,Animation,Russian,,,2003,,6.3,Ended,TV network
+70210,"Mimi Cracra, c'est une copine",Animation,French,Children,Children,1994,,6.5,Ended,TV network
+70212,The Long Shadow,Scripted,English,"Drama, Crime",Drama,2023,48,7.1,Ended,Streaming
+70213,Payback,Scripted,English,"Crime, Thriller",Crime,2023,48,7.4,Ended,Streaming
+70237,Celebrity Race Across the World,Reality,English,"Adventure, Travel",Adventure,2023,60,7.6,Running,TV network
+70242,The Hardacres,Scripted,English,"Drama, Comedy, History",Drama,2024,53,6.8,Running,Streaming
+72030,Bake Me Please,Scripted,Thai,"Drama, Romance",Drama,2023,60,7.0,Ended,TV network
+72031,The Sign,Scripted,Thai,"Drama, Action, Romance",Drama,2023,60,7.4,Ended,TV network
+72049,Generation Z,Scripted,English,"Drama, Comedy, Horror",Drama,2024,47,2.9,To Be Determined,Streaming
+72050,Coma,Scripted,English,"Drama, Thriller",Drama,2024,60,6.9,Ended,TV network
+72058,Les marchiens,Animation,French,"Comedy, Adventure, Science-Fiction",Comedy,2000,12,3.8,Ended,TV network
+72059,The Unwanted Undead Adventurer,Animation,Japanese,"Action, Adventure, Anime, Fantasy",Action,2024,30,7.6,Running,TV network
+72063,Killing Sherlock: Lucy Worsley on the Case of Conan Doyle,Documentary,English,History,History,2023,59,7.2,To Be Determined,Streaming
+72066,7th Time Loop: The Villainess Enjoys a Carefree Life Married to Her Worst Enemy!,Animation,Japanese,"Adventure, Anime, Fantasy, Romance",Adventure,2024,30,7.4,Ended,TV network
+72091,"My Instant Death Ability is So Overpowered, No One in This Other World Stands a Chance Against Me!",Animation,Japanese,"Action, Adventure, Anime, Fantasy",Action,2024,30,5.4,To Be Determined,TV network
+72154,Respira,Scripted,Spanish,"Drama, Medical",Drama,2024,49,7.0,To Be Determined,Streaming
+72170,Mountain Men: Alaska,Reality,English,"Drama, Action, Adventure",Drama,2023,94,8.0,To Be Determined,TV network
+72213,My Daemon,Animation,Japanese,Anime,Anime,2023,25,7.3,Ended,Streaming
+72240,Strife,Scripted,English,"Drama, Comedy",Drama,2023,29,6.6,Running,Streaming
+72241,High Country,Scripted,English,"Thriller, Mystery",Thriller,2024,45,6.8,To Be Determined,Streaming
+74016,Калимба,Scripted,Russian,"Drama, Crime, Thriller",Drama,2024,47,6.3,Ended,Streaming
+74060,The Summit,Reality,English,Adventure,Adventure,2024,84,6.8,Ended,TV network
+74067,The Completely Made-Up Adventures of Dick Turpin,Scripted,English,"Comedy, History",Comedy,2024,31,6.5,To Be Determined,Streaming
+74068,Plum,Scripted,English,Drama,Drama,2024,52,6.2,Ended,Streaming
+74073,Oderbruch,Scripted,German,"Thriller, Mystery, Supernatural",Thriller,2024,52,7.0,Ended,Streaming
+74090,The Valley,Reality,English,,,2024,60,7.5,Running,TV network
+74130,Madam,Scripted,English,"Drama, Comedy",Drama,2024,27,6.6,To Be Determined,Streaming
+74209,Harlan Coben's Missing You,Scripted,English,"Drama, Thriller, Mystery",Drama,2025,45,6.3,Ended,Streaming
+74210,Harlan Coben's Run Away,Scripted,English,"Drama, Thriller, Mystery",Drama,2026,47,6.7,Ended,Streaming
+74213,Dead and Buried,Scripted,English,Thriller,Thriller,2024,46,7.0,Ended,Streaming
+74246,Mappy,Animation,English,,,2013,8,7.7,Ended,TV network
+76004,How to Get to Heaven From Belfast,Scripted,English,"Drama, Comedy, Thriller",Drama,2026,50,6.8,Ended,Streaming
+76022,How Disney Built America,Documentary,English,History,History,2024,62,7.8,Ended,TV network
+76102,Faithless,Scripted,English,"Drama, Comedy",Drama,2024,24,7.8,To Be Determined,Streaming
+76155,Elkhorn,Scripted,English,"Drama, Western, History",Drama,2024,60,6.2,Running,TV network
+76158,Ni una más,Scripted,Spanish,Drama,Drama,2024,45,5.9,Ended,Streaming
+76165,Down Cemetery Road,Scripted,English,Thriller,Thriller,2025,51,7.1,Running,Streaming
+76188,Golden Axe,Animation,English,"Action, Adventure, Fantasy",Action,2026,22,5.7,To Be Determined,Streaming
+76191,Star City,Scripted,English,"Drama, Science-Fiction, Thriller",Drama,2026,60,6.9,To Be Determined,Streaming
+76218,America's Sweethearts: Dallas Cowboys Cheerleaders,Documentary,English,Sports,Sports,2024,58,7.2,Running,Streaming
+76224,The UnXplained: Mysteries of the Universe,Documentary,English,,,2024,63,7.8,Running,TV network
+76234,Прометей,Scripted,Russian,"Science-Fiction, Thriller, Mystery",Science-Fiction,2024,45,7.0,Ended,Streaming
+78090,Ghosts,Scripted,German,"Comedy, Supernatural",Comedy,2025,23,5.9,Running,Streaming
+78091,Coldwater,Scripted,English,Thriller,Thriller,2025,47,5.5,Ended,Streaming
+78104,The Au Pair,Scripted,English,Thriller,Thriller,2025,60,5.9,Ended,TV network
+78105,Prison Chronicles,Documentary,English,"Crime, History",Crime,2024,30,7.8,Running,TV network
+78124,House of David,Scripted,English,Drama,Drama,2025,56,5.4,Running,Streaming
+78125,The Chicken Sisters,Scripted,English,"Comedy, Family, Romance",Comedy,2024,51,6.6,To Be Determined,TV network
+78183,Last Seen,Scripted,English,"Crime, Thriller, Mystery",Crime,2026,49,7.3,Ended,Streaming
+78220,Soul Mate,Scripted,Japanese,Drama,Drama,2026,38,7.2,Ended,Streaming
+80014,Don't Come Home,Scripted,Thai,"Drama, Horror, Thriller",Drama,2024,45,5.9,Ended,Streaming
+80020,Ancient Aliens: Origins,Documentary,English,,,2024,102,6.4,To Be Determined,TV network
+80035,"It's Florida, Man",Scripted,English,Comedy,Comedy,2024,29,4.8,Running,TV network
+80046,Cleddau,Scripted,Welsh,"Drama, Crime",Drama,2024,55,7.2,Running,Streaming
+80048,Mr. Plankton,Scripted,Korean,"Drama, Romance",Drama,2024,62,7.8,Ended,Streaming
+80050,Cashero,Scripted,Korean,"Drama, Action, Fantasy",Drama,2025,52,7.1,Ended,Streaming
+80054,The Price of Confession,Scripted,Korean,"Crime, Thriller, Mystery",Crime,2025,51,6.0,Ended,Streaming
+80059,The Other Bennet Sister,Scripted,English,"Drama, Romance, History",Drama,2026,29,6.7,Running,Streaming
+80086,Irish Blood,Scripted,English,"Drama, Crime, Mystery",Drama,2025,42,6.9,Running,Streaming
+80098,Asia,Documentary,English,Nature,Nature,2024,58,8.3,Ended,Streaming
+80108,The Office Movers,Scripted,English,Comedy,Comedy,2024,30,7.3,Running,TV network
+80148,The Traitors Ireland,Game Show,English,,,2025,57,7.7,Running,TV network
+80173,Shatter Belt,Scripted,English,Science-Fiction,Science-Fiction,2024,30,6.0,Ended,Streaming
+80182,The Edge of Sleep,Scripted,English,"Drama, Thriller",Drama,2024,22,6.5,To Be Determined,Streaming
+80183,My Stubborn,Scripted,Thai,"Drama, Romance",Drama,2025,60,7.0,Ended,TV network
+80191,Lynley,Scripted,English,"Drama, Crime, Mystery",Drama,2025,88,6.7,Running,Streaming
+82041,Playing Gracie Darling,Scripted,English,"Thriller, Mystery, Supernatural",Thriller,2025,42,6.4,Ended,Streaming
+82183,The Takedown: American Aryans,Documentary,English,,,2025,,7.6,Ended,Streaming
+82188,The Z-Suite,Scripted,English,Comedy,Comedy,2025,26,4.4,To Be Determined,Streaming
+82211,CIA,Scripted,English,"Drama, Crime",Drama,2026,60,6.3,Running,TV network
+82227,Stick,Scripted,English,"Comedy, Sports",Comedy,2025,32,6.2,Running,Streaming
+84000,Saturday Night Live UK,Variety,English,Comedy,Comedy,2026,75,7.7,Running,TV network
+84106,Our Unwritten Seoul,Scripted,Korean,"Drama, Family, Romance",Drama,2025,100,7.8,Ended,TV network
+84136,"My Gift Lvl 9999 Unlimited Gacha: Backstabbed in a Backwater Dungeon, I'm Out for Revenge!",Animation,Japanese,"Action, Anime, Fantasy",Action,2025,24,5.5,To Be Determined,TV network
+84188,Genghis Khan: The Secret History of the Mongols,Documentary,English,History,History,2025,60,5.9,To Be Determined,TV network
+84190,Star Wars: Maul - Shadow Lord,Animation,English,Science-Fiction,Science-Fiction,2026,24,8.3,Running,Streaming
+86006,The Yogurt Shop Murders,Documentary,English,Crime,Crime,2025,60,7.2,Ended,TV network
+86070,Cooper & Fry,Scripted,English,"Drama, Crime, Mystery",Drama,2025,121,7.2,Running,TV network
+86072,Number One Fan,Scripted,English,Thriller,Thriller,2026,45,5.0,To Be Determined,Streaming
+86074,The Fortune,Scripted,English,"Drama, Mystery",Drama,2026,44,5.7,Ended,Streaming
+86075,The Imposter,Scripted,English,Thriller,Thriller,2025,60,5.5,Ended,TV network
+86120,Dos tumbas,Scripted,Spanish,"Drama, Thriller, Mystery",Drama,2025,49,5.1,Ended,Streaming
+86172,The Mighty Nein,Animation,English,"Action, Adult",Action,2025,47,7.6,Running,Streaming
+86175,Pluribus,Scripted,English,"Drama, Science-Fiction, Thriller",Drama,2025,49,7.8,Running,Streaming
+86177,President Curtis,Animation,English,Comedy,Comedy,2026,30,7.2,Running,TV network
+90007,Take Charge of My Heart,Scripted,Korean,"Comedy, Fantasy, Romance",Comedy,2026,63,7.0,Ended,Streaming
+90067,Esa noche,Scripted,Spanish,"Drama, Crime, Thriller",Drama,2026,41,5.4,Ended,Streaming
+90114,Blodsoffer,Scripted,Swedish,"Crime, Thriller",Crime,2026,50,6.6,To Be Determined,Streaming
+90197,Daemons of the Shadow Realm,Animation,Japanese,"Action, Anime, Fantasy",Action,2026,25,7.9,Running,TV network
+90213,The Dinosaurs,Documentary,English,Nature,Nature,2026,46,7.7,To Be Determined,Streaming
+92001,Oasis,Scripted,Spanish,"Drama, Crime, Mystery",Drama,2026,43,6.8,Running,Streaming
+92002,The Polygamist,Scripted,Zulu,Drama,Drama,2026,26,5.5,Running,Streaming
+92034,The Apartment Job,Scripted,Korean,"Comedy, Crime",Comedy,2026,90,5.5,Ended,TV network
+92171,Proud,Scripted,Polish,Drama,Drama,2026,37,6.5,To Be Determined,Streaming
+92196,Anne Rice's The Vampire Lestat,Scripted,English,"Horror, Music, Supernatural",Horror,2026,59,5.8,Ended,Streaming

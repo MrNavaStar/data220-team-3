@@ -1,0 +1,93 @@
+---
+title: "TV shows by type"
+author: "Team 3: Ethan Stevenson and Vedsai Vangapandu"
+date: today
+format:
+  html:
+    embed-resources: true
+execute:
+  echo: false
+  warning: false
+  message: false
+---
+
+<!--
+DATA 220 Lab 10, Part A (20 marks). Open lab10_warmup.Rproj first, then this file.
+
+Replace every ____ . There are 9 blanks:
+  A1  2 blanks in the header above    one HTML file that holds everything; no code shown
+  A2  3 blanks in the first sentences inline code: R writes the numbers
+  A3  2 blanks in the chart chunk     the tooltip shows the name of the show
+  A4  2 blanks in the last section    then change chosen_type and write your finding
+
+The file renders only when every blank is filled. Work from the top down.
+To test a chunk before rendering, click the green arrow at the top right of the chunk.
+Then click Render. The result is lab10_warmup.html, next to this file.
+-->
+
+```{r}
+#| label: setup
+library(dplyr)
+library(ggplot2)
+library(plotly)
+
+chosen_type <- "Animation"       # A4: change this line, then render again
+
+shows    <- read.csv("data/shows.csv")
+one_type <- filter(shows, type == chosen_type)
+scripted <- filter(shows, type == "Scripted")
+```
+
+## `r chosen_type` shows
+
+<!-- A2: fill the three blanks. The first number is all shows, the second is the chosen type. -->
+
+Our sample has `r nrow(shows)` rated shows.
+`r nrow(one_type)` of them are `r chosen_type` shows.
+Their median rating is `r round(median(one_type$rating), 1)` out of 10.
+
+## Every `r chosen_type` show
+
+Move the mouse over a point to see the name of the show.
+
+```{r}
+#| label: fig-shows
+#| fig-cap: "Rating and first year of every show of the chosen type."
+
+# A3: the tooltip should show the name of the show. The column is called name.
+p <- ggplot(one_type, aes(x = premiered_year, y = rating)) +
+  geom_point(aes(text = name), colour = "steelblue", alpha = 0.6) +
+  labs(x = "Year the show premiered", y = "Rating (out of 10)")
+
+ggplotly(p, tooltip = "text")
+```
+
+## All types, for comparison
+
+```{r}
+#| label: tbl-types
+#| tbl-cap: "Number of shows and median rating for each type with at least 50 shows."
+by_type <- shows |>
+  group_by(type) |>
+  summarise(shows = n(), median_rating = round(median(rating), 1)) |>
+  filter(shows >= 50) |>
+  arrange(desc(shows))
+
+knitr::kable(by_type)
+```
+
+## What we found
+
+<!-- A4, step 1: fill the two blanks with inline code, as in A2.
+     The first is the median rating of one_type, the second is the median rating of scripted. -->
+
+`r chosen_type` shows have a median rating of `r round(median(one_type$rating), 1)` out of 10.
+Scripted shows have `r round(median(scripted$rating), 1)`.
+
+<!-- A4, step 2: in the setup chunk, change chosen_type to "Animation", "Documentary" or "Reality".
+     Render again. Then replace the TODO line below with one or two plain sentences:
+     which type is rated higher, and the name of the highest-rated show of your type
+     (find it with the mouse on the chart). -->
+
+Scripted shows are rated higher than Animation shows: their median rating is `r round(median(scripted$rating), 1)` out of 10, against `r round(median(one_type$rating), 1)` for Animation.
+The highest-rated Animation show in our sample is Death Note, with a rating of `r max(one_type$rating)` out of 10.
