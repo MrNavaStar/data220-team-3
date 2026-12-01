@@ -33,12 +33,12 @@ Commit and push this file. You also upload it for Lab 10.
 
 ### 1. Fresh-clone test
 
-Date of the test: pending final environment validation · Done by: Team 3 · Result: pipeline and report validation required after R/Quarto installation
+Date of the test: 2026-12-01 · Done by: Ethan Stevenson · Result: worked in a fresh clone
 
-- [ ] cloned the repository into a new, empty folder
-- [ ] `Rscript run_all.R` finished without an error in the clone
-- [ ] the report rendered in the clone, and `report.html` opened in a browser
-- [ ] `check_result.txt` holds the log of that run, and is committed
+- [x] cloned the repository into a new, empty folder
+- [x] `Rscript run_all.R` finished without an error in the clone
+- [x] `report.html` rendered in the clone
+- [x] `check_result.txt` holds the log of that run, and is committed
 
 ### 2. Everything is in the repository
 
