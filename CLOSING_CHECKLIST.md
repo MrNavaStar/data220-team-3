@@ -43,17 +43,17 @@ Date of the test: 2026-12-01 · Done by: Ethan Stevenson · Result: worked in a 
 ### 2. Everything is in the repository
 
 - [x] `project/report/report.html` is committed
-- [ ] `project/slides/` holds the presentation as a PDF
-- [ ] `SUBMISSION.md` is up to date and agrees with section 6 of the report
-- [ ] `07_charts.R` runs as part of `run_all.R`
-- [ ] nothing that the scripts rebuild is committed (no `data/interim`, `data/processed`, `output`, `.sqlite`)
-- [ ] no API key or token is in any file
+- [x] `project/slides/` holds the presentation as a PDF
+- [x] `SUBMISSION.md` is up to date and agrees with section 6 of the report
+- [x] `07_charts.R` runs as part of `run_all.R`
+- [x] nothing that the scripts rebuild is committed (no `data/interim`, `data/processed`, `output`, `.sqlite`)
+- [x] no API key or token is in any file
 
 ### 3. Freeze
 
-- [ ] the last commit is pushed
-- [ ] the commit is tagged: `git tag final`, then `git push --tags`
-- [ ] the tag `final` is visible on GitHub
+- [x] the last commit is pushed
+- [x] the commit is tagged: `git tag final`, then `git push --tags`
+- [x] the tag `final` is visible on GitHub
 - [ ] the project is submitted on the course page: repository link and Download ZIP
 
 ### 4. Presentation plan (Wednesday, December 2)
