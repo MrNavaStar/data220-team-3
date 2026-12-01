@@ -1,6 +1,6 @@
 ==== scripts/00_inspect_sources.R ====
-2026-12-01 06:52:10  00_inspect: start
-2026-12-01 06:52:10  read 14 rows x 42 columns from data/sample/severity/page_001.json
+2026-12-01 06:53:16  00_inspect: start
+2026-12-01 06:53:16  read 14 rows x 42 columns from data/sample/severity/page_001.json
 profile: 14 rows x 42 columns
    column                        looks_like missing distinct
 1  year                          number     0       14      
@@ -88,8 +88,8 @@ profile: 14 rows x 42 columns
 40 3345 | 3093 | 2937 | ...                                                                              
 41 3768 | 3482 | 3363 | ...                                                                              
 42 3792 | 3504 | 3389 | ...                                                                              
-2026-12-01 06:52:10  saved 42 rows -> output/profile_severity.csv
-2026-12-01 06:52:10  read 561 rows x 5 columns from data/sample/locations/page_001.json
+2026-12-01 06:53:16  saved 42 rows -> output/profile_severity.csv
+2026-12-01 06:53:16  read 561 rows x 5 columns from data/sample/locations/page_001.json
 profile: 561 rows x 5 columns
   column               looks_like missing distinct
 1 year                 number     0         5     
@@ -103,8 +103,8 @@ profile: 561 rows x 5 columns
 3 1 | 2 | 3 | ...                                                                            
 4 YELLOWHEAD TRAIL NW & 149 STREET NW | QUESNELL BRIDGE | 107 AVENUE NW & 142 STREET NW | ...
 5 98 | 25 | 92 | ...                                                                         
-2026-12-01 06:52:10  saved 5 rows -> output/profile_locations.csv
-2026-12-01 06:52:10  read 1000 rows x 9 columns from data/sample/temporal/page_001.json
+2026-12-01 06:53:16  saved 5 rows -> output/profile_locations.csv
+2026-12-01 06:53:16  read 1000 rows x 9 columns from data/sample/temporal/page_001.json
 profile: 1000 rows x 9 columns
   column                      looks_like missing distinct
 1 collision_report_year       number     0        1      
@@ -126,8 +126,8 @@ profile: 1000 rows x 9 columns
 7 FRIDAY | MONDAY | THURSDAY | TUESDAY | WEDNESDAY | SATURDAY | SUNDAY
 8 Minor | PDO | Serious | Fatal                                       
 9 2 | 1 | 3 | ...                                                     
-2026-12-01 06:52:10  saved 9 rows -> output/profile_temporal_page_001.csv
-2026-12-01 06:52:10  read 1000 rows x 9 columns from data/sample/temporal/page_002.json
+2026-12-01 06:53:16  saved 9 rows -> output/profile_temporal_page_001.csv
+2026-12-01 06:53:16  read 1000 rows x 9 columns from data/sample/temporal/page_002.json
 profile: 1000 rows x 9 columns
   column                      looks_like missing distinct
 1 collision_report_year       number     0        1      
@@ -149,8 +149,8 @@ profile: 1000 rows x 9 columns
 7 SATURDAY | SUNDAY | FRIDAY | MONDAY | THURSDAY | TUESDAY | WEDNESDAY
 8 PDO | Minor | Serious | Fatal                                       
 9 6 | 3 | 2 | ...                                                     
-2026-12-01 06:52:10  saved 9 rows -> output/profile_temporal_page_002.csv
-2026-12-01 06:52:10  read 1000 rows x 9 columns from data/sample/temporal/page_003.json
+2026-12-01 06:53:16  saved 9 rows -> output/profile_temporal_page_002.csv
+2026-12-01 06:53:16  read 1000 rows x 9 columns from data/sample/temporal/page_003.json
 profile: 1000 rows x 9 columns
   column                      looks_like missing distinct
 1 collision_report_year       number     0        1      
@@ -172,8 +172,8 @@ profile: 1000 rows x 9 columns
 7 SUNDAY | FRIDAY | MONDAY | THURSDAY | TUESDAY | WEDNESDAY | SATURDAY
 8 PDO | Minor | Serious | Fatal                                       
 9 8 | 1 | 10 | ...                                                    
-2026-12-01 06:52:10  saved 9 rows -> output/profile_temporal_page_003.csv
-2026-12-01 06:52:10  read 1000 rows x 9 columns from data/sample/temporal/page_004.json
+2026-12-01 06:53:16  saved 9 rows -> output/profile_temporal_page_003.csv
+2026-12-01 06:53:16  read 1000 rows x 9 columns from data/sample/temporal/page_004.json
 profile: 1000 rows x 9 columns
   column                      looks_like missing distinct
 1 collision_report_year       number     0        2      
@@ -195,8 +195,8 @@ profile: 1000 rows x 9 columns
 7 MONDAY | THURSDAY | TUESDAY | WEDNESDAY | SATURDAY | SUNDAY | FRIDAY
 8 Serious | PDO | Minor | Fatal | Major                               
 9 1 | 2 | 12 | ...                                                    
-2026-12-01 06:52:10  saved 9 rows -> output/profile_temporal_page_004.csv
-2026-12-01 06:52:10  read 1000 rows x 9 columns from data/sample/temporal/page_005.json
+2026-12-01 06:53:16  saved 9 rows -> output/profile_temporal_page_004.csv
+2026-12-01 06:53:16  read 1000 rows x 9 columns from data/sample/temporal/page_005.json
 profile: 1000 rows x 9 columns
   column                      looks_like missing distinct
 1 collision_report_year       number     0        1      
@@ -218,8 +218,8 @@ profile: 1000 rows x 9 columns
 7 TUESDAY | WEDNESDAY | SATURDAY | SUNDAY | FRIDAY | MONDAY | THURSDAY
 8 PDO | Minor | Major | Fatal                                         
 9 20 | 3 | 28 | ...                                                   
-2026-12-01 06:52:10  saved 9 rows -> output/profile_temporal_page_005.csv
-2026-12-01 06:52:10  read 1000 rows x 9 columns from data/sample/temporal/page_006.json
+2026-12-01 06:53:16  saved 9 rows -> output/profile_temporal_page_005.csv
+2026-12-01 06:53:16  read 1000 rows x 9 columns from data/sample/temporal/page_006.json
 profile: 1000 rows x 9 columns
   column                      looks_like missing distinct
 1 collision_report_year       number     0        1      
@@ -241,8 +241,8 @@ profile: 1000 rows x 9 columns
 7 SUNDAY | FRIDAY | MONDAY | THURSDAY | TUESDAY | WEDNESDAY | SATURDAY
 8 PDO | Minor | Major | Fatal                                         
 9 1 | 3 | 4 | ...                                                     
-2026-12-01 06:52:10  saved 9 rows -> output/profile_temporal_page_006.csv
-2026-12-01 06:52:10  read 1000 rows x 9 columns from data/sample/temporal/page_007.json
+2026-12-01 06:53:16  saved 9 rows -> output/profile_temporal_page_006.csv
+2026-12-01 06:53:16  read 1000 rows x 9 columns from data/sample/temporal/page_007.json
 profile: 1000 rows x 9 columns
   column                      looks_like missing distinct
 1 collision_report_year       number     0        2      
@@ -264,8 +264,8 @@ profile: 1000 rows x 9 columns
 7 SATURDAY | SUNDAY | MONDAY | WEDNESDAY | TUESDAY | FRIDAY | THURSDAY
 8 PDO | Minor | Fatal | Major                                         
 9 2 | 4 | 1 | ...                                                     
-2026-12-01 06:52:10  saved 9 rows -> output/profile_temporal_page_007.csv
-2026-12-01 06:52:10  read 1000 rows x 9 columns from data/sample/temporal/page_008.json
+2026-12-01 06:53:16  saved 9 rows -> output/profile_temporal_page_007.csv
+2026-12-01 06:53:16  read 1000 rows x 9 columns from data/sample/temporal/page_008.json
 profile: 1000 rows x 9 columns
   column                      looks_like missing distinct
 1 collision_report_year       number     0        1      
@@ -287,8 +287,8 @@ profile: 1000 rows x 9 columns
 7 FRIDAY | MONDAY | THURSDAY | TUESDAY | WEDNESDAY | SATURDAY | SUNDAY
 8 PDO | Major | Minor | Fatal                                         
 9 9 | 1 | 8 | ...                                                     
-2026-12-01 06:52:10  saved 9 rows -> output/profile_temporal_page_008.csv
-2026-12-01 06:52:10  read 1000 rows x 9 columns from data/sample/temporal/page_009.json
+2026-12-01 06:53:16  saved 9 rows -> output/profile_temporal_page_008.csv
+2026-12-01 06:53:16  read 1000 rows x 9 columns from data/sample/temporal/page_009.json
 profile: 1000 rows x 9 columns
   column                      looks_like missing distinct
 1 collision_report_year       number     0        1      
@@ -310,8 +310,8 @@ profile: 1000 rows x 9 columns
 7 SUNDAY | FRIDAY | MONDAY | THURSDAY | TUESDAY | WEDNESDAY | SATURDAY
 8 PDO | Major | Minor | Fatal                                         
 9 4 | 5 | 2 | ...                                                     
-2026-12-01 06:52:10  saved 9 rows -> output/profile_temporal_page_009.csv
-2026-12-01 06:52:10  read 1000 rows x 9 columns from data/sample/temporal/page_010.json
+2026-12-01 06:53:16  saved 9 rows -> output/profile_temporal_page_009.csv
+2026-12-01 06:53:16  read 1000 rows x 9 columns from data/sample/temporal/page_010.json
 profile: 1000 rows x 9 columns
   column                      looks_like missing distinct
 1 collision_report_year       number     0        1      
@@ -333,8 +333,8 @@ profile: 1000 rows x 9 columns
 7 TUESDAY | WEDNESDAY | SATURDAY | SUNDAY | FRIDAY | MONDAY | THURSDAY
 8 PDO | Minor | Major | Fatal                                         
 9 5 | 2 | 1 | ...                                                     
-2026-12-01 06:52:10  saved 9 rows -> output/profile_temporal_page_010.csv
-2026-12-01 06:52:10  read 1000 rows x 9 columns from data/sample/temporal/page_011.json
+2026-12-01 06:53:16  saved 9 rows -> output/profile_temporal_page_010.csv
+2026-12-01 06:53:16  read 1000 rows x 9 columns from data/sample/temporal/page_011.json
 profile: 1000 rows x 9 columns
   column                      looks_like missing distinct
 1 collision_report_year       number     0        2      
@@ -356,8 +356,8 @@ profile: 1000 rows x 9 columns
 7 SUNDAY | FRIDAY | MONDAY | THURSDAY | TUESDAY | WEDNESDAY | SATURDAY
 8 PDO | Minor | Major | Fatal                                         
 9 5 | 1 | 7 | ...                                                     
-2026-12-01 06:52:10  saved 9 rows -> output/profile_temporal_page_011.csv
-2026-12-01 06:52:10  read 1000 rows x 9 columns from data/sample/temporal/page_012.json
+2026-12-01 06:53:16  saved 9 rows -> output/profile_temporal_page_011.csv
+2026-12-01 06:53:16  read 1000 rows x 9 columns from data/sample/temporal/page_012.json
 profile: 1000 rows x 9 columns
   column                      looks_like missing distinct
 1 collision_report_year       number     0        1      
@@ -379,8 +379,8 @@ profile: 1000 rows x 9 columns
 7 THURSDAY | TUESDAY | WEDNESDAY | SATURDAY | SUNDAY | FRIDAY | MONDAY
 8 Minor | PDO | Major | Fatal                                         
 9 1 | 6 | 2 | ...                                                     
-2026-12-01 06:52:10  saved 9 rows -> output/profile_temporal_page_012.csv
-2026-12-01 06:52:10  read 1000 rows x 9 columns from data/sample/temporal/page_013.json
+2026-12-01 06:53:16  saved 9 rows -> output/profile_temporal_page_012.csv
+2026-12-01 06:53:16  read 1000 rows x 9 columns from data/sample/temporal/page_013.json
 profile: 1000 rows x 9 columns
   column                      looks_like missing distinct
 1 collision_report_year       number     0        1      
@@ -402,8 +402,8 @@ profile: 1000 rows x 9 columns
 7 WEDNESDAY | SATURDAY | SUNDAY | FRIDAY | MONDAY | THURSDAY | TUESDAY
 8 PDO | Major | Minor | Fatal                                         
 9 9 | 11 | 12 | ...                                                   
-2026-12-01 06:52:10  saved 9 rows -> output/profile_temporal_page_013.csv
-2026-12-01 06:52:10  read 1000 rows x 9 columns from data/sample/temporal/page_014.json
+2026-12-01 06:53:16  saved 9 rows -> output/profile_temporal_page_013.csv
+2026-12-01 06:53:16  read 1000 rows x 9 columns from data/sample/temporal/page_014.json
 profile: 1000 rows x 9 columns
   column                      looks_like missing distinct
 1 collision_report_year       number     0        1      
@@ -425,8 +425,8 @@ profile: 1000 rows x 9 columns
 7 SATURDAY | SUNDAY | FRIDAY | MONDAY | THURSDAY | TUESDAY | WEDNESDAY
 8 PDO | Major | Minor | Fatal                                         
 9 4 | 1 | 2 | ...                                                     
-2026-12-01 06:52:10  saved 9 rows -> output/profile_temporal_page_014.csv
-2026-12-01 06:52:10  read 1000 rows x 9 columns from data/sample/temporal/page_015.json
+2026-12-01 06:53:16  saved 9 rows -> output/profile_temporal_page_014.csv
+2026-12-01 06:53:16  read 1000 rows x 9 columns from data/sample/temporal/page_015.json
 profile: 1000 rows x 9 columns
   column                      looks_like missing distinct
 1 collision_report_year       number     0        2      
@@ -448,8 +448,8 @@ profile: 1000 rows x 9 columns
 7 FRIDAY | MONDAY | THURSDAY | TUESDAY | WEDNESDAY | SATURDAY | SUNDAY
 8 PDO | Minor | Major | Fatal                                         
 9 10 | 4 | 2 | ...                                                    
-2026-12-01 06:52:11  saved 9 rows -> output/profile_temporal_page_015.csv
-2026-12-01 06:52:11  read 1000 rows x 9 columns from data/sample/temporal/page_016.json
+2026-12-01 06:53:16  saved 9 rows -> output/profile_temporal_page_015.csv
+2026-12-01 06:53:16  read 1000 rows x 9 columns from data/sample/temporal/page_016.json
 profile: 1000 rows x 9 columns
   column                      looks_like missing distinct
 1 collision_report_year       number     0        1      
@@ -471,8 +471,8 @@ profile: 1000 rows x 9 columns
 7 FRIDAY | MONDAY | THURSDAY | TUESDAY | WEDNESDAY | SATURDAY | SUNDAY
 8 PDO | Minor | Major | Fatal                                         
 9 4 | 7 | 13 | ...                                                    
-2026-12-01 06:52:11  saved 9 rows -> output/profile_temporal_page_016.csv
-2026-12-01 06:52:11  read 1000 rows x 9 columns from data/sample/temporal/page_017.json
+2026-12-01 06:53:16  saved 9 rows -> output/profile_temporal_page_016.csv
+2026-12-01 06:53:16  read 1000 rows x 9 columns from data/sample/temporal/page_017.json
 profile: 1000 rows x 9 columns
   column                      looks_like missing distinct
 1 collision_report_year       number     0        1      
@@ -494,8 +494,8 @@ profile: 1000 rows x 9 columns
 7 WEDNESDAY | SATURDAY | SUNDAY | FRIDAY | MONDAY | THURSDAY | TUESDAY
 8 Minor | PDO | Major | Fatal                                         
 9 3 | 4 | 1 | ...                                                     
-2026-12-01 06:52:11  saved 9 rows -> output/profile_temporal_page_017.csv
-2026-12-01 06:52:11  read 1000 rows x 9 columns from data/sample/temporal/page_018.json
+2026-12-01 06:53:16  saved 9 rows -> output/profile_temporal_page_017.csv
+2026-12-01 06:53:16  read 1000 rows x 9 columns from data/sample/temporal/page_018.json
 profile: 1000 rows x 9 columns
   column                      looks_like missing distinct
 1 collision_report_year       number     0        1      
@@ -517,8 +517,8 @@ profile: 1000 rows x 9 columns
 7 WEDNESDAY | SATURDAY | SUNDAY | FRIDAY | MONDAY | THURSDAY | TUESDAY
 8 PDO | Minor | Major | Fatal                                         
 9 2 | 5 | 1 | ...                                                     
-2026-12-01 06:52:11  saved 9 rows -> output/profile_temporal_page_018.csv
-2026-12-01 06:52:11  read 545 rows x 9 columns from data/sample/temporal/page_019.json
+2026-12-01 06:53:16  saved 9 rows -> output/profile_temporal_page_018.csv
+2026-12-01 06:53:16  read 545 rows x 9 columns from data/sample/temporal/page_019.json
 profile: 545 rows x 9 columns
   column                      looks_like missing distinct
 1 collision_report_year       number     0        1      
@@ -540,8 +540,8 @@ profile: 545 rows x 9 columns
 7 SATURDAY | SUNDAY | FRIDAY | MONDAY | THURSDAY | TUESDAY | WEDNESDAY
 8 PDO | Minor | Major | Fatal                                         
 9 2 | 3 | 7 | ...                                                     
-2026-12-01 06:52:11  saved 9 rows -> output/profile_temporal_page_019.csv
-2026-12-01 06:52:11  read 1000 rows x 7 columns from data/sample/injuries/page_001.json
+2026-12-01 06:53:16  saved 9 rows -> output/profile_temporal_page_019.csv
+2026-12-01 06:53:16  read 1000 rows x 7 columns from data/sample/injuries/page_001.json
 profile: 1000 rows x 7 columns
   column                         looks_like missing distinct
 1 collision_report_year          number     0        3      
@@ -559,8 +559,8 @@ profile: 1000 rows x 7 columns
 5 MALE | FEMALE | UNKNOWN | Others                                                                             
 6 SIGNAL LIGHT | NO CNTRL. PRES. | YIELD SIGN | ...                                                            
 7 VEHICLE PASSENGR | MOTORCYCLIST | VEHICLE DRIVER | PEDESTRIAN | BICYCLIST | UNKNOWN | OTHER | E-SCOOTER RIDER
-2026-12-01 06:52:11  saved 7 rows -> output/profile_injuries_page_001.csv
-2026-12-01 06:52:11  read 1000 rows x 7 columns from data/sample/injuries/page_002.json
+2026-12-01 06:53:16  saved 7 rows -> output/profile_injuries_page_001.csv
+2026-12-01 06:53:16  read 1000 rows x 7 columns from data/sample/injuries/page_002.json
 profile: 1000 rows x 7 columns
   column                         looks_like missing distinct
 1 collision_report_year          number     0        2      
@@ -578,8 +578,8 @@ profile: 1000 rows x 7 columns
 5 MALE | FEMALE | UNKNOWN | Others                                                                             
 6 NO CNTRL. PRES. | RR.X-ING SGN/CTL | SIGNAL LIGHT | ...                                                      
 7 VEHICLE DRIVER | VEHICLE PASSENGR | PEDESTRIAN | MOTORCYCLIST | BICYCLIST | E-SCOOTER RIDER | UNKNOWN | OTHER
-2026-12-01 06:52:11  saved 7 rows -> output/profile_injuries_page_002.csv
-2026-12-01 06:52:11  read 893 rows x 7 columns from data/sample/injuries/page_003.json
+2026-12-01 06:53:16  saved 7 rows -> output/profile_injuries_page_002.csv
+2026-12-01 06:53:16  read 893 rows x 7 columns from data/sample/injuries/page_003.json
 profile: 893 rows x 7 columns
   column                         looks_like missing distinct
 1 collision_report_year          number     0        2      
@@ -597,62 +597,62 @@ profile: 893 rows x 7 columns
 5 MALE | UNKNOWN | FEMALE | Others                                                                             
 6 PED. ACT. SIGNAL | PED. FLASH. AMBE | RR.X-ING SGN/CTL | ...                                                 
 7 VEHICLE DRIVER | BICYCLIST | MOTORCYCLIST | PEDESTRIAN | VEHICLE PASSENGR | UNKNOWN | E-SCOOTER RIDER | OTHER
-2026-12-01 06:52:11  saved 7 rows -> output/profile_injuries_page_003.csv
-2026-12-01 06:52:11  00_inspect: done -- now write what you found as # FOUND: lines in config.R
+2026-12-01 06:53:16  saved 7 rows -> output/profile_injuries_page_003.csv
+2026-12-01 06:53:16  00_inspect: done -- now write what you found as # FOUND: lines in config.R
 ==== scripts/01_extract.R ====
-2026-12-01 06:52:11  01_extract: start (OFFLINE saved samples, folder data/sample)
-2026-12-01 06:52:11  API offline (USE_SAVED_SAMPLE): 1 page(s) in data/sample/severity
-2026-12-01 06:52:11  read 14 rows x 43 columns from page_001.json
-2026-12-01 06:52:11  combined 1 pages -> 14 rows
-2026-12-01 06:52:11  severity: 14 rows x 42 API fields (matches expected 14)
-2026-12-01 06:52:11  saved 14 rows -> data/interim/severity_raw.csv
-2026-12-01 06:52:11  API offline (USE_SAVED_SAMPLE): 1 page(s) in data/sample/locations
-2026-12-01 06:52:11  read 561 rows x 6 columns from page_001.json
-2026-12-01 06:52:11  combined 1 pages -> 561 rows
-2026-12-01 06:52:11  locations: 561 rows x 5 API fields (matches expected 561)
-2026-12-01 06:52:11  saved 561 rows -> data/interim/locations_raw.csv
-2026-12-01 06:52:11  API offline (USE_SAVED_SAMPLE): 19 page(s) in data/sample/temporal
-2026-12-01 06:52:11  read 1000 rows x 10 columns from page_001.json
-2026-12-01 06:52:11  read 1000 rows x 10 columns from page_002.json
-2026-12-01 06:52:11  read 1000 rows x 10 columns from page_003.json
-2026-12-01 06:52:11  read 1000 rows x 10 columns from page_004.json
-2026-12-01 06:52:11  read 1000 rows x 10 columns from page_005.json
-2026-12-01 06:52:11  read 1000 rows x 10 columns from page_006.json
-2026-12-01 06:52:11  read 1000 rows x 10 columns from page_007.json
-2026-12-01 06:52:11  read 1000 rows x 10 columns from page_008.json
-2026-12-01 06:52:11  read 1000 rows x 10 columns from page_009.json
-2026-12-01 06:52:11  read 1000 rows x 10 columns from page_010.json
-2026-12-01 06:52:11  read 1000 rows x 10 columns from page_011.json
-2026-12-01 06:52:11  read 1000 rows x 10 columns from page_012.json
-2026-12-01 06:52:11  read 1000 rows x 10 columns from page_013.json
-2026-12-01 06:52:11  read 1000 rows x 10 columns from page_014.json
-2026-12-01 06:52:11  read 1000 rows x 10 columns from page_015.json
-2026-12-01 06:52:11  read 1000 rows x 10 columns from page_016.json
-2026-12-01 06:52:11  read 1000 rows x 10 columns from page_017.json
-2026-12-01 06:52:11  read 1000 rows x 10 columns from page_018.json
-2026-12-01 06:52:11  read 545 rows x 10 columns from page_019.json
-2026-12-01 06:52:11  combined 19 pages -> 18545 rows
-2026-12-01 06:52:11  temporal: 18545 rows x 9 API fields (matches expected 18545)
-2026-12-01 06:52:11  saved 18545 rows -> data/interim/temporal_raw.csv
-2026-12-01 06:52:11  API offline (USE_SAVED_SAMPLE): 3 page(s) in data/sample/injuries
-2026-12-01 06:52:11  read 1000 rows x 8 columns from page_001.json
-2026-12-01 06:52:11  read 1000 rows x 8 columns from page_002.json
-2026-12-01 06:52:11  read 893 rows x 8 columns from page_003.json
-2026-12-01 06:52:11  combined 3 pages -> 2893 rows
-2026-12-01 06:52:11  injuries: 2893 rows x 7 API fields (matches expected 2893)
-2026-12-01 06:52:11  saved 2893 rows -> data/interim/injuries_raw.csv
-2026-12-01 06:52:11  01_extract: all four API sources loaded
+2026-12-01 06:53:16  01_extract: start (OFFLINE saved samples, folder data/sample)
+2026-12-01 06:53:16  API offline (USE_SAVED_SAMPLE): 1 page(s) in data/sample/severity
+2026-12-01 06:53:17  read 14 rows x 43 columns from page_001.json
+2026-12-01 06:53:17  combined 1 pages -> 14 rows
+2026-12-01 06:53:17  severity: 14 rows x 42 API fields (matches expected 14)
+2026-12-01 06:53:17  saved 14 rows -> data/interim/severity_raw.csv
+2026-12-01 06:53:17  API offline (USE_SAVED_SAMPLE): 1 page(s) in data/sample/locations
+2026-12-01 06:53:17  read 561 rows x 6 columns from page_001.json
+2026-12-01 06:53:17  combined 1 pages -> 561 rows
+2026-12-01 06:53:17  locations: 561 rows x 5 API fields (matches expected 561)
+2026-12-01 06:53:17  saved 561 rows -> data/interim/locations_raw.csv
+2026-12-01 06:53:17  API offline (USE_SAVED_SAMPLE): 19 page(s) in data/sample/temporal
+2026-12-01 06:53:17  read 1000 rows x 10 columns from page_001.json
+2026-12-01 06:53:17  read 1000 rows x 10 columns from page_002.json
+2026-12-01 06:53:17  read 1000 rows x 10 columns from page_003.json
+2026-12-01 06:53:17  read 1000 rows x 10 columns from page_004.json
+2026-12-01 06:53:17  read 1000 rows x 10 columns from page_005.json
+2026-12-01 06:53:17  read 1000 rows x 10 columns from page_006.json
+2026-12-01 06:53:17  read 1000 rows x 10 columns from page_007.json
+2026-12-01 06:53:17  read 1000 rows x 10 columns from page_008.json
+2026-12-01 06:53:17  read 1000 rows x 10 columns from page_009.json
+2026-12-01 06:53:17  read 1000 rows x 10 columns from page_010.json
+2026-12-01 06:53:17  read 1000 rows x 10 columns from page_011.json
+2026-12-01 06:53:17  read 1000 rows x 10 columns from page_012.json
+2026-12-01 06:53:17  read 1000 rows x 10 columns from page_013.json
+2026-12-01 06:53:17  read 1000 rows x 10 columns from page_014.json
+2026-12-01 06:53:17  read 1000 rows x 10 columns from page_015.json
+2026-12-01 06:53:17  read 1000 rows x 10 columns from page_016.json
+2026-12-01 06:53:17  read 1000 rows x 10 columns from page_017.json
+2026-12-01 06:53:17  read 1000 rows x 10 columns from page_018.json
+2026-12-01 06:53:17  read 545 rows x 10 columns from page_019.json
+2026-12-01 06:53:17  combined 19 pages -> 18545 rows
+2026-12-01 06:53:17  temporal: 18545 rows x 9 API fields (matches expected 18545)
+2026-12-01 06:53:17  saved 18545 rows -> data/interim/temporal_raw.csv
+2026-12-01 06:53:17  API offline (USE_SAVED_SAMPLE): 3 page(s) in data/sample/injuries
+2026-12-01 06:53:17  read 1000 rows x 8 columns from page_001.json
+2026-12-01 06:53:17  read 1000 rows x 8 columns from page_002.json
+2026-12-01 06:53:17  read 893 rows x 8 columns from page_003.json
+2026-12-01 06:53:17  combined 3 pages -> 2893 rows
+2026-12-01 06:53:17  injuries: 2893 rows x 7 API fields (matches expected 2893)
+2026-12-01 06:53:17  saved 2893 rows -> data/interim/injuries_raw.csv
+2026-12-01 06:53:17  01_extract: all four API sources loaded
 ==== scripts/02_clean.R ====
-2026-12-01 06:52:11  02_clean: start
-2026-12-01 06:52:11  read 2893 rows x 8 columns from data/interim/injuries_raw.csv
+2026-12-01 06:53:17  02_clean: start
+2026-12-01 06:53:17  read 2893 rows x 8 columns from data/interim/injuries_raw.csv
   renamed column 'collision_report_year' -> 'year'
   renamed column 'injury_age_group' -> 'age_group'
   renamed column 'injury_gender' -> 'gender'
   renamed column 'traffic_control_name' -> 'traffic_control'
   'Vehicle Passengr' -> 'Vehicle Passenger': 685 value(s)
 injuries: key (year + injury_severity + age_group + gender + traffic_control + injury_mode) OK -- 2893 rows, all different
-2026-12-01 06:52:11  saved 2893 rows -> data/interim/injuries_clean.csv
-2026-12-01 06:52:11  read 18545 rows x 10 columns from data/interim/temporal_raw.csv
+2026-12-01 06:53:17  saved 2893 rows -> data/interim/injuries_clean.csv
+2026-12-01 06:53:17  read 18545 rows x 10 columns from data/interim/temporal_raw.csv
   renamed column 'collision_report_year' -> 'year'
   renamed column 'collision_report_month_name' -> 'month_name'
   renamed column 'collision_report_hour' -> 'hour'
@@ -660,25 +660,25 @@ injuries: key (year + injury_severity + age_group + gender + traffic_control + i
   renamed column 'is_weekend' -> 'weekend_flag'
   renamed column 'day_of_week_name' -> 'day_of_week'
 temporal: key (year + season + month_name + hour + weekend_flag + day_of_week + collision_classification) OK -- 18545 rows, all different
-2026-12-01 06:52:12  saved 18545 rows -> data/interim/temporal_clean.csv
-2026-12-01 06:52:12  02_clean: done
+2026-12-01 06:53:17  saved 18545 rows -> data/interim/temporal_clean.csv
+2026-12-01 06:53:17  02_clean: done
 ==== scripts/03_transform.R ====
-2026-12-01 06:52:12  03_transform: start
-2026-12-01 06:52:12  read 14 rows x 43 columns from data/interim/severity_raw.csv
+2026-12-01 06:53:17  03_transform: start
+2026-12-01 06:53:17  read 14 rows x 43 columns from data/interim/severity_raw.csv
 severity: key (year) OK -- 14 rows, all different
-2026-12-01 06:52:12  saved 14 rows -> data/processed/severity.csv
-2026-12-01 06:52:12  read 561 rows x 6 columns from data/interim/locations_raw.csv
+2026-12-01 06:53:17  saved 14 rows -> data/processed/severity.csv
+2026-12-01 06:53:17  read 561 rows x 6 columns from data/interim/locations_raw.csv
 locations: key (year + location_type + rank + location_description) OK -- 561 rows, all different
-2026-12-01 06:52:12  saved 561 rows -> data/processed/locations.csv
-2026-12-01 06:52:12  read 18545 rows x 10 columns from data/interim/temporal_clean.csv
+2026-12-01 06:53:17  saved 561 rows -> data/processed/locations.csv
+2026-12-01 06:53:17  read 18545 rows x 10 columns from data/interim/temporal_clean.csv
 temporal: key (year + season + month_name + hour + weekend_flag + day_of_week + collision_classification) OK -- 18545 rows, all different
-2026-12-01 06:52:12  saved 18545 rows -> data/processed/temporal.csv
-2026-12-01 06:52:12  read 2893 rows x 8 columns from data/interim/injuries_clean.csv
+2026-12-01 06:53:17  saved 18545 rows -> data/processed/temporal.csv
+2026-12-01 06:53:17  read 2893 rows x 8 columns from data/interim/injuries_clean.csv
 injuries: key (year + injury_severity + age_group + gender + traffic_control + injury_mode) OK -- 2893 rows, all different
-2026-12-01 06:52:12  saved 2893 rows -> data/processed/injuries.csv
-2026-12-01 06:52:12  03_transform: done
+2026-12-01 06:53:17  saved 2893 rows -> data/processed/injuries.csv
+2026-12-01 06:53:17  03_transform: done
 ==== scripts/04_10_joins.R ====
-2026-12-01 06:52:12  04_10_joins: start
+2026-12-01 06:53:17  04_10_joins: start
 locations_by_year: key (year) OK -- 5 rows, all different
 temporal_by_year: key (year) OK -- 5 rows, all different
 injuries_by_year: key (year) OK -- 5 rows, all different
@@ -686,17 +686,17 @@ severity + locations: 14 rows kept; 9 without a match (NA)
 severity + temporal: 14 rows kept; 9 without a match (NA)
 severity + injuries: 14 rows kept; 9 without a match (NA)
 yearly_summary: key (year) OK -- 14 rows, all different
-2026-12-01 06:52:12  saved 14 rows -> output/yearly_summary.csv
+2026-12-01 06:53:18  saved 14 rows -> output/yearly_summary.csv
 --- 2019-2023 yearly summary ( 5 rows) ---
 (see output/yearly_summary_2019_2023.csv)
 
-2026-12-01 06:52:12  04_10_joins: done -- 14 rows joined on year
+2026-12-01 06:53:18  04_10_joins: done -- 14 rows joined on year
 ==== scripts/04_checks.R ====
-2026-12-01 06:52:12  04_checks: start
-2026-12-01 06:52:12  read 14 rows x 43 columns from data/interim/severity_raw.csv
-2026-12-01 06:52:12  read 18545 rows x 10 columns from data/interim/temporal_raw.csv
-2026-12-01 06:52:12  read 2893 rows x 8 columns from data/interim/injuries_raw.csv
-2026-12-01 06:52:12  saved 55 rows -> output/m2_cross_source_checks.csv
+2026-12-01 06:53:18  04_checks: start
+2026-12-01 06:53:18  read 14 rows x 43 columns from data/interim/severity_raw.csv
+2026-12-01 06:53:18  read 18545 rows x 10 columns from data/interim/temporal_raw.csv
+2026-12-01 06:53:18  read 2893 rows x 8 columns from data/interim/injuries_raw.csv
+2026-12-01 06:53:18  saved 55 rows -> output/m2_cross_source_checks.csv
  year temporal_collisions severity_collisions collisions_match injuries_people
  2019               21943               21943             TRUE            2583
  2020               15804               15804             TRUE            1892
@@ -709,37 +709,37 @@ yearly_summary: key (year) OK -- 14 rows, all different
             2091         TRUE
             4809         TRUE
            11039         TRUE
-2026-12-01 06:52:12  04_checks: all 55 comparisons match for 2019-2023 (annual collisions and casualties reconcile with severity)
+2026-12-01 06:53:18  04_checks: all 55 comparisons match for 2019-2023 (annual collisions and casualties reconcile with severity)
 ==== scripts/04_validate.R ====
-2026-12-01 06:52:12  04_validate: start
+2026-12-01 06:53:18  04_validate: start
 severity: key (year) OK -- 14 rows, all different
 locations: key (year + location_type + rank + location_description) OK -- 561 rows, all different
 temporal: key (year + season + month_name + hour + weekend_flag + day_of_week + collision_classification) OK -- 18545 rows, all different
 injuries: key (year + injury_severity + age_group + gender + traffic_control + injury_mode) OK -- 2893 rows, all different
-2026-12-01 06:52:12  saved 4 rows -> output/quality_report.csv
-2026-12-01 06:52:12  04_validate: all checks passed
+2026-12-01 06:53:18  saved 4 rows -> output/quality_report.csv
+2026-12-01 06:53:18  04_validate: all checks passed
 ==== scripts/05_load_db.R ====
-2026-12-01 06:52:12  05_load_db: start
-2026-12-01 06:52:12  new empty database: data/db/project.sqlite
+2026-12-01 06:53:18  05_load_db: start
+2026-12-01 06:53:18  new empty database: data/db/project.sqlite
 severity: key (year) OK -- 14 rows, all different
-2026-12-01 06:52:12  table severity: 14 rows stored; PRIMARY KEY (year)
+2026-12-01 06:53:18  table severity: 14 rows stored; PRIMARY KEY (year)
 locations: key (year + location_type + rank + location_description) OK -- 561 rows, all different
-2026-12-01 06:52:12  table locations: 561 rows stored; PRIMARY KEY (year, location_type, rank, location_description); FOREIGN KEY -> severity
+2026-12-01 06:53:18  table locations: 561 rows stored; PRIMARY KEY (year, location_type, rank, location_description); FOREIGN KEY -> severity
 temporal: key (year + season + month_name + hour + weekend_flag + day_of_week + collision_classification) OK -- 18545 rows, all different
-2026-12-01 06:52:13  table temporal: 18545 rows stored; PRIMARY KEY (year, season, month_name, hour, weekend_flag, day_of_week, collision_classification); FOREIGN KEY -> severity
+2026-12-01 06:53:18  table temporal: 18545 rows stored; PRIMARY KEY (year, season, month_name, hour, weekend_flag, day_of_week, collision_classification); FOREIGN KEY -> severity
 injuries: key (year + injury_severity + age_group + gender + traffic_control + injury_mode) OK -- 2893 rows, all different
-2026-12-01 06:52:13  table injuries: 2893 rows stored; PRIMARY KEY (year, injury_severity, age_group, gender, traffic_control, injury_mode); FOREIGN KEY -> severity
+2026-12-01 06:53:18  table injuries: 2893 rows stored; PRIMARY KEY (year, injury_severity, age_group, gender, traffic_control, injury_mode); FOREIGN KEY -> severity
       table  rows columns
 1  injuries  2893       7
 2 locations   561       5
 3  severity    14      42
 4  temporal 18545       8
-2026-12-01 06:52:13  05_load_db: done -- data/db/project.sqlite
+2026-12-01 06:53:18  05_load_db: done -- data/db/project.sqlite
 ==== scripts/06_queries.R ====
-2026-12-01 06:52:13  06_queries: start
+2026-12-01 06:53:18  06_queries: start
 
 ==== q1_top_collision_years.sql ====
-2026-12-01 06:52:13  saved 5 rows -> output/q1_top_collision_years.csv
+2026-12-01 06:53:18  saved 5 rows -> output/q1_top_collision_years.csv
   year total_collisions collisions_per_1000_pop
 1 2010            28480                   35.91
 2 2015            25516                   28.51
@@ -748,7 +748,7 @@ injuries: key (year + injury_severity + age_group + gender + traffic_control + i
 5 2018            24003                   24.67
 
 ==== q2_top_collision_locations.sql ====
-2026-12-01 06:52:13  saved 10 rows -> output/q2_top_collision_locations.csv
+2026-12-01 06:53:18  saved 10 rows -> output/q2_top_collision_locations.csv
                  location_description collision_count
 1       107 Avenue Nw & 142 Street Nw             169
 2 Yellowhead Trail Nw & 149 Street Nw              98
@@ -758,7 +758,7 @@ injuries: key (year + injury_severity + age_group + gender + traffic_control + i
 6        167 Avenue Nw & 97 Street Nw              78
 
 ==== q3_collisions_by_season.sql ====
-2026-12-01 06:52:13  saved 240 rows -> output/q3_collisions_by_season.csv
+2026-12-01 06:53:18  saved 240 rows -> output/q3_collisions_by_season.csv
   year weekend_flag hour collisions
 1 2019      Weekday    1        126
 2 2020      Weekday    1         86
@@ -768,7 +768,7 @@ injuries: key (year + injury_severity + age_group + gender + traffic_control + i
 6 2019      Weekday    2         62
 
 ==== q4_collision_classifications.sql ====
-2026-12-01 06:52:13  saved 60 rows -> output/q4_collision_classifications.csv
+2026-12-01 06:53:18  saved 60 rows -> output/q4_collision_classifications.csv
   year injury_severity    injury_mode people
 1 2022         Serious Vehicle Driver    164
 2 2023         Serious Vehicle Driver    157
@@ -778,7 +778,7 @@ injuries: key (year + injury_severity + age_group + gender + traffic_control + i
 6 2023         Serious     Pedestrian     73
 
 ==== q5_injuries_by_gender.sql ====
-2026-12-01 06:52:13  saved 13 rows -> output/q5_injuries_by_gender.csv
+2026-12-01 06:53:18  saved 13 rows -> output/q5_injuries_by_gender.csv
   gender injury_severity cell_count
 1   Male           Minor       1026
 2 Female           Minor        976
@@ -786,6 +786,6 @@ injuries: key (year + injury_severity + age_group + gender + traffic_control + i
 4 Female         Serious        222
 5   Male           Major        138
 6 Female           Major        119
-2026-12-01 06:52:13  06_queries: done
+2026-12-01 06:53:18  06_queries: done
 ==== scripts/07_charts.R ====
-Finished 10 scripts in 5.8 s
+Finished 10 scripts in 5.7 s
