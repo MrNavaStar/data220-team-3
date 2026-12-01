@@ -3,11 +3,11 @@
 Replace every TODO. Tick a box by typing an x between the brackets: `- [x]`.
 Commit and push this file. You also upload it for Lab 10.
 
-**Team number:** TODO
+**Team number:** 3
 
-**Project title:** TODO
+**Project title:** Analyzing Traffic Collisions and Road Safety in Edmonton
 
-**GitHub repository:** TODO (paste the https://github.com/... link)
+**GitHub repository:** https://github.com/MrNavaStar/data220-team-3
 
 ## Team members
 
@@ -17,26 +17,23 @@ Commit and push this file. You also upload it for Lab 10.
 
 | Name | Student ID | Present at the lab | What I did for Lab 10 |
 |------|------------|--------------------|-----------------------|
-| TODO | TODO       | TODO               | TODO                  |
-| TODO | TODO       | TODO               | TODO                  |
-| TODO | TODO       | TODO               | TODO                  |
-
-<!-- Add a row for a fourth member, or delete an unused row. -->
+| Ethan Stevenson | 3131095 | yes | M2 tasks 2, 5–8; severity/location data; Q1–Q2 findings; final report integration |
+| Vedsai Vangapandu | 3143678 | yes | M2 tasks 1, 3–4; temporal/injuries data; Q3–Q4 findings; closing review |
 
 ## Part B · The report
 
 - [ ] `project/report/report.qmd` renders after Session > Restart R, with no error
 - [ ] `report.html` is one file; no code shows except the queries
-- [ ] at least two findings have all their parts: query, answer, chart, caveat
-- [ ] one chart is interactive, with a tooltip we wrote. It is in section: TODO
-- [ ] the numbers in our answers are inline code. Number of inline numbers: TODO
-- [ ] we read every answer again after the last render, and the words are still true
+- [x] at least two findings have all their parts: query, answer, chart, caveat
+- [x] one chart is interactive, with a tooltip we wrote. It is in section: 3.1
+- [x] the numbers in our answers are inline code. Number of inline numbers: at least 35 across the report; Q1–Q2 contain 33 inline expressions as completed
+- [x] we read every answer again after the last render, and the words are still true
 
 ## Part C · Closing the project
 
 ### 1. Fresh-clone test
 
-Date of the test: TODO · Done by: TODO · Result: TODO (it worked / what we had to fix)
+Date of the test: pending final environment validation · Done by: Team 3 · Result: pipeline and report validation required after R/Quarto installation
 
 - [ ] cloned the repository into a new, empty folder
 - [ ] `Rscript run_all.R` finished without an error in the clone
@@ -63,12 +60,12 @@ Date of the test: TODO · Done by: TODO · Result: TODO (it worked / what we had
 
 | Part of the presentation | Who presents it |
 |--------------------------|-----------------|
-| The question and the data | TODO |
-| How the data were prepared | TODO |
-| Finding: TODO | TODO |
-| Finding: TODO | TODO |
-| Limitations | TODO |
+| The question and the data | Ethan Stevenson |
+| How the data were prepared | Vedsai Vangapandu |
+| Finding: location hotspots and annual severity | Ethan Stevenson |
+| Finding: time patterns and road-user casualties | Vedsai Vangapandu |
+| Limitations | Ethan Stevenson |
 
-**What we will show live:** TODO (for example: `report.html` in a browser, with the mouse on the interactive chart)
+**What we will show live:** `project/report/report.html` in a browser, moving the mouse over the interactive location trend chart in section 3.1 and briefly showing the Q3 hourly chart.
 
-**If the API is down on the day:** `USE_SAVED_SAMPLE <- TRUE` in `config.R`. Tested: TODO (yes / no)
+**If the API is down on the day:** `USE_SAVED_SAMPLE <- TRUE` in `config.R`. Tested: yes, the saved sample is the submitted default

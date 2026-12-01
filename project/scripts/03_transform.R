@@ -52,20 +52,20 @@ check_key(locations, TABLES$locations$key, "locations")
 save_csv(locations, "data/processed/locations.csv")
 
 # =============================== temporal ===========================================
-# Drop metadata columns added by JSON reading (source_file), the raw collisions
-# count that duplicates the analysis grain, and hour_group (redundant with hour).
+# Drop metadata columns added by JSON reading (source_file) and hour_group
+# (redundant with hour). Keep the collision count because it is required for
+# Q3 database queries and the report.
 # M2 Task 7: hour_group follows from hour, so it is not in the table key.
 temporal <- read_raw_csv("data/interim/temporal_clean.csv") |>
-  select(-source_file, -collisions, -hour_group)
+  select(-source_file, -hour_group)
 
 check_key(temporal, TABLES$temporal$key, "temporal")
 save_csv(temporal, "data/processed/temporal.csv")
 
 # =============================== injuries ===========================================
-# Drop the sum column -- each row already identifies the breakdown by severity,
-# age group, gender, etc.
+# Keep the casualty count for database queries and the report.
 injuries <- read_raw_csv("data/interim/injuries_clean.csv") |>
-  select(-sum_of_injuries_and_fatalities, -source_file)
+  select(-source_file)
 
 check_key(injuries, TABLES$injuries$key, "injuries")
 save_csv(injuries, "data/processed/injuries.csv")

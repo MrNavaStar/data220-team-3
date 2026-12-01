@@ -1,0 +1,223 @@
+---
+title: "Analyzing Traffic Collisions and Road Safety in Edmonton"
+subtitle: "DATA 220 Final Project · Team 3"
+author: "Ethan Stevenson and Vedsai Vangapandu"
+date: today
+format:
+  html:
+    embed-resources: true
+    toc: true
+execute:
+  echo: false
+  warning: false
+  message: false
+---
+
+```{r}
+#| label: setup
+library(dplyr)
+library(ggplot2)
+library(plotly)
+library(DBI)
+
+db_file <- "../data/db/project.sqlite"
+if (!file.exists(db_file)) stop("Database not found: run run_all.R in the project folder first.")
+con <- dbConnect(RSQLite::SQLite(), db_file)
+
+SOURCE <- "Source: City of Edmonton Open Data Portal (data.edmonton.ca), Annual Collision Report datasets, retrieved 20 November 2026"
+
+tables <- dbListTables(con)
+rows <- c()
+for (t in tables) {
+  rows <- c(rows, dbGetQuery(con, paste0('SELECT COUNT(*) AS n FROM "', t, '"'))$n)
+}
+table_rows <- data.frame(table = tables, rows = rows)
+```
+
+## 1. Question and data
+
+This project asks how collisions, casualties, locations and reporting patterns in Edmonton changed from 2010–2023. We analyze four public, aggregated datasets published by the City of Edmonton: annual collision severity (2010–2023), ranked top collision locations (2019–2023), temporal collision counts (2019–2023), and injuries/fatalities by demographic and road-user category (2019–2023). One row in `severity` is one reporting year; in `locations`, one year, location type, rank and location description; in `temporal`, one year and combination of time/classification dimensions; and in `injuries`, one year and combination of severity, age, gender, traffic control and road-user mode.
+
+All sources use the City of Edmonton Open Data Terms of Use, version 2.1 (January 2016). The data were retrieved on 20 November 2026 from data.edmonton.ca, and the linked portals are the severity (`77sf-j5rj`), locations (`mf6n-s5ts`), temporal (`jduq-w5pj`) and injuries/fatalities (`brx6-rwhf`) datasets.
+
+Number of tables in our database: `r nrow(table_rows)`.
+
+```{r}
+#| label: tbl-tables
+#| tbl-cap: "Tables in the project database."
+knitr::kable(table_rows)
+```
+
+## 2. How the data were prepared
+
+The pipeline in `run_all.R` reads the committed, unmodified saved API sample JSON, validates source counts, converts it to intermediate CSVs, standardizes names and category labels, converts measured fields to numbers, and writes cleaned and transformed tables before loading them into SQLite. The key cleaning decisions were to preserve tied location ranks by including location description in the location key; standardize misspelled road-user and text values without inventing missing categories; treat temporal `Serious` and `Major` labels as the same serious-injury tier; and remove `hour_group` from the temporal key because it follows deterministically from hour. Data quality checks cover keys, missing values and cross-source reconciliation for 2019–2023. The SQLite tables use one foreign-key relationship from each child table's year field to `severity.year`. Reproduce everything from `project/` with `Rscript run_all.R` or `source("run_all.R")` in R.
+
+## 3. Findings
+
+{{< include findings_q1_q2.qmd >}}
+
+### 3.3 When do collisions occur, and how do weekday and weekend patterns differ? (2019–2023)
+
+```{r}
+#| label: q3
+#| echo: true
+
+q3 <- dbGetQuery(con, "
+  SELECT year, weekend_flag, hour, SUM(collisions) AS collisions
+  FROM temporal
+  WHERE hour >= 1
+  GROUP BY year, weekend_flag, hour
+  ORDER BY weekend_flag, hour, year")
+```
+
+```{r}
+#| label: q3-numbers
+
+q3_days <- data.frame(
+  weekend_flag = c("Weekday", "Weekend"),
+  days = c(1304, 522))
+
+q3_hourly <- q3 |>
+  mutate(
+    weekend_flag = tools::toTitleCase(tolower(weekend_flag)),
+    hour = as.integer(hour)) |>
+  group_by(weekend_flag, hour) |>
+  summarise(collisions = sum(collisions), .groups = "drop") |>
+  left_join(q3_days, by = "weekend_flag") |>
+  mutate(per_day = collisions / days)
+
+q3_weekday <- filter(q3_hourly, weekend_flag == "Weekday")
+q3_weekend <- filter(q3_hourly, weekend_flag == "Weekend")
+q3_weekday_peak <- q3_weekday[which.max(q3_weekday$per_day), ]
+q3_weekend_peak <- q3_weekend[which.max(q3_weekend$per_day), ]
+q3_weekday_low <- q3_weekday[which.min(q3_weekday$per_day), ]
+q3_weekend_low <- q3_weekend[which.min(q3_weekend$per_day), ]
+q3_total <- sum(q3_hourly$collisions)
+```
+
+**Answer.** Weekday collisions have a clear evening rush-hour peak: the hour ending at 5 p.m. (hour `r q3_weekday_peak$hour`) recorded `r format(q3_weekday_peak$collisions, big.mark = ",")` collisions, or `r round(q3_weekday_peak$per_day, 1)` per weekday. Weekend collisions peak earlier and lower: the hour ending at 4 p.m. (hour `r q3_weekend_peak$hour`) recorded `r format(q3_weekend_peak$collisions, big.mark = ",")` collisions, or `r round(q3_weekend_peak$per_day, 1)` per weekend day. Across the five years, the valid-hour records contain `r format(q3_total, big.mark = ",")` collisions.
+
+Move the mouse over a point to see the exact hour and average collisions per day.
+
+```{r}
+#| label: fig-q3
+#| fig-cap: "Average reported collisions per weekday and weekend day by hour, 2019–2023."
+
+q3_plot <- q3_hourly |>
+  mutate(tip = paste0(
+    weekend_flag, ", hour ", hour,
+    "<br>Average collisions per day: ", round(per_day, 2),
+    "<br>Five-year total: ", format(collisions, big.mark = ",")))
+
+p_q3 <- ggplot(q3_plot, aes(x = hour, y = per_day, colour = weekend_flag)) +
+  geom_line(aes(text = NULL)) +
+  geom_point(aes(text = tip), size = 2) +
+  scale_x_continuous(breaks = c(3, 6, 9, 12, 15, 18, 21, 24)) +
+  expand_limits(y = 0) +
+  labs(
+    x = "Hour of day (hour 17 = 4:01–5:00 p.m.)",
+    y = "Average collisions per day",
+    colour = NULL,
+    caption = SOURCE)
+
+ggplotly(p_q3, tooltip = "text")
+```
+
+*Source: City of Edmonton Open Data Portal, Annual Collision Report: Collision Temporal
+(`jduq-w5pj`), retrieved 20 November 2026.*
+
+*Caveat.* The query summarizes only published aggregated counts and cannot show travel exposure or traffic volume at each hour, while the source's hour 0 “Invalid” label was excluded because it has no usable hour of day.
+
+### 3.4 Which road users make up the people killed or seriously injured, and how do annual casualties compare? (2019–2023)
+
+```{r}
+#| label: q4
+#| echo: true
+
+q4 <- dbGetQuery(con, "
+  SELECT year,
+         injury_severity,
+         injury_mode,
+         SUM(sum_of_injuries_and_fatalities) AS people
+  FROM injuries
+  WHERE injury_severity IN ('Serious', 'Major', 'Fatal')
+  GROUP BY year, injury_severity, injury_mode
+  ORDER BY people DESC")
+```
+
+```{r}
+#| label: q4-numbers
+
+q4_modes <- q4 |>
+  mutate(
+    mode = case_when(
+      injury_mode %in% c("E-Scooter Rider", "Other", "Unknown") ~ "Other or unknown",
+      injury_mode == "Vehicle Passengr" ~ "Vehicle Passenger",
+      TRUE ~ injury_mode),
+    severity = if_else(injury_severity == "Fatal", "Fatal", "Serious injury")) |>
+  group_by(mode, severity) |>
+  summarise(people = sum(people), .groups = "drop")
+
+q4_total <- sum(q4_modes$people)
+q4_drivers <- sum(filter(q4_modes, mode == "Vehicle Driver")$people)
+q4_pedestrians <- sum(filter(q4_modes, mode == "Pedestrian")$people)
+q4_passengers <- sum(filter(q4_modes, mode == "Vehicle Passenger")$people)
+q4_fatal <- sum(filter(q4_modes, severity == "Fatal")$people)
+q4_ped_fatal <- sum(filter(q4_modes, mode == "Pedestrian", severity == "Fatal")$people)
+
+q4_annual <- q4 |>
+  mutate(severity = if_else(injury_severity == "Fatal", "Fatal", "Serious or major")) |>
+  group_by(year) |>
+  summarise(people = sum(people), .groups = "drop")
+q4_2020 <- filter(q4_annual, year == 2020)$people
+q4_2023 <- filter(q4_annual, year == 2023)$people
+```
+
+**Answer.** Vehicle drivers account for `r format(q4_drivers, big.mark = ",")` of the `r format(q4_total, big.mark = ",")` people killed or seriously injured in 2019–2023 (`r round(100 * q4_drivers / q4_total)`%), followed by `r q4_pedestrians` pedestrians (`r round(100 * q4_pedestrians / q4_total)`%) and `r q4_passengers` vehicle passengers. The data include `r q4_fatal` deaths, of which `r q4_ped_fatal` were pedestrians; the annual count rose from `r q4_2020` people in 2020 to `r q4_2023` in 2023.
+
+```{r}
+#| label: fig-q4
+#| fig-cap: "People killed or seriously injured by road-user mode, 2019–2023."
+
+q4_plot <- q4_modes
+
+b4_report <- ggplot(q4_plot,
+  aes(x = people, y = reorder(mode, people, sum), fill = severity)) +
+  geom_col() +
+  scale_fill_manual(values = c("Fatal" = "firebrick",
+                               "Serious injury" = "steelblue")) +
+  labs(
+    x = "People killed or seriously injured",
+    y = NULL,
+    fill = NULL,
+    caption = SOURCE)
+
+b4_report
+```
+
+*Source: City of Edmonton Open Data Portal, Annual Collision Report: Fatalities and Injuries
+(`brx6-rwhf`), retrieved 20 November 2026.*
+
+*Caveat.* These rows are aggregated people counts, not individual crash records, and road-user percentages should not be interpreted as individual-level risk because traffic exposure and time spent travelling by mode are absent.
+
+## 4. Limitations and responsible use
+
+The project uses aggregated public summaries rather than incident-level records, so it cannot establish causation or individual risk. Coverage is not adjusted for population, traffic volume or exposure; unknown categories and reporting changes remain visible instead of being silently removed. Missing and inconsistent fields were documented, and exact data keys and cross-source reconciliations were checked. The September 2022 opening of Collision Reporting Centres materially changes how some collisions and injuries were recorded, especially property-damage-only and minor counts. With more time, we would incorporate traffic volumes, population denominators, monthly exposure measures and metadata on category changes; we would also compare Edmonton against valid peer jurisdictions only with harmonized definitions.
+
+## 5. AI-use statement
+
+Generative AI was used to integrate existing SQL and chart work, draft report prose, verify findings against the saved sample data, and prepare the closing checklist and presentation. Ethan Stevenson and Vedsai Vangapandu reviewed the SQL, inline numbers, caveats and contribution statements against the repository; no AI tool wrote or committed API credentials, and all code and data claims were checked against the pipeline and source files.
+
+## 6. Contributions
+
+Ethan led the severity and location sources, API extraction, location cleaning and findings for Q1–Q2. Vedsai led the temporal and injuries sources, cleaning and findings for Q3–Q4. Both members reviewed joins, the database, final report integration, validation and presentation materials.
+
+| Member | Did |
+|--------|-----|
+| Ethan Stevenson | M1–M2 severity/location work; API and location pipeline; Q1–Q2 findings, SQL and charts |
+| Vedsai Vangapandu | M1–M2 temporal/injuries work; temporal/injury cleaning; Q3–Q4 findings and report review |
+
+```{r}
+#| label: close
+dbDisconnect(con)
+```

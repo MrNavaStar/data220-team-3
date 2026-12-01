@@ -1,11 +1,13 @@
--- Query 4: Distribution of collision severity classifications.
--- Show: collision_classification and the count of rows (number of year/hour/
--- combination cells) for each classification.
--- Table: temporal
--- Uses: SELECT, COUNT, GROUP BY, ORDER BY
+-- Query 4: People killed or seriously injured by year and road-user mode.
+-- Combine Serious and Major as the serious-injury tier.
+-- Table: injuries
+-- Uses: WHERE, SUM, GROUP BY, ORDER BY
 
-SELECT collision_classification,
-       COUNT(*) AS cell_count
-FROM temporal
-GROUP BY collision_classification
-ORDER BY cell_count DESC;
+SELECT year,
+       injury_severity,
+       injury_mode,
+       SUM(sum_of_injuries_and_fatalities) AS people
+FROM injuries
+WHERE injury_severity IN ('Serious', 'Major', 'Fatal')
+GROUP BY year, injury_severity, injury_mode
+ORDER BY people DESC;

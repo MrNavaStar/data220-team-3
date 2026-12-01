@@ -10,8 +10,8 @@
 
 | Name | Student ID | Present at the lab | What I did |
 |------|------------|--------------------|------------|
-| Ethan Stevenson | 3131095 | YES | M2 - 2, 5, 6, 7, 8 |
-| Vedsai Vangapandu | 3143678 | YES | M2 - 1, 3, 4 |
+| Ethan Stevenson | 3131095 | YES | M2 - 2, 5, 6, 7, 8; severity/location extraction and cleaning; Q1–Q2 report findings; Lab 10 integration |
+| Vedsai Vangapandu | 3143678 | YES | M2 - 1, 3, 4; temporal/injuries extraction and cleaning; Q3–Q4 report findings; report and closing review |
 
 ## M2 work completed
 

@@ -1,11 +1,13 @@
--- Query 3: Seasonal pattern of collisions.
--- Show: season and total collisions (sum of the collisions column), ordered by
--- total descending so the peak season appears first.
+-- Query 3: When collisions occur.
+-- Show: hour, weekend status and total collisions.
 -- Table: temporal
--- Uses: SELECT, SUM, GROUP BY, ORDER BY
+-- Uses: WHERE, SUM, GROUP BY, ORDER BY
 
-SELECT season,
-       COUNT(*) AS total_collisions
+SELECT year,
+       weekend_flag,
+       hour,
+       SUM(collisions) AS collisions
 FROM temporal
-GROUP BY season
-ORDER BY total_collisions DESC;
+WHERE hour >= 1
+GROUP BY year, weekend_flag, hour
+ORDER BY weekend_flag, hour, year;
