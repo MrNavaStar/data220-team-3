@@ -171,8 +171,9 @@ SOURCES <- list(
 # FOUND: M2 Task 5 -- location_type changes in 2022.
 #   2019–2021: "Midblock" and "Intersection"/"INTERSECTION".
 #   2022+: "MID AVENUE", "MID STREET", "INTERSECTION", "SOUTH OF INTERSECTION".
-#   Midblock was split into MID AVENUE and MID STREET; ranks restart within
-#   each type.
+#   Midblock was split into MID AVENUE and MID STREET in the label system.
+#   The post-2022 MID AVENUE/MID STREET/SOUTH OF INTERSECTION rows share a
+#   combined midblock ranking rather than independent rank sequences.
 # DECISION: standardize_text(case = "title") produces "Midblock", "Mid Avenue",
 #   "Mid Street", "Intersection", "South Of Intersection".  We keep them
 #   separate (no merge back to Midblock).  For Q1 ranking comparisons, we
