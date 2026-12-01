@@ -1,0 +1,791 @@
+==== scripts/00_inspect_sources.R ====
+2026-12-01 06:52:10  00_inspect: start
+2026-12-01 06:52:10  read 14 rows x 42 columns from data/sample/severity/page_001.json
+profile: 14 rows x 42 columns
+   column                        looks_like missing distinct
+1  year                          number     0       14      
+2  population                    number     0       14      
+3  private_passenger_vehicles    number     0       14      
+4  private_motorcycles           number     0       14      
+5  bicycle_collisions            number     0       11      
+6  motorcycle_collisions         number     0       14      
+7  pedestrian_collisions         number     0       13      
+8  total_collisions              number     0       14      
+9  collisions_per_1_000          number     0       14      
+10 property_damage_only_pdo      number     0       14      
+11 injuries_fatalities_per_1     number     0       14      
+12 injuries_per_1_000_population number     0       14      
+13 fatalities_per_1_000          number     0        4      
+14 fatality_bicyclist            number     0        3      
+15 fatality_motorcyclist         number     0        6      
+16 fatality_pedestrian           number     0        9      
+17 fatality_vehicle_driver       number     0        8      
+18 fatality_vehicle_passenger    number     0        7      
+19 total_fatalities              number     0        9      
+20 serious_injuries_bicyclist    number     0       10      
+21 minor_injuries_bicyclist      number     0       13      
+22 serious_injury_motorcyclist   number     0        9      
+23 minor_injuries_motorcyclist   number     0       12      
+24 serious_injuries_pedestrian   number     0       13      
+25 minor_injuries_pedestrian     number     0       14      
+26 total_serious_injuries        number     0       14      
+27 total_minor_injuries          number     0       14      
+28 total_serious_minor_injuries  number     0       14      
+29 total_fatalities_injuries     number     0       14      
+30 fatalities_intersection       number     0        9      
+31 fatalities_intersection_1     number     0       12      
+32 fatalities_midblock           number     0        9      
+33 fatalities_midblock_percent   number     0       14      
+34 injuries_intersection         number     0       14      
+35 injuries_intersection_percent number     0       14      
+36 injuries_midblock             number     0       14      
+37 injuries_midblock_percent     number     0       14      
+38 fatal_collisions              number     0       11      
+39 serious_injury_collisions     number     0       14      
+40 minor_injury_collisions       number     0       14      
+41 total_serious_minor_injury    number     0       14      
+42 total_fatal_injury_collisions number     0       14      
+   examples                                                                                              
+1  2010 | 2011 | 2012 | ...                                                                              
+2  793000 | 812201 | 817498 | ...                                                                        
+3  479194 | 491789 | 509655 | ...                                                                        
+4  15605 | 14087 | 14945 | ...                                                                           
+5  182 | 190 | 177 | 178 | 171 | 143 | 130 | 115 | 158 | 157 | 181                                       
+6  211 | 199 | 157 | ...                                                                                 
+7  306 | 316 | 296 | ...                                                                                 
+8  28480 | 23442 | 23243 | ...                                                                           
+9  35.91 | 28.86 | 28.43 | ...                                                                           
+10 24688 | 19938 | 19854 | ...                                                                           
+11 6.23 | 5.50 | 5.34 | ...                                                                              
+12 6.19 | 5.47 | 5.31 | ...                                                                              
+13 0.03 | 0.04 | 0.02 | 0.01                                                                             
+14 2 | 1 | 0                                                                                             
+15 4 | 2 | 0 | 6 | 3 | 1                                                                                 
+16 4 | 8 | 6 | 9 | 12 | 10 | 3 | 2 | 5                                                                   
+17 12 | 7 | 11 | 8 | 9 | 6 | 3 | 4                                                                       
+18 5 | 2 | 3 | 4 | 0 | 1 | 8                                                                             
+19 27 | 22 | 23 | 32 | 19 | 14 | 12 | 16 | 24                                                            
+20 22 | 23 | 31 | 24 | 29 | 18 | 20 | 11 | 26 | 27                                                       
+21 160 | 165 | 145 | ...                                                                                 
+22 35 | 32 | 40 | 31 | 43 | 33 | 16 | 22 | 29                                                            
+23 100 | 107 | 86 | 79 | 78 | 84 | 60 | 56 | 42 | 45 | 50 | 76                                           
+24 81 | 85 | 86 | ...                                                                                    
+25 245 | 239 | 216 | ...                                                                                 
+26 491 | 445 | 517 | ...                                                                                 
+27 4419 | 4001 | 3821 | ...                                                                              
+28 4910 | 4446 | 4338 | ...                                                                              
+29 4937 | 4468 | 4365 | ...                                                                              
+30 13 | 12 | 5 | 11 | 10 | 18 | 8 | 2 | 6                                                                
+31 0.4815 | 0.5455 | 0.1852 | 0.4783 | 0.4348 | 0.5625 | 0.50 | 0.4211 | 0.5714 | 0.1667 | 0.375 | 0.4286
+32 14 | 9 | 22 | 12 | 13 | 10 | 11 | 6 | 8                                                               
+33 0.5185 | 0.4091 | 0.8148 | ...                                                                        
+34 3314 | 3010 | 3003 | ...                                                                              
+35 0.6749 | 0.677 | 0.6923 | ...                                                                         
+36 1307 | 1256 | 1200 | ...                                                                              
+37 0.2662 | 0.2825 | 0.2766 | ...                                                                        
+38 24 | 22 | 26 | 23 | 30 | 21 | 19 | 14 | 9 | 15 | 13                                                   
+39 423 | 389 | 426 | ...                                                                                 
+40 3345 | 3093 | 2937 | ...                                                                              
+41 3768 | 3482 | 3363 | ...                                                                              
+42 3792 | 3504 | 3389 | ...                                                                              
+2026-12-01 06:52:10  saved 42 rows -> output/profile_severity.csv
+2026-12-01 06:52:10  read 561 rows x 5 columns from data/sample/locations/page_001.json
+profile: 561 rows x 5 columns
+  column               looks_like missing distinct
+1 year                 number     0         5     
+2 location_type        text       0         6     
+3 rank                 number     0        52     
+4 location_description text       0       313     
+5 collision_count      number     0        70     
+  examples                                                                                   
+1 2019 | 2020 | 2021 | 2022 | 2023                                                           
+2 Intersection | Midblock | INTERSECTION | MID STREET | MID AVENUE | SOUTH OF INTERSECTION   
+3 1 | 2 | 3 | ...                                                                            
+4 YELLOWHEAD TRAIL NW & 149 STREET NW | QUESNELL BRIDGE | 107 AVENUE NW & 142 STREET NW | ...
+5 98 | 25 | 92 | ...                                                                         
+2026-12-01 06:52:10  saved 5 rows -> output/profile_locations.csv
+2026-12-01 06:52:10  read 1000 rows x 9 columns from data/sample/temporal/page_001.json
+profile: 1000 rows x 9 columns
+  column                      looks_like missing distinct
+1 collision_report_year       number     0        1      
+2 season                      text       0        2      
+3 collision_report_month_name text       0        4      
+4 collision_report_hour       number     0       24      
+5 hour_group_name             text       0        5      
+6 is_weekend                  text       0        2      
+7 day_of_week_name            text       0        7      
+8 collision_classification    text       0        4      
+9 collisions                  number     0       60      
+  examples                                                            
+1 2019                                                                
+2 WINTER | SPRING                                                     
+3 JANUARY | FEBRUARY | MARCH | APRIL                                  
+4 1 | 2 | 3 | ...                                                     
+5 Evening | AM Peak | AM Non-Peak | PM Non-Peak | PM Peak             
+6 WEEKDAY | WEEKEND                                                   
+7 FRIDAY | MONDAY | THURSDAY | TUESDAY | WEDNESDAY | SATURDAY | SUNDAY
+8 Minor | PDO | Serious | Fatal                                       
+9 2 | 1 | 3 | ...                                                     
+2026-12-01 06:52:10  saved 9 rows -> output/profile_temporal_page_001.csv
+2026-12-01 06:52:10  read 1000 rows x 9 columns from data/sample/temporal/page_002.json
+profile: 1000 rows x 9 columns
+  column                      looks_like missing distinct
+1 collision_report_year       number     0        1      
+2 season                      text       0        2      
+3 collision_report_month_name text       0        4      
+4 collision_report_hour       number     0       24      
+5 hour_group_name             text       0        5      
+6 is_weekend                  text       0        2      
+7 day_of_week_name            text       0        7      
+8 collision_classification    text       0        4      
+9 collisions                  number     0       30      
+  examples                                                            
+1 2019                                                                
+2 SPRING | SUMMER                                                     
+3 APRIL | MAY | JUNE | JULY                                           
+4 10 | 11 | 12 | ...                                                  
+5 AM Non-Peak | PM Non-Peak | PM Peak | Evening | AM Peak             
+6 WEEKEND | WEEKDAY                                                   
+7 SATURDAY | SUNDAY | FRIDAY | MONDAY | THURSDAY | TUESDAY | WEDNESDAY
+8 PDO | Minor | Serious | Fatal                                       
+9 6 | 3 | 2 | ...                                                     
+2026-12-01 06:52:10  saved 9 rows -> output/profile_temporal_page_002.csv
+2026-12-01 06:52:10  read 1000 rows x 9 columns from data/sample/temporal/page_003.json
+profile: 1000 rows x 9 columns
+  column                      looks_like missing distinct
+1 collision_report_year       number     0        1      
+2 season                      text       0        2      
+3 collision_report_month_name text       0        5      
+4 collision_report_hour       number     0       24      
+5 hour_group_name             text       0        5      
+6 is_weekend                  text       0        2      
+7 day_of_week_name            text       0        7      
+8 collision_classification    text       0        4      
+9 collisions                  number     0       34      
+  examples                                                            
+1 2019                                                                
+2 SUMMER | FALL                                                       
+3 JULY | AUGUST | SEPTEMBER | OCTOBER | NOVEMBER                      
+4 19 | 20 | 21 | ...                                                  
+5 Evening | AM Peak | AM Non-Peak | PM Non-Peak | PM Peak             
+6 WEEKEND | WEEKDAY                                                   
+7 SUNDAY | FRIDAY | MONDAY | THURSDAY | TUESDAY | WEDNESDAY | SATURDAY
+8 PDO | Minor | Serious | Fatal                                       
+9 8 | 1 | 10 | ...                                                    
+2026-12-01 06:52:10  saved 9 rows -> output/profile_temporal_page_003.csv
+2026-12-01 06:52:10  read 1000 rows x 9 columns from data/sample/temporal/page_004.json
+profile: 1000 rows x 9 columns
+  column                      looks_like missing distinct
+1 collision_report_year       number     0        2      
+2 season                      text       0        2      
+3 collision_report_month_name text       0        4      
+4 collision_report_hour       number     0       24      
+5 hour_group_name             text       0        5      
+6 is_weekend                  text       0        2      
+7 day_of_week_name            text       0        7      
+8 collision_classification    text       0        5      
+9 collisions                  number     0       51      
+  examples                                                            
+1 2019 | 2020                                                         
+2 FALL | WINTER                                                       
+3 NOVEMBER | DECEMBER | JANUARY | FEBRUARY                            
+4 7 | 8 | 9 | ...                                                     
+5 AM Peak | AM Non-Peak | PM Non-Peak | PM Peak | Evening             
+6 WEEKDAY | WEEKEND                                                   
+7 MONDAY | THURSDAY | TUESDAY | WEDNESDAY | SATURDAY | SUNDAY | FRIDAY
+8 Serious | PDO | Minor | Fatal | Major                               
+9 1 | 2 | 12 | ...                                                    
+2026-12-01 06:52:10  saved 9 rows -> output/profile_temporal_page_004.csv
+2026-12-01 06:52:10  read 1000 rows x 9 columns from data/sample/temporal/page_005.json
+profile: 1000 rows x 9 columns
+  column                      looks_like missing distinct
+1 collision_report_year       number     0        1      
+2 season                      text       0        3      
+3 collision_report_month_name text       0        5      
+4 collision_report_hour       number     0       24      
+5 hour_group_name             text       0        5      
+6 is_weekend                  text       0        2      
+7 day_of_week_name            text       0        7      
+8 collision_classification    text       0        4      
+9 collisions                  number     0       31      
+  examples                                                            
+1 2020                                                                
+2 WINTER | SPRING | SUMMER                                            
+3 FEBRUARY | MARCH | APRIL | MAY | JUNE                               
+4 15 | 16 | 17 | ...                                                  
+5 PM Non-Peak | PM Peak | Evening | AM Peak | AM Non-Peak             
+6 WEEKDAY | WEEKEND                                                   
+7 TUESDAY | WEDNESDAY | SATURDAY | SUNDAY | FRIDAY | MONDAY | THURSDAY
+8 PDO | Minor | Major | Fatal                                         
+9 20 | 3 | 28 | ...                                                   
+2026-12-01 06:52:10  saved 9 rows -> output/profile_temporal_page_005.csv
+2026-12-01 06:52:10  read 1000 rows x 9 columns from data/sample/temporal/page_006.json
+profile: 1000 rows x 9 columns
+  column                      looks_like missing distinct
+1 collision_report_year       number     0        1      
+2 season                      text       0        2      
+3 collision_report_month_name text       0        5      
+4 collision_report_hour       number     0       25      
+5 hour_group_name             text       0        6      
+6 is_weekend                  text       0        2      
+7 day_of_week_name            text       0        7      
+8 collision_classification    text       0        4      
+9 collisions                  number     0       24      
+  examples                                                            
+1 2020                                                                
+2 SUMMER | FALL                                                       
+3 JUNE | JULY | AUGUST | SEPTEMBER | OCTOBER                          
+4 7 | 8 | 9 | ...                                                     
+5 AM Peak | AM Non-Peak | PM Non-Peak | PM Peak | Evening | Invalid   
+6 WEEKEND | WEEKDAY                                                   
+7 SUNDAY | FRIDAY | MONDAY | THURSDAY | TUESDAY | WEDNESDAY | SATURDAY
+8 PDO | Minor | Major | Fatal                                         
+9 1 | 3 | 4 | ...                                                     
+2026-12-01 06:52:10  saved 9 rows -> output/profile_temporal_page_006.csv
+2026-12-01 06:52:10  read 1000 rows x 9 columns from data/sample/temporal/page_007.json
+profile: 1000 rows x 9 columns
+  column                      looks_like missing distinct
+1 collision_report_year       number     0        2      
+2 season                      text       0        2      
+3 collision_report_month_name text       0        4      
+4 collision_report_hour       number     0       24      
+5 hour_group_name             text       0        5      
+6 is_weekend                  text       0        2      
+7 day_of_week_name            text       0        7      
+8 collision_classification    text       0        4      
+9 collisions                  number     0       33      
+  examples                                                            
+1 2020 | 2021                                                         
+2 FALL | WINTER                                                       
+3 OCTOBER | NOVEMBER | DECEMBER | JANUARY                             
+4 3 | 4 | 5 | ...                                                     
+5 Evening | AM Peak | AM Non-Peak | PM Non-Peak | PM Peak             
+6 WEEKEND | WEEKDAY                                                   
+7 SATURDAY | SUNDAY | MONDAY | WEDNESDAY | TUESDAY | FRIDAY | THURSDAY
+8 PDO | Minor | Fatal | Major                                         
+9 2 | 4 | 1 | ...                                                     
+2026-12-01 06:52:10  saved 9 rows -> output/profile_temporal_page_007.csv
+2026-12-01 06:52:10  read 1000 rows x 9 columns from data/sample/temporal/page_008.json
+profile: 1000 rows x 9 columns
+  column                      looks_like missing distinct
+1 collision_report_year       number     0        1      
+2 season                      text       0        2      
+3 collision_report_month_name text       0        5      
+4 collision_report_hour       number     0       24      
+5 hour_group_name             text       0        5      
+6 is_weekend                  text       0        2      
+7 day_of_week_name            text       0        7      
+8 collision_classification    text       0        4      
+9 collisions                  number     0       28      
+  examples                                                            
+1 2021                                                                
+2 WINTER | SPRING                                                     
+3 JANUARY | FEBRUARY | MARCH | APRIL | MAY                            
+4 24 | 1 | 2 | ...                                                    
+5 Evening | AM Peak | AM Non-Peak | PM Non-Peak | PM Peak             
+6 WEEKDAY | WEEKEND                                                   
+7 FRIDAY | MONDAY | THURSDAY | TUESDAY | WEDNESDAY | SATURDAY | SUNDAY
+8 PDO | Major | Minor | Fatal                                         
+9 9 | 1 | 8 | ...                                                     
+2026-12-01 06:52:10  saved 9 rows -> output/profile_temporal_page_008.csv
+2026-12-01 06:52:10  read 1000 rows x 9 columns from data/sample/temporal/page_009.json
+profile: 1000 rows x 9 columns
+  column                      looks_like missing distinct
+1 collision_report_year       number     0        1      
+2 season                      text       0        3      
+3 collision_report_month_name text       0        5      
+4 collision_report_hour       number     0       24      
+5 hour_group_name             text       0        5      
+6 is_weekend                  text       0        2      
+7 day_of_week_name            text       0        7      
+8 collision_classification    text       0        4      
+9 collisions                  number     0       26      
+  examples                                                            
+1 2021                                                                
+2 SPRING | SUMMER | FALL                                              
+3 MAY | JUNE | JULY | AUGUST | SEPTEMBER                              
+4 22 | 23 | 24 | ...                                                  
+5 Evening | AM Peak | AM Non-Peak | PM Non-Peak | PM Peak             
+6 WEEKEND | WEEKDAY                                                   
+7 SUNDAY | FRIDAY | MONDAY | THURSDAY | TUESDAY | WEDNESDAY | SATURDAY
+8 PDO | Major | Minor | Fatal                                         
+9 4 | 5 | 2 | ...                                                     
+2026-12-01 06:52:10  saved 9 rows -> output/profile_temporal_page_009.csv
+2026-12-01 06:52:10  read 1000 rows x 9 columns from data/sample/temporal/page_010.json
+profile: 1000 rows x 9 columns
+  column                      looks_like missing distinct
+1 collision_report_year       number     0        1      
+2 season                      text       0        2      
+3 collision_report_month_name text       0        4      
+4 collision_report_hour       number     0       24      
+5 hour_group_name             text       0        5      
+6 is_weekend                  text       0        2      
+7 day_of_week_name            text       0        7      
+8 collision_classification    text       0        4      
+9 collisions                  number     0       43      
+  examples                                                            
+1 2021                                                                
+2 FALL | SUMMER                                                       
+3 SEPTEMBER | OCTOBER | NOVEMBER | DECEMBER                           
+4 12 | 13 | 14 | ...                                                  
+5 AM Non-Peak | PM Non-Peak | PM Peak | Evening | AM Peak             
+6 WEEKDAY | WEEKEND                                                   
+7 TUESDAY | WEDNESDAY | SATURDAY | SUNDAY | FRIDAY | MONDAY | THURSDAY
+8 PDO | Minor | Major | Fatal                                         
+9 5 | 2 | 1 | ...                                                     
+2026-12-01 06:52:10  saved 9 rows -> output/profile_temporal_page_010.csv
+2026-12-01 06:52:10  read 1000 rows x 9 columns from data/sample/temporal/page_011.json
+profile: 1000 rows x 9 columns
+  column                      looks_like missing distinct
+1 collision_report_year       number     0        2      
+2 season                      text       0        3      
+3 collision_report_month_name text       0        4      
+4 collision_report_hour       number     0       24      
+5 hour_group_name             text       0        5      
+6 is_weekend                  text       0        2      
+7 day_of_week_name            text       0        7      
+8 collision_classification    text       0        4      
+9 collisions                  number     0       45      
+  examples                                                            
+1 2021 | 2022                                                         
+2 FALL | WINTER | SPRING                                              
+3 DECEMBER | JANUARY | FEBRUARY | MARCH                               
+4 20 | 21 | 22 | ...                                                  
+5 Evening | AM Peak | AM Non-Peak | PM Non-Peak | PM Peak             
+6 WEEKEND | WEEKDAY                                                   
+7 SUNDAY | FRIDAY | MONDAY | THURSDAY | TUESDAY | WEDNESDAY | SATURDAY
+8 PDO | Minor | Major | Fatal                                         
+9 5 | 1 | 7 | ...                                                     
+2026-12-01 06:52:10  saved 9 rows -> output/profile_temporal_page_011.csv
+2026-12-01 06:52:10  read 1000 rows x 9 columns from data/sample/temporal/page_012.json
+profile: 1000 rows x 9 columns
+  column                      looks_like missing distinct
+1 collision_report_year       number     0        1      
+2 season                      text       0        3      
+3 collision_report_month_name text       0        5      
+4 collision_report_hour       number     0       24      
+5 hour_group_name             text       0        5      
+6 is_weekend                  text       0        2      
+7 day_of_week_name            text       0        7      
+8 collision_classification    text       0        4      
+9 collisions                  number     0       27      
+  examples                                                            
+1 2022                                                                
+2 WINTER | SPRING | SUMMER                                            
+3 MARCH | APRIL | MAY | JUNE | JULY                                   
+4 21 | 22 | 23 | ...                                                  
+5 Evening | AM Peak | AM Non-Peak | PM Non-Peak | PM Peak             
+6 WEEKDAY | WEEKEND                                                   
+7 THURSDAY | TUESDAY | WEDNESDAY | SATURDAY | SUNDAY | FRIDAY | MONDAY
+8 Minor | PDO | Major | Fatal                                         
+9 1 | 6 | 2 | ...                                                     
+2026-12-01 06:52:10  saved 9 rows -> output/profile_temporal_page_012.csv
+2026-12-01 06:52:10  read 1000 rows x 9 columns from data/sample/temporal/page_013.json
+profile: 1000 rows x 9 columns
+  column                      looks_like missing distinct
+1 collision_report_year       number     0        1      
+2 season                      text       0        2      
+3 collision_report_month_name text       0        4      
+4 collision_report_hour       number     0       24      
+5 hour_group_name             text       0        5      
+6 is_weekend                  text       0        2      
+7 day_of_week_name            text       0        7      
+8 collision_classification    text       0        4      
+9 collisions                  number     0       33      
+  examples                                                            
+1 2022                                                                
+2 SUMMER | FALL                                                       
+3 JULY | AUGUST | SEPTEMBER | OCTOBER                                 
+4 12 | 13 | 14 | ...                                                  
+5 AM Non-Peak | PM Non-Peak | PM Peak | Evening | AM Peak             
+6 WEEKDAY | WEEKEND                                                   
+7 WEDNESDAY | SATURDAY | SUNDAY | FRIDAY | MONDAY | THURSDAY | TUESDAY
+8 PDO | Major | Minor | Fatal                                         
+9 9 | 11 | 12 | ...                                                   
+2026-12-01 06:52:10  saved 9 rows -> output/profile_temporal_page_013.csv
+2026-12-01 06:52:10  read 1000 rows x 9 columns from data/sample/temporal/page_014.json
+profile: 1000 rows x 9 columns
+  column                      looks_like missing distinct
+1 collision_report_year       number     0        1      
+2 season                      text       0        2      
+3 collision_report_month_name text       0        3      
+4 collision_report_hour       number     0       24      
+5 hour_group_name             text       0        5      
+6 is_weekend                  text       0        2      
+7 day_of_week_name            text       0        7      
+8 collision_classification    text       0        4      
+9 collisions                  number     0       27      
+  examples                                                            
+1 2022                                                                
+2 FALL | WINTER                                                       
+3 OCTOBER | NOVEMBER | DECEMBER                                       
+4 11 | 12 | 13 | ...                                                  
+5 AM Non-Peak | PM Non-Peak | PM Peak | Evening | AM Peak             
+6 WEEKEND | WEEKDAY                                                   
+7 SATURDAY | SUNDAY | FRIDAY | MONDAY | THURSDAY | TUESDAY | WEDNESDAY
+8 PDO | Major | Minor | Fatal                                         
+9 4 | 1 | 2 | ...                                                     
+2026-12-01 06:52:10  saved 9 rows -> output/profile_temporal_page_014.csv
+2026-12-01 06:52:10  read 1000 rows x 9 columns from data/sample/temporal/page_015.json
+profile: 1000 rows x 9 columns
+  column                      looks_like missing distinct
+1 collision_report_year       number     0        2      
+2 season                      text       0        2      
+3 collision_report_month_name text       0        4      
+4 collision_report_hour       number     0       24      
+5 hour_group_name             text       0        5      
+6 is_weekend                  text       0        2      
+7 day_of_week_name            text       0        7      
+8 collision_classification    text       0        4      
+9 collisions                  number     0       24      
+  examples                                                            
+1 2022 | 2023                                                         
+2 WINTER | SPRING                                                     
+3 DECEMBER | JANUARY | FEBRUARY | MARCH                               
+4 18 | 19 | 20 | ...                                                  
+5 PM Peak | Evening | AM Peak | AM Non-Peak | PM Non-Peak             
+6 WEEKDAY | WEEKEND                                                   
+7 FRIDAY | MONDAY | THURSDAY | TUESDAY | WEDNESDAY | SATURDAY | SUNDAY
+8 PDO | Minor | Major | Fatal                                         
+9 10 | 4 | 2 | ...                                                    
+2026-12-01 06:52:11  saved 9 rows -> output/profile_temporal_page_015.csv
+2026-12-01 06:52:11  read 1000 rows x 9 columns from data/sample/temporal/page_016.json
+profile: 1000 rows x 9 columns
+  column                      looks_like missing distinct
+1 collision_report_year       number     0        1      
+2 season                      text       0        2      
+3 collision_report_month_name text       0        4      
+4 collision_report_hour       number     0       24      
+5 hour_group_name             text       0        5      
+6 is_weekend                  text       0        2      
+7 day_of_week_name            text       0        7      
+8 collision_classification    text       0        4      
+9 collisions                  number     0       23      
+  examples                                                            
+1 2023                                                                
+2 WINTER | SPRING                                                     
+3 MARCH | APRIL | MAY | JUNE                                          
+4 12 | 13 | 14 | ...                                                  
+5 AM Non-Peak | PM Non-Peak | PM Peak | Evening | AM Peak             
+6 WEEKDAY | WEEKEND                                                   
+7 FRIDAY | MONDAY | THURSDAY | TUESDAY | WEDNESDAY | SATURDAY | SUNDAY
+8 PDO | Minor | Major | Fatal                                         
+9 4 | 7 | 13 | ...                                                    
+2026-12-01 06:52:11  saved 9 rows -> output/profile_temporal_page_016.csv
+2026-12-01 06:52:11  read 1000 rows x 9 columns from data/sample/temporal/page_017.json
+profile: 1000 rows x 9 columns
+  column                      looks_like missing distinct
+1 collision_report_year       number     0        1      
+2 season                      text       0        3      
+3 collision_report_month_name text       0        4      
+4 collision_report_hour       number     0       24      
+5 hour_group_name             text       0        5      
+6 is_weekend                  text       0        2      
+7 day_of_week_name            text       0        7      
+8 collision_classification    text       0        4      
+9 collisions                  number     0       21      
+  examples                                                            
+1 2023                                                                
+2 SPRING | SUMMER | FALL                                              
+3 JUNE | JULY | AUGUST | SEPTEMBER                                    
+4 19 | 20 | 21 | ...                                                  
+5 Evening | AM Peak | AM Non-Peak | PM Non-Peak | PM Peak             
+6 WEEKDAY | WEEKEND                                                   
+7 WEDNESDAY | SATURDAY | SUNDAY | FRIDAY | MONDAY | THURSDAY | TUESDAY
+8 Minor | PDO | Major | Fatal                                         
+9 3 | 4 | 1 | ...                                                     
+2026-12-01 06:52:11  saved 9 rows -> output/profile_temporal_page_017.csv
+2026-12-01 06:52:11  read 1000 rows x 9 columns from data/sample/temporal/page_018.json
+profile: 1000 rows x 9 columns
+  column                      looks_like missing distinct
+1 collision_report_year       number     0        1      
+2 season                      text       0        2      
+3 collision_report_month_name text       0        3      
+4 collision_report_hour       number     0       24      
+5 hour_group_name             text       0        5      
+6 is_weekend                  text       0        2      
+7 day_of_week_name            text       0        7      
+8 collision_classification    text       0        4      
+9 collisions                  number     0       30      
+  examples                                                            
+1 2023                                                                
+2 FALL | SUMMER                                                       
+3 SEPTEMBER | OCTOBER | NOVEMBER                                      
+4 13 | 14 | 15 | ...                                                  
+5 PM Non-Peak | PM Peak | Evening | AM Peak | AM Non-Peak             
+6 WEEKDAY | WEEKEND                                                   
+7 WEDNESDAY | SATURDAY | SUNDAY | FRIDAY | MONDAY | THURSDAY | TUESDAY
+8 PDO | Minor | Major | Fatal                                         
+9 2 | 5 | 1 | ...                                                     
+2026-12-01 06:52:11  saved 9 rows -> output/profile_temporal_page_018.csv
+2026-12-01 06:52:11  read 545 rows x 9 columns from data/sample/temporal/page_019.json
+profile: 545 rows x 9 columns
+  column                      looks_like missing distinct
+1 collision_report_year       number     0        1      
+2 season                      text       0        2      
+3 collision_report_month_name text       0        2      
+4 collision_report_hour       number     0       24      
+5 hour_group_name             text       0        5      
+6 is_weekend                  text       0        2      
+7 day_of_week_name            text       0        7      
+8 collision_classification    text       0        4      
+9 collisions                  number     0       22      
+  examples                                                            
+1 2023                                                                
+2 FALL | WINTER                                                       
+3 NOVEMBER | DECEMBER                                                 
+4 21 | 22 | 23 | ...                                                  
+5 Evening | AM Peak | AM Non-Peak | PM Non-Peak | PM Peak             
+6 WEEKEND | WEEKDAY                                                   
+7 SATURDAY | SUNDAY | FRIDAY | MONDAY | THURSDAY | TUESDAY | WEDNESDAY
+8 PDO | Minor | Major | Fatal                                         
+9 2 | 3 | 7 | ...                                                     
+2026-12-01 06:52:11  saved 9 rows -> output/profile_temporal_page_019.csv
+2026-12-01 06:52:11  read 1000 rows x 7 columns from data/sample/injuries/page_001.json
+profile: 1000 rows x 7 columns
+  column                         looks_like missing distinct
+1 collision_report_year          number     0        3      
+2 sum_of_injuries_and_fatalities number     0       53      
+3 injury_severity                text       0        4      
+4 injury_age_group               text       0       11      
+5 injury_gender                  text       0        4      
+6 traffic_control_name           text       0       15      
+7 injury_mode                    text       0        8      
+  examples                                                                                                     
+1 2019 | 2020 | 2021                                                                                           
+2 1 | 2 | 3 | ...                                                                                              
+3 FATAL | SERIOUS | MINOR | MAJOR                                                                              
+4 19 - 24 | 25 - 34 | 45 - 54 | 55 - 64 | 65 - 74 | 75+ | 14 - 15 | 16 - 18 | 35 - 44 | Under 14 | Unknown     
+5 MALE | FEMALE | UNKNOWN | Others                                                                             
+6 SIGNAL LIGHT | NO CNTRL. PRES. | YIELD SIGN | ...                                                            
+7 VEHICLE PASSENGR | MOTORCYCLIST | VEHICLE DRIVER | PEDESTRIAN | BICYCLIST | UNKNOWN | OTHER | E-SCOOTER RIDER
+2026-12-01 06:52:11  saved 7 rows -> output/profile_injuries_page_001.csv
+2026-12-01 06:52:11  read 1000 rows x 7 columns from data/sample/injuries/page_002.json
+profile: 1000 rows x 7 columns
+  column                         looks_like missing distinct
+1 collision_report_year          number     0        2      
+2 sum_of_injuries_and_fatalities number     0       60      
+3 injury_severity                text       0        4      
+4 injury_age_group               text       0       11      
+5 injury_gender                  text       0        4      
+6 traffic_control_name           text       0       15      
+7 injury_mode                    text       0        8      
+  examples                                                                                                     
+1 2021 | 2022                                                                                                  
+2 1 | 2 | 3 | ...                                                                                              
+3 FATAL | MAJOR | MINOR | SERIOUS                                                                              
+4 19 - 24 | 25 - 34 | 35 - 44 | 45 - 54 | 55 - 64 | 65 - 74 | 75+ | 14 - 15 | 16 - 18 | Under 14 | Unknown     
+5 MALE | FEMALE | UNKNOWN | Others                                                                             
+6 NO CNTRL. PRES. | RR.X-ING SGN/CTL | SIGNAL LIGHT | ...                                                      
+7 VEHICLE DRIVER | VEHICLE PASSENGR | PEDESTRIAN | MOTORCYCLIST | BICYCLIST | E-SCOOTER RIDER | UNKNOWN | OTHER
+2026-12-01 06:52:11  saved 7 rows -> output/profile_injuries_page_002.csv
+2026-12-01 06:52:11  read 893 rows x 7 columns from data/sample/injuries/page_003.json
+profile: 893 rows x 7 columns
+  column                         looks_like missing distinct
+1 collision_report_year          number     0        2      
+2 sum_of_injuries_and_fatalities number     0       83      
+3 injury_severity                text       0        3      
+4 injury_age_group               text       0       11      
+5 injury_gender                  text       0        4      
+6 traffic_control_name           text       0       16      
+7 injury_mode                    text       0        8      
+  examples                                                                                                     
+1 2022 | 2023                                                                                                  
+2 5 | 1 | 4 | ...                                                                                              
+3 MINOR | FATAL | SERIOUS                                                                                      
+4 55 - 64 | 65 - 74 | 75+ | Under 14 | Unknown | 19 - 24 | 25 - 34 | 35 - 44 | 45 - 54 | 14 - 15 | 16 - 18     
+5 MALE | UNKNOWN | FEMALE | Others                                                                             
+6 PED. ACT. SIGNAL | PED. FLASH. AMBE | RR.X-ING SGN/CTL | ...                                                 
+7 VEHICLE DRIVER | BICYCLIST | MOTORCYCLIST | PEDESTRIAN | VEHICLE PASSENGR | UNKNOWN | E-SCOOTER RIDER | OTHER
+2026-12-01 06:52:11  saved 7 rows -> output/profile_injuries_page_003.csv
+2026-12-01 06:52:11  00_inspect: done -- now write what you found as # FOUND: lines in config.R
+==== scripts/01_extract.R ====
+2026-12-01 06:52:11  01_extract: start (OFFLINE saved samples, folder data/sample)
+2026-12-01 06:52:11  API offline (USE_SAVED_SAMPLE): 1 page(s) in data/sample/severity
+2026-12-01 06:52:11  read 14 rows x 43 columns from page_001.json
+2026-12-01 06:52:11  combined 1 pages -> 14 rows
+2026-12-01 06:52:11  severity: 14 rows x 42 API fields (matches expected 14)
+2026-12-01 06:52:11  saved 14 rows -> data/interim/severity_raw.csv
+2026-12-01 06:52:11  API offline (USE_SAVED_SAMPLE): 1 page(s) in data/sample/locations
+2026-12-01 06:52:11  read 561 rows x 6 columns from page_001.json
+2026-12-01 06:52:11  combined 1 pages -> 561 rows
+2026-12-01 06:52:11  locations: 561 rows x 5 API fields (matches expected 561)
+2026-12-01 06:52:11  saved 561 rows -> data/interim/locations_raw.csv
+2026-12-01 06:52:11  API offline (USE_SAVED_SAMPLE): 19 page(s) in data/sample/temporal
+2026-12-01 06:52:11  read 1000 rows x 10 columns from page_001.json
+2026-12-01 06:52:11  read 1000 rows x 10 columns from page_002.json
+2026-12-01 06:52:11  read 1000 rows x 10 columns from page_003.json
+2026-12-01 06:52:11  read 1000 rows x 10 columns from page_004.json
+2026-12-01 06:52:11  read 1000 rows x 10 columns from page_005.json
+2026-12-01 06:52:11  read 1000 rows x 10 columns from page_006.json
+2026-12-01 06:52:11  read 1000 rows x 10 columns from page_007.json
+2026-12-01 06:52:11  read 1000 rows x 10 columns from page_008.json
+2026-12-01 06:52:11  read 1000 rows x 10 columns from page_009.json
+2026-12-01 06:52:11  read 1000 rows x 10 columns from page_010.json
+2026-12-01 06:52:11  read 1000 rows x 10 columns from page_011.json
+2026-12-01 06:52:11  read 1000 rows x 10 columns from page_012.json
+2026-12-01 06:52:11  read 1000 rows x 10 columns from page_013.json
+2026-12-01 06:52:11  read 1000 rows x 10 columns from page_014.json
+2026-12-01 06:52:11  read 1000 rows x 10 columns from page_015.json
+2026-12-01 06:52:11  read 1000 rows x 10 columns from page_016.json
+2026-12-01 06:52:11  read 1000 rows x 10 columns from page_017.json
+2026-12-01 06:52:11  read 1000 rows x 10 columns from page_018.json
+2026-12-01 06:52:11  read 545 rows x 10 columns from page_019.json
+2026-12-01 06:52:11  combined 19 pages -> 18545 rows
+2026-12-01 06:52:11  temporal: 18545 rows x 9 API fields (matches expected 18545)
+2026-12-01 06:52:11  saved 18545 rows -> data/interim/temporal_raw.csv
+2026-12-01 06:52:11  API offline (USE_SAVED_SAMPLE): 3 page(s) in data/sample/injuries
+2026-12-01 06:52:11  read 1000 rows x 8 columns from page_001.json
+2026-12-01 06:52:11  read 1000 rows x 8 columns from page_002.json
+2026-12-01 06:52:11  read 893 rows x 8 columns from page_003.json
+2026-12-01 06:52:11  combined 3 pages -> 2893 rows
+2026-12-01 06:52:11  injuries: 2893 rows x 7 API fields (matches expected 2893)
+2026-12-01 06:52:11  saved 2893 rows -> data/interim/injuries_raw.csv
+2026-12-01 06:52:11  01_extract: all four API sources loaded
+==== scripts/02_clean.R ====
+2026-12-01 06:52:11  02_clean: start
+2026-12-01 06:52:11  read 2893 rows x 8 columns from data/interim/injuries_raw.csv
+  renamed column 'collision_report_year' -> 'year'
+  renamed column 'injury_age_group' -> 'age_group'
+  renamed column 'injury_gender' -> 'gender'
+  renamed column 'traffic_control_name' -> 'traffic_control'
+  'Vehicle Passengr' -> 'Vehicle Passenger': 685 value(s)
+injuries: key (year + injury_severity + age_group + gender + traffic_control + injury_mode) OK -- 2893 rows, all different
+2026-12-01 06:52:11  saved 2893 rows -> data/interim/injuries_clean.csv
+2026-12-01 06:52:11  read 18545 rows x 10 columns from data/interim/temporal_raw.csv
+  renamed column 'collision_report_year' -> 'year'
+  renamed column 'collision_report_month_name' -> 'month_name'
+  renamed column 'collision_report_hour' -> 'hour'
+  renamed column 'hour_group_name' -> 'hour_group'
+  renamed column 'is_weekend' -> 'weekend_flag'
+  renamed column 'day_of_week_name' -> 'day_of_week'
+temporal: key (year + season + month_name + hour + weekend_flag + day_of_week + collision_classification) OK -- 18545 rows, all different
+2026-12-01 06:52:12  saved 18545 rows -> data/interim/temporal_clean.csv
+2026-12-01 06:52:12  02_clean: done
+==== scripts/03_transform.R ====
+2026-12-01 06:52:12  03_transform: start
+2026-12-01 06:52:12  read 14 rows x 43 columns from data/interim/severity_raw.csv
+severity: key (year) OK -- 14 rows, all different
+2026-12-01 06:52:12  saved 14 rows -> data/processed/severity.csv
+2026-12-01 06:52:12  read 561 rows x 6 columns from data/interim/locations_raw.csv
+locations: key (year + location_type + rank + location_description) OK -- 561 rows, all different
+2026-12-01 06:52:12  saved 561 rows -> data/processed/locations.csv
+2026-12-01 06:52:12  read 18545 rows x 10 columns from data/interim/temporal_clean.csv
+temporal: key (year + season + month_name + hour + weekend_flag + day_of_week + collision_classification) OK -- 18545 rows, all different
+2026-12-01 06:52:12  saved 18545 rows -> data/processed/temporal.csv
+2026-12-01 06:52:12  read 2893 rows x 8 columns from data/interim/injuries_clean.csv
+injuries: key (year + injury_severity + age_group + gender + traffic_control + injury_mode) OK -- 2893 rows, all different
+2026-12-01 06:52:12  saved 2893 rows -> data/processed/injuries.csv
+2026-12-01 06:52:12  03_transform: done
+==== scripts/04_10_joins.R ====
+2026-12-01 06:52:12  04_10_joins: start
+locations_by_year: key (year) OK -- 5 rows, all different
+temporal_by_year: key (year) OK -- 5 rows, all different
+injuries_by_year: key (year) OK -- 5 rows, all different
+severity + locations: 14 rows kept; 9 without a match (NA)
+severity + temporal: 14 rows kept; 9 without a match (NA)
+severity + injuries: 14 rows kept; 9 without a match (NA)
+yearly_summary: key (year) OK -- 14 rows, all different
+2026-12-01 06:52:12  saved 14 rows -> output/yearly_summary.csv
+--- 2019-2023 yearly summary ( 5 rows) ---
+(see output/yearly_summary_2019_2023.csv)
+
+2026-12-01 06:52:12  04_10_joins: done -- 14 rows joined on year
+==== scripts/04_checks.R ====
+2026-12-01 06:52:12  04_checks: start
+2026-12-01 06:52:12  read 14 rows x 43 columns from data/interim/severity_raw.csv
+2026-12-01 06:52:12  read 18545 rows x 10 columns from data/interim/temporal_raw.csv
+2026-12-01 06:52:12  read 2893 rows x 8 columns from data/interim/injuries_raw.csv
+2026-12-01 06:52:12  saved 55 rows -> output/m2_cross_source_checks.csv
+ year temporal_collisions severity_collisions collisions_match injuries_people
+ 2019               21943               21943             TRUE            2583
+ 2020               15804               15804             TRUE            1892
+ 2021               17363               17363             TRUE            2091
+ 2022               20162               20162             TRUE            4809
+ 2023               20039               20039             TRUE           11039
+ severity_people people_match
+            2583         TRUE
+            1892         TRUE
+            2091         TRUE
+            4809         TRUE
+           11039         TRUE
+2026-12-01 06:52:12  04_checks: all 55 comparisons match for 2019-2023 (annual collisions and casualties reconcile with severity)
+==== scripts/04_validate.R ====
+2026-12-01 06:52:12  04_validate: start
+severity: key (year) OK -- 14 rows, all different
+locations: key (year + location_type + rank + location_description) OK -- 561 rows, all different
+temporal: key (year + season + month_name + hour + weekend_flag + day_of_week + collision_classification) OK -- 18545 rows, all different
+injuries: key (year + injury_severity + age_group + gender + traffic_control + injury_mode) OK -- 2893 rows, all different
+2026-12-01 06:52:12  saved 4 rows -> output/quality_report.csv
+2026-12-01 06:52:12  04_validate: all checks passed
+==== scripts/05_load_db.R ====
+2026-12-01 06:52:12  05_load_db: start
+2026-12-01 06:52:12  new empty database: data/db/project.sqlite
+severity: key (year) OK -- 14 rows, all different
+2026-12-01 06:52:12  table severity: 14 rows stored; PRIMARY KEY (year)
+locations: key (year + location_type + rank + location_description) OK -- 561 rows, all different
+2026-12-01 06:52:12  table locations: 561 rows stored; PRIMARY KEY (year, location_type, rank, location_description); FOREIGN KEY -> severity
+temporal: key (year + season + month_name + hour + weekend_flag + day_of_week + collision_classification) OK -- 18545 rows, all different
+2026-12-01 06:52:13  table temporal: 18545 rows stored; PRIMARY KEY (year, season, month_name, hour, weekend_flag, day_of_week, collision_classification); FOREIGN KEY -> severity
+injuries: key (year + injury_severity + age_group + gender + traffic_control + injury_mode) OK -- 2893 rows, all different
+2026-12-01 06:52:13  table injuries: 2893 rows stored; PRIMARY KEY (year, injury_severity, age_group, gender, traffic_control, injury_mode); FOREIGN KEY -> severity
+      table  rows columns
+1  injuries  2893       7
+2 locations   561       5
+3  severity    14      42
+4  temporal 18545       8
+2026-12-01 06:52:13  05_load_db: done -- data/db/project.sqlite
+==== scripts/06_queries.R ====
+2026-12-01 06:52:13  06_queries: start
+
+==== q1_top_collision_years.sql ====
+2026-12-01 06:52:13  saved 5 rows -> output/q1_top_collision_years.csv
+  year total_collisions collisions_per_1000_pop
+1 2010            28480                   35.91
+2 2015            25516                   28.51
+3 2013            24805                   29.26
+4 2014            24627                   28.05
+5 2018            24003                   24.67
+
+==== q2_top_collision_locations.sql ====
+2026-12-01 06:52:13  saved 10 rows -> output/q2_top_collision_locations.csv
+                 location_description collision_count
+1       107 Avenue Nw & 142 Street Nw             169
+2 Yellowhead Trail Nw & 149 Street Nw              98
+3       107 Avenue Nw & 142 Street Nw              92
+4 Yellowhead Trail Nw & 127 Street Nw              81
+5  Yellowhead Trail Nw & 97 Street Nw              79
+6        167 Avenue Nw & 97 Street Nw              78
+
+==== q3_collisions_by_season.sql ====
+2026-12-01 06:52:13  saved 240 rows -> output/q3_collisions_by_season.csv
+  year weekend_flag hour collisions
+1 2019      Weekday    1        126
+2 2020      Weekday    1         86
+3 2021      Weekday    1        109
+4 2022      Weekday    1         99
+5 2023      Weekday    1         80
+6 2019      Weekday    2         62
+
+==== q4_collision_classifications.sql ====
+2026-12-01 06:52:13  saved 60 rows -> output/q4_collision_classifications.csv
+  year injury_severity    injury_mode people
+1 2022         Serious Vehicle Driver    164
+2 2023         Serious Vehicle Driver    157
+3 2019         Serious Vehicle Driver    133
+4 2020           Major Vehicle Driver    130
+5 2021           Major Vehicle Driver    122
+6 2023         Serious     Pedestrian     73
+
+==== q5_injuries_by_gender.sql ====
+2026-12-01 06:52:13  saved 13 rows -> output/q5_injuries_by_gender.csv
+  gender injury_severity cell_count
+1   Male           Minor       1026
+2 Female           Minor        976
+3   Male         Serious        257
+4 Female         Serious        222
+5   Male           Major        138
+6 Female           Major        119
+2026-12-01 06:52:13  06_queries: done
+==== scripts/07_charts.R ====
+Finished 10 scripts in 5.8 s

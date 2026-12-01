@@ -22,8 +22,8 @@ Commit and push this file. You also upload it for Lab 10.
 
 ## Part B · The report
 
-- [ ] `project/report/report.qmd` renders after Session > Restart R, with no error
-- [ ] `report.html` is one file; no code shows except the queries
+- [x] `project/report/report.qmd` renders after Session > Restart R, with no error
+- [x] `report.html` is one file; no code shows except the queries
 - [x] at least two findings have all their parts: query, answer, chart, caveat
 - [x] one chart is interactive, with a tooltip we wrote. It is in section: 3.1
 - [x] the numbers in our answers are inline code. Number of inline numbers: at least 35 across the report; Q1–Q2 contain 33 inline expressions as completed
@@ -42,7 +42,7 @@ Date of the test: pending final environment validation · Done by: Team 3 · Res
 
 ### 2. Everything is in the repository
 
-- [ ] `project/report/report.html` is committed
+- [x] `project/report/report.html` is committed
 - [ ] `project/slides/` holds the presentation as a PDF
 - [ ] `SUBMISSION.md` is up to date and agrees with section 6 of the report
 - [ ] `07_charts.R` runs as part of `run_all.R`
